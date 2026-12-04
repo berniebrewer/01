@@ -3,21 +3,7 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2300002KX_20250107T155313SQUARE.png" />
   </channel><channel id="DE3400005QJ"><display-name>Abschnitt 40 / GSG9</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3400005QJ_20251209T125838SQUARE.png" />
-  </channel><programme channel="DE2300002KX" start="20261204093026 +0000" stop="20261204102632 +0000"><title>Farscape</title>
-    <sub-title>Verschollen im All: Täuschungsmanöver ohne Ende</sub-title>
-    <desc>Rygel fliegt mit einem Transporter zum Peacekeeper-Kommandoschiff, um Scorpius einen Handel vorzuschlagen. Als Gegenleistung für seine Freiheit will er die anderen Gefangenen auf der Moya verraten. Doch Scorpius, der sich gegen Crais auflehnt, versucht Rygel zu töten. Gemeinsam mit Crais gelingt Rygel die Flucht zurück zur Moya.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_870548219_0_20250509T065151054Z_1_imageprocessorclient-tvplus-linear-6fb5b47f79-x9dt2.jpeg" />
-    <rating>
-      <value>6</value>
-    </rating>
-  </programme><programme channel="DE2300002KX" start="20261204102632 +0000" stop="20261204111838 +0000"><title>Farscape</title>
-    <sub-title>Verschollen im All: Machtkampf um Talyn</sub-title>
-    <desc>Crichtons Erzfeind Crais hat das bio-mechanoide Raumschiff Talyn gekapert. Als Gegenleistung für Crichtons Rettung von einem Asteroiden, soll Aeryn ihm zeigen, wie man das Schiff steuert.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_870548219_0_20250509T065151054Z_1_imageprocessorclient-tvplus-linear-6fb5b47f79-x9dt2.jpeg" />
-    <rating>
-      <value>6</value>
-    </rating>
-  </programme><programme channel="DE2300002KX" start="20261204111838 +0000" stop="20261204121044 +0000"><title>Farscape</title>
+  </channel><programme channel="DE2300002KX" start="20261204111838 +0000" stop="20261204121044 +0000"><title>Farscape</title>
     <sub-title>Verschollen im All: Das Ritual der Erneuerung</sub-title>
     <desc>Nilaam, eine alte luxanische Frau, braucht die Hilfe eines anderen Luxaners, um endlich sterben zu können. D'Argo wird die Ehre zuteil, ihr bei dem Übertritt ins neue Reich zu helfen. Als Nilaam erkennt, dass er viel stärker ist, als sie erwartet hat, beschließt sie das Todesritual in ein Erneuerungsritual umzuwandeln. Unterdessen kommt es auf Moya zu rätselhaften Zerfallserscheinungen.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_870548219_0_20250509T065151054Z_1_imageprocessorclient-tvplus-linear-6fb5b47f79-x9dt2.jpeg" />
@@ -80,12 +66,19 @@
     <rating>
       <value>6</value>
     </rating>
-  </programme><programme channel="DE3400005QJ" start="20261204094911 +0000" stop="20261204103511 +0000"><title>Abschnitt 40</title>
-    <sub-title>Mausefalle S02E08</sub-title>
-    <desc>Sebastian plagt das schlechte Gewissen, ob seines Seitensprungs mit Sonja. Als Sebastian bei Dienstbeginn von Georg erfährt, dass auf der anstehenden Verkehrskontrolle, die er leitet, von zwei Präsidiumsbeamten entschieden wird, ob seine Beförderung durchgeht, bittet er Sonja auf dem Abschnitt zu ...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263996708_6_20261007T225452697Z_92_imageprocessorclient-tvplus-linear-b5879c6c6-75n7d.jpeg" />
+  </programme><programme channel="DE2300002KX" start="20261204163510 +0000" stop="20261204170531 +0000"><title>The Tribe</title>
+    <sub-title>Eine Welt ohne Erwachsene: Die Rettung</sub-title>
+    <desc>Als Zoot verkleidet gelingt es Bray in allerletzter Sekunde, die Gefahr zu bannen. Er überredet den Guardian, den Code zu verraten. Endlich sind die Freunde wieder vereint und der Tyrann gefangen genommen. Besonders Lex und Tai-San sind überglücklich, dass sie wieder zusammen sind. Aber ihr Glück wird schnell getrübt. Tai-San möchte sich um die arme Seele des Guardian kümmern, sie ist davon überzeugt, dass er krank ist. Lex sieht das natürlich ganz anders … Überraschenderweise setzt sich auch Ebony dafür ein, dass der Guardian bewacht und geschützt wird. Doch sie hat natürlich ganz andere Gründe als Tai-San.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
     <rating>
-      <value>NA</value>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="DE2300002KX" start="20261204170531 +0000" stop="20261204173551 +0000"><title>The Tribe</title>
+    <sub-title>Eine Welt ohne Erwachsene: Geteert und gefedert</sub-title>
+    <desc>Bray und Amber werden von den Rufen einer wütenden Meute geweckt – Alice dagegen von Neds Schnarchen. An diesem Morgen gibt es einiges, über dass sie nachdenken muss. Moz und ihre Mosquito-Mädchen haben die anderen aufgehetzt: Sie verlangen lautstark, dass der Guardian ausgeliefert wird. Sie wollen endlich Rache! Doch Amber hält eine flammende Rede, die die Menge schließlich beruhigt. Doch für wie lange? Und auch May muss sich vor den Rachegelüsten anderer schützen. Was ihr leider nicht gelingt.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
+    <rating>
+      <value>6</value>
     </rating>
   </programme><programme channel="DE3400005QJ" start="20261204103511 +0000" stop="20261204112048 +0000"><title>Abschnitt 40</title>
     <sub-title>Sicherstellung S03E01</sub-title>
@@ -140,6 +133,13 @@
     <sub-title>Zechanschlussraub S03E08</sub-title>
     <desc>Während eines Polizeieinsatzes verliebt sich Ulf in Julia. Es stellt sich heraus, dass Julia verdächtigt wird, eine seit längerem gesuchte Zechanschlussräuberin zu sein.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263995588_4_20261007T225452578Z_33_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme><programme channel="DE3400005QJ" start="20261204164257 +0000" stop="20261204172818 +0000"><title>Abschnitt 40</title>
+    <sub-title>Faust in der Tasche S04E01</sub-title>
+    <desc>Aggressive Jugendliche pöbeln gegen den Wirt, der sie in sein Lokal nicht reinlassen will. Bald ist die Lage klar: Einige Neonazis feiern den Führergeburtstag, draußen beziehen die Autonomen Stellung.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263994110_6_20261007T225452697Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-75n7d.jpeg" />
     <rating>
       <value>NA</value>
     </rating>
@@ -80645,17 +80645,7 @@
     <icon src="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" />
   </channel><channel id="6866525c8a412a0e95c438b4"><display-name>Dyn Sport Mix</display-name>
     <icon src="https://images.pluto.tv/channels/6866525c8a412a0e95c438b4/colorLogoPNG_1753770799796.png" />
-  </channel><programme channel="64b67f0424ade50008a3be17" start="20261204060000 +0000" stop="20261204093600 +0000"><title>Darts</title>
-    <live />
-    <episode-num system="original-air-date">20261204060000 +0000</episode-num>
-    <desc>Die Übertragung erfolgt aus der Butlin's Minehead Arena, England.</desc>
-    <icon src="https://images.pluto.tv/series/6527b59f3e6938001ac28043/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
-    <sub-title>Players Championship Finals: Tag 3 - Session 1</sub-title>
-    <category>Series</category>
-    <category>Sports</category>
-  </programme><programme channel="64b67f0424ade50008a3be17" start="20261204093600 +0000" stop="20261204131600 +0000"><title>Darts</title>
+  </channel><programme channel="64b67f0424ade50008a3be17" start="20261204093600 +0000" stop="20261204131600 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261204093600 +0000</episode-num>
     <desc>Übertragungen von aktuellen Wettbewerben aus der Welt des Darts.</desc>
@@ -80663,8 +80653,8 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>Players Championship Finals - Day 3 Session 2</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="64b67f0424ade50008a3be17" start="20261204131600 +0000" stop="20261204165200 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261204131600 +0000</episode-num>
@@ -80673,8 +80663,8 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>Players Championship Finals: Tag 3 - Session 1</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="64b67f0424ade50008a3be17" start="20261204165200 +0000" stop="20261204203200 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261204165200 +0000</episode-num>
@@ -80683,8 +80673,8 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>Players Championship Finals - Day 3 Session 2</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="64b67f0424ade50008a3be17" start="20261204203200 +0000" stop="20261205000000 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261204203200 +0000</episode-num>
@@ -80693,28 +80683,28 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>Players Championship Finals: Tag 3 - Session 1</sub-title>
-    <category>Series</category>
     <category>Sports</category>
-  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261204070900 +0000" stop="20261204080900 +0000"><title>Dyn Highlights All Sports</title>
+    <category>Series</category>
+  </programme><programme channel="64b67f0424ade50008a3be17" start="20261205000000 +0000" stop="20261205034000 +0000"><title>Darts</title>
     <live />
-    <episode-num system="original-air-date">20261204070900 +0000</episode-num>
-    <desc>Dyn Highlights All Sports.</desc>
-    <icon src="https://images.pluto.tv/series/68a60ff99889a990edd7bc13/tile_1755713532280.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261205000000 +0000</episode-num>
+    <desc>Übertragungen von aktuellen Wettbewerben aus der Welt des Darts.</desc>
+    <icon src="https://images.pluto.tv/series/6527b59f3e6938001ac28043/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">68a60ff99889a990edd7bc13</series-id>
-    <sub-title>Handball</sub-title>
-    <category>Series</category>
+    <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
+    <sub-title>Players Championship Finals - Day 3 Session 2</sub-title>
     <category>Sports</category>
-  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261204080900 +0000" stop="20261204102800 +0000"><title>Handball Bundesliga</title>
+    <category>Series</category>
+  </programme><programme channel="64b67f0424ade50008a3be17" start="20261205034000 +0000" stop="20261205060000 +0000"><title>Darts</title>
     <live />
-    <episode-num system="original-air-date">20261204080900 +0000</episode-num>
-    <desc>Aus der Schwalbe Arena in Cologne, North Rhine-Westphalia, Germany.</desc>
-    <icon src="https://images.pluto.tv/series/68a60ff99889a990edd7bd5d/tile_1755713588336.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261205034000 +0000</episode-num>
+    <desc>Übertragungen von aktuellen Wettbewerben aus der Welt des Darts.</desc>
+    <icon src="https://images.pluto.tv/series/6527b59f3e6938001ac28043/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">68a60ff99889a990edd7bd5d</series-id>
-    <sub-title>VFL Gummersbach - HBW Balingen-Weilstetten</sub-title>
-    <category>Series</category>
+    <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
+    <sub-title>Cazoo Masters: Halbfinals &amp; Finale</sub-title>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261204102800 +0000" stop="20261204130300 +0000"><title>Handball Bundesliga</title>
     <live />
     <episode-num system="original-air-date">20261204102800 +0000</episode-num>
@@ -80723,8 +80713,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bd5d</series-id>
     <sub-title>ThSV Eisenach - Füchse Berlin</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261204130300 +0000" stop="20261204140300 +0000"><title>Dyn Highlights All Sports</title>
     <live />
     <episode-num system="original-air-date">20261204130300 +0000</episode-num>
@@ -80733,8 +80723,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bc13</series-id>
     <sub-title>Handball</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261204140300 +0000" stop="20261204161100 +0000"><title>Hockey 1. Bundesliga Damen</title>
     <live />
     <episode-num system="original-air-date">20261204140300 +0000</episode-num>
@@ -80743,8 +80733,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ffe9889a990edd7c5fc</series-id>
     <sub-title>Rot-Weiss Köln - Großflottbeker THGC</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261204161100 +0000" stop="20261204190200 +0000"><title>Volleyball</title>
     <live />
     <episode-num system="original-air-date">20261204161100 +0000</episode-num>
@@ -80753,8 +80743,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bc6c</series-id>
     <sub-title>Viertelfinale DVV-Pokal: VfB Friedrichshafen - SVG Lüneburg</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261204190200 +0000" stop="20261204200200 +0000"><title>Dyn Highlights All Sports</title>
     <live />
     <episode-num system="original-air-date">20261204190200 +0000</episode-num>
@@ -80763,8 +80753,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bc13</series-id>
     <sub-title>Handball</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261204200200 +0000" stop="20261204221900 +0000"><title>Handball Bundesliga</title>
     <live />
     <episode-num system="original-air-date">20261204200200 +0000</episode-num>
@@ -80773,40 +80763,37 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bd5d</series-id>
     <sub-title>Füchse Berlin - TBV Lemgo Lippe</sub-title>
-    <category>Series</category>
     <category>Sports</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204075113 +0000" stop="20261204084153 +0000"><title>NCIS: New Orleans: Im Bruchteil einer Sekunde</title>
-    <episode-num system="onscreen">S06E17</episode-num>
-    <episode-num system="pluto">6a56127ab8b3ee5adaadab24</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>In New Orleans eskalieren die Rassenspannungen, als ein weißer Polizist des NOPD bei einer lebhaften Straßenparty einen schwarzen Marineoffizier in dem Glauben erschießt, er sei bewaffnet.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Im Bruchteil einer Sekunde</sub-title>
-    <category>Drama</category>
     <category>Series</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204084153 +0000" stop="20261204092917 +0000"><title>NCIS: New Orleans: Geld und Gift</title>
-    <episode-num system="onscreen">S06E18</episode-num>
-    <episode-num system="pluto">6a56127cb8b3ee5adaae0d39</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Als ein Matrose der Marine tot aufgefunden wird, verfolgt das Team die verdächtigen Bewegungen von Personen in seinem Leben vor seinem Tod.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Geld und Gift</sub-title>
-    <category>Drama</category>
+  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261204221900 +0000" stop="20261205002300 +0000"><title>Hockey 1. Bundesliga Herren</title>
+    <live />
+    <episode-num system="original-air-date">20261204221900 +0000</episode-num>
+    <desc>Crefelder HTC gegen Der Club an der Alster live in der 1. Feldhockey Bundesliga Herren 26/27. Die Partie des 10. Spieltags in der 1. Feldhockey Bundesliga Herren 26/27 findet am Samstag, den 10. Oktober 2026 um 13:00 Uhr statt.</desc>
+    <icon src="https://images.pluto.tv/series/68a60ff99889a990edd7bcc8/tile_1755713557193.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">68a60ff99889a990edd7bcc8</series-id>
+    <sub-title>Crefelder HTC - Der Club an der Alster</sub-title>
+    <category>Sports</category>
     <category>Series</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204092917 +0000" stop="20261204101902 +0000"><title>NCIS: New Orleans: Monolith</title>
-    <episode-num system="onscreen">S06E19</episode-num>
-    <episode-num system="pluto">6a5613e2d8618839a6e8f074</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Als Sebastian verletzt wird bei dem Versuch eine Entführung zu verhindern, macht sich der NCIS auf die Suche nach der vermissten Frau und ihren Entführern.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Monolith</sub-title>
-    <category>Drama</category>
+  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205002300 +0000" stop="20261205023500 +0000"><title>Handball Bundesliga</title>
+    <live />
+    <episode-num system="original-air-date">20261205002300 +0000</episode-num>
+    <desc>From ZAG-Arena in Hanover, Lower Saxony, Germany.</desc>
+    <icon src="https://images.pluto.tv/series/68a60ff99889a990edd7bd5d/tile_1755713588336.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">68a60ff99889a990edd7bd5d</series-id>
+    <sub-title>TSV Hannover-Burgdorf - SG Flensburg-Handewitt</sub-title>
+    <category>Sports</category>
+    <category>Series</category>
+  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205023500 +0000" stop="20261205045200 +0000"><title>Handball Bundesliga</title>
+    <live />
+    <episode-num system="original-air-date">20261205023500 +0000</episode-num>
+    <desc>Aus der Max-Schmeling-Halle in Berlin, Deutschland.</desc>
+    <icon src="https://images.pluto.tv/series/68a60ff99889a990edd7bd5d/tile_1755713588336.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">68a60ff99889a990edd7bd5d</series-id>
+    <sub-title>Füchse Berlin - TBV Lemgo Lippe</sub-title>
+    <category>Sports</category>
     <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204101902 +0000" stop="20261204110519 +0000"><title>NCIS: New Orleans: Das Wespennest</title>
     <episode-num system="onscreen">S06E20</episode-num>
@@ -80817,8 +80804,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Das Wespennest</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204110519 +0000" stop="20261204115231 +0000"><title>NCIS: New Orleans: Der Kommandant</title>
     <episode-num system="onscreen">S06E11</episode-num>
     <episode-num system="pluto">6a560e4c09ad9261a92204ff</episode-num>
@@ -80828,8 +80815,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Der Kommandant</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204115231 +0000" stop="20261204123959 +0000"><title>NCIS: New Orleans: Ein Fluss in Albanien</title>
     <episode-num system="onscreen">S06E12</episode-num>
     <episode-num system="pluto">6a560faa7a3bd954b70d99ea</episode-num>
@@ -80839,8 +80826,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Ein Fluss in Albanien</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204123959 +0000" stop="20261204132950 +0000"><title>NCIS: New Orleans: Drei Millionen Gründe</title>
     <episode-num system="onscreen">S06E13</episode-num>
     <episode-num system="pluto">6a560faf7a3bd954b70e5e04</episode-num>
@@ -80850,8 +80837,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Drei Millionen Gründe</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204132950 +0000" stop="20261204141627 +0000"><title>NCIS: New Orleans: Der Mann im roten Anzug</title>
     <episode-num system="onscreen">S06E14</episode-num>
     <episode-num system="pluto">6a5611120bd9448d818aa71f</episode-num>
@@ -80861,8 +80848,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Der Mann im roten Anzug</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204141627 +0000" stop="20261204150659 +0000"><title>NCIS: New Orleans: Rachels Reise</title>
     <episode-num system="onscreen">S06E15</episode-num>
     <episode-num system="pluto">6a5611150bd9448d818b0934</episode-num>
@@ -80872,8 +80859,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Rachels Reise</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204150659 +0000" stop="20261204155608 +0000"><title>NCIS: New Orleans: 25 Passwörter</title>
     <episode-num system="onscreen">S06E16</episode-num>
     <episode-num system="pluto">6a5611230bd9448d818b6b49</episode-num>
@@ -80883,8 +80870,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>25 Passwörter</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204155608 +0000" stop="20261204164648 +0000"><title>NCIS: New Orleans: Im Bruchteil einer Sekunde</title>
     <episode-num system="onscreen">S06E17</episode-num>
     <episode-num system="pluto">6a56127ab8b3ee5adaadab24</episode-num>
@@ -80894,8 +80881,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Im Bruchteil einer Sekunde</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204164648 +0000" stop="20261204173412 +0000"><title>NCIS: New Orleans: Geld und Gift</title>
     <episode-num system="onscreen">S06E18</episode-num>
     <episode-num system="pluto">6a56127cb8b3ee5adaae0d39</episode-num>
@@ -80905,8 +80892,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Geld und Gift</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204173412 +0000" stop="20261204182357 +0000"><title>NCIS: New Orleans: Monolith</title>
     <episode-num system="onscreen">S06E19</episode-num>
     <episode-num system="pluto">6a5613e2d8618839a6e8f074</episode-num>
@@ -80916,8 +80903,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Monolith</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204182357 +0000" stop="20261204191014 +0000"><title>NCIS: New Orleans: Das Wespennest</title>
     <episode-num system="onscreen">S06E20</episode-num>
     <episode-num system="pluto">6a5613e5d8618839a6e95289</episode-num>
@@ -80927,8 +80914,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Das Wespennest</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204191014 +0000" stop="20261204195726 +0000"><title>NCIS: New Orleans: Der Kommandant</title>
     <episode-num system="onscreen">S06E11</episode-num>
     <episode-num system="pluto">6a560e4c09ad9261a92204ff</episode-num>
@@ -80938,8 +80925,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Der Kommandant</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204195726 +0000" stop="20261204204454 +0000"><title>NCIS: New Orleans: Ein Fluss in Albanien</title>
     <episode-num system="onscreen">S06E12</episode-num>
     <episode-num system="pluto">6a560faa7a3bd954b70d99ea</episode-num>
@@ -80949,41 +80936,96 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Ein Fluss in Albanien</sub-title>
-    <category>Drama</category>
     <category>Series</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261204073943 +0000" stop="20261204083227 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E04</episode-num>
-    <episode-num system="pluto">6a72fcf91b0eb41a7ed67de4</episode-num>
+    <category>Drama</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204204454 +0000" stop="20261204213445 +0000"><title>NCIS: New Orleans: Drei Millionen Gründe</title>
+    <episode-num system="onscreen">S06E13</episode-num>
+    <episode-num system="pluto">6a560faf7a3bd954b70e5e04</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Don und sein Team ermitteln in einem Mordfall um die CFO eines Energie-Unternehmens. Ihr kleiner Sohn ist der einzige Zeuge.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <desc>Das Team untersucht den Mord an einem JAG-Captain der Militärjustiz, der von seiner Tochter, der einzigen Erbin seines großen Anwesens, in seinem Haus aufgefunden wurde.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Kalkuliertes Risiko</sub-title>
-    <category>Drama</category>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Drei Millionen Gründe</sub-title>
     <category>Series</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261204083227 +0000" stop="20261204092238 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E05</episode-num>
-    <episode-num system="pluto">6a72fcfd1b0eb41a7ed6f117</episode-num>
+    <category>Drama</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204213445 +0000" stop="20261204222122 +0000"><title>NCIS: New Orleans: Der Mann im roten Anzug</title>
+    <episode-num system="onscreen">S06E14</episode-num>
+    <episode-num system="pluto">6a5611120bd9448d818aa71f</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Don und sein Team finden einen verdächtigen Code. Er führt zu einem geplanten Anschlag auf ein Exil-Kolumbianer.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <desc>Als Pride wegen anhaltender Albträume über den mysteriösen Mann im roten Anzug nicht schlafen kann, macht er eine Spezialbehandlung, um die Identität des Mannes aufzudecken.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Das Attentat</sub-title>
-    <category>Drama</category>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Der Mann im roten Anzug</sub-title>
     <category>Series</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261204092238 +0000" stop="20261204101513 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E06</episode-num>
-    <episode-num system="pluto">6a72fe62cd7852640bf28d02</episode-num>
+    <category>Drama</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204222122 +0000" stop="20261204231154 +0000"><title>NCIS: New Orleans: Rachels Reise</title>
+    <episode-num system="onscreen">S06E15</episode-num>
+    <episode-num system="pluto">6a5611150bd9448d818b0934</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Don und sein Team müssen herausfinden, wer die Terrorismus-Bekämpfungs-Übung störte, bevor noch jemand stirbt.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <desc>Tammy muss die forschungsbesessene Teenagerin Rachel beschützen, deren Vater in ihrem Haus erschossen wurde, während der Rest des Teams nach einem Motiv sucht.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Weiches Ziel</sub-title>
-    <category>Drama</category>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Rachels Reise</sub-title>
     <category>Series</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261204231154 +0000" stop="20261205000103 +0000"><title>NCIS: New Orleans: 25 Passwörter</title>
+    <episode-num system="onscreen">S06E16</episode-num>
+    <episode-num system="pluto">6a5611230bd9448d818b6b49</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Als ein Mann sich als LaSalle ausgibt und versucht, eine Frau aus dem Gefängnis zu befreien, ermittelt das Team gegen ihn und gegen die Gefangene. Prides Tochter besucht ihn überraschend.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>25 Passwörter</sub-title>
+    <category>Series</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205000103 +0000" stop="20261205005143 +0000"><title>NCIS: New Orleans: Im Bruchteil einer Sekunde</title>
+    <episode-num system="onscreen">S06E17</episode-num>
+    <episode-num system="pluto">6a56127ab8b3ee5adaadab24</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>In New Orleans eskalieren die Rassenspannungen, als ein weißer Polizist des NOPD bei einer lebhaften Straßenparty einen schwarzen Marineoffizier in dem Glauben erschießt, er sei bewaffnet.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Im Bruchteil einer Sekunde</sub-title>
+    <category>Series</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205005143 +0000" stop="20261205013907 +0000"><title>NCIS: New Orleans: Geld und Gift</title>
+    <episode-num system="onscreen">S06E18</episode-num>
+    <episode-num system="pluto">6a56127cb8b3ee5adaae0d39</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Als ein Matrose der Marine tot aufgefunden wird, verfolgt das Team die verdächtigen Bewegungen von Personen in seinem Leben vor seinem Tod.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Geld und Gift</sub-title>
+    <category>Series</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205013907 +0000" stop="20261205022852 +0000"><title>NCIS: New Orleans: Monolith</title>
+    <episode-num system="onscreen">S06E19</episode-num>
+    <episode-num system="pluto">6a5613e2d8618839a6e8f074</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Als Sebastian verletzt wird bei dem Versuch eine Entführung zu verhindern, macht sich der NCIS auf die Suche nach der vermissten Frau und ihren Entführern.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Monolith</sub-title>
+    <category>Series</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205022852 +0000" stop="20261205031509 +0000"><title>NCIS: New Orleans: Das Wespennest</title>
+    <episode-num system="onscreen">S06E20</episode-num>
+    <episode-num system="pluto">6a5613e5d8618839a6e95289</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Das Team untersucht den Tod eines Marine-Mikrobiologen, dessen Hobby als "Mythenbrecher" zu seinem Tod durch die Hand einer legendären Kreatur aus den Bayou-Sümpfen führte.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Das Wespennest</sub-title>
+    <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204101513 +0000" stop="20261204110545 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E07</episode-num>
     <episode-num system="pluto">6a72fe65cd7852640bf30035</episode-num>
@@ -80993,8 +81035,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Konvergenz</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204110545 +0000" stop="20261204115405 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E08</episode-num>
     <episode-num system="pluto">6a72ffcab1765d7e431fe234</episode-num>
@@ -81004,8 +81046,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Vor aller Augen</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204115405 +0000" stop="20261204124737 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E09</episode-num>
     <episode-num system="pluto">6a7309a1e65bfef07b654a4f</episode-num>
@@ -81015,8 +81057,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Giftig</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204124737 +0000" stop="20261204133823 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E10</episode-num>
     <episode-num system="pluto">6a731212925ff998a63d6f00</episode-num>
@@ -81026,8 +81068,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Knochen des Anstoßes</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204133823 +0000" stop="20261204143144 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E11</episode-num>
     <episode-num system="pluto">6a731215925ff998a63de233</episode-num>
@@ -81037,8 +81079,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Brandstiftung</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204143144 +0000" stop="20261204152652 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E12</episode-num>
     <episode-num system="pluto">6a731379b1765d7e43217104</episode-num>
@@ -81048,8 +81090,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Das Domino-Prinzip</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204152652 +0000" stop="20261204162044 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E13</episode-num>
     <episode-num system="pluto">6a731385b1765d7e4321e437</episode-num>
@@ -81059,8 +81101,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Doppelter Einsatz</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204162044 +0000" stop="20261204171549 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E14</episode-num>
     <episode-num system="pluto">6a7314e1de5e723940fec2af</episode-num>
@@ -81070,8 +81112,8 @@
     <date>20060127</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Blutige Ernte</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204171549 +0000" stop="20261204180822 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E15</episode-num>
     <episode-num system="pluto">6a7316491de8a69a11d24cd4</episode-num>
@@ -81081,8 +81123,8 @@
     <date>20060203</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Der Läufer</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204180822 +0000" stop="20261204190222 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E16</episode-num>
     <episode-num system="pluto">6a731919e65bfef07b673a99</episode-num>
@@ -81092,8 +81134,8 @@
     <date>20060303</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Protest</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204190222 +0000" stop="20261204195730 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E12</episode-num>
     <episode-num system="pluto">6a731379b1765d7e43217104</episode-num>
@@ -81103,8 +81145,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Das Domino-Prinzip</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261204195730 +0000" stop="20261204205122 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E13</episode-num>
     <episode-num system="pluto">6a731385b1765d7e4321e437</episode-num>
@@ -81114,74 +81156,85 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Doppelter Einsatz</sub-title>
+    <category>Series</category>
     <category>Drama</category>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261204205122 +0000" stop="20261204214627 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E14</episode-num>
+    <episode-num system="pluto">6a7314e1de5e723940fec2af</episode-num>
+    <episode-num system="original-air-date">20060127000000 +0000</episode-num>
+    <desc>Das Team muss eine Organhandel-Bande aufdecken, nachdem ein junges Mädchen tot aufgefunden wird, weil es seine Niere verkaufen wollte.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060127</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Blutige Ernte</sub-title>
     <category>Series</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204073045 +0000" stop="20261204080045 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="pluto">6acf364891d45be56555baa2</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Reality</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261204214627 +0000" stop="20261204223900 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E15</episode-num>
+    <episode-num system="pluto">6a7316491de8a69a11d24cd4</episode-num>
+    <episode-num system="original-air-date">20060203000000 +0000</episode-num>
+    <desc>Ein Cal Sci-Student wird verdächtigt, teures Equipment auf dem DNA-Labor der Uni gestohlen zu haben.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060203</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Der Läufer</sub-title>
     <category>Series</category>
-    <category>Sports</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204080045 +0000" stop="20261204083045 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E10</episode-num>
-    <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Reality</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261204223900 +0000" stop="20261204233300 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E16</episode-num>
+    <episode-num system="pluto">6a731919e65bfef07b673a99</episode-num>
+    <episode-num system="original-air-date">20060303000000 +0000</episode-num>
+    <desc>Ein Anti-Kriegs-Bombenattentat wird zu Don und Charlies persönlichem Fall, nachdem sie Überraschendes aus der Vergangenheit ihres Vaters erfahren.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060303</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Protest</sub-title>
     <category>Series</category>
-    <category>Sports</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204083045 +0000" stop="20261204090045 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="pluto">6acf364a30fb504db090069d</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Reality</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261204233300 +0000" stop="20261205002805 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E17</episode-num>
+    <episode-num system="pluto">6a731eb9e65bfef07b6866fb</episode-num>
+    <episode-num system="original-air-date">20060310000000 +0000</episode-num>
+    <desc>Als ein Wahrsager die Agenten zu einem angeblichen Tatort führt, beweist Charlie das alles nur erlogen ist. John Glover als Samuel Kraft, der das FBI in die Wildnis führt.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060310</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Das zweite Gesicht</sub-title>
     <category>Series</category>
-    <category>Sports</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204090045 +0000" stop="20261204093045 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E10</episode-num>
-    <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Reality</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205002805 +0000" stop="20261205012057 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E18</episode-num>
+    <episode-num system="pluto">6a732021b1765d7e4323339a</episode-num>
+    <episode-num system="original-air-date">20060331000000 +0000</episode-num>
+    <desc>Das FBI ermittelt im Mordfall an einer iranischen Aktivistin, die auf U.S.-Boden ermordet wurde.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060331</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Im Krieg und in der Liebe</sub-title>
     <category>Series</category>
-    <category>Sports</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204093045 +0000" stop="20261204100045 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E10</episode-num>
-    <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Reality</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205012057 +0000" stop="20261205021450 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E19</episode-num>
+    <episode-num system="pluto">6a732729f672c3d2dfe46d4c</episode-num>
+    <episode-num system="original-air-date">20060407000000 +0000</episode-num>
+    <desc>Don und sein Team ermitteln in einem Schulmassaker und werden von einem der Verdächtigen überrascht.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060407</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Dunkle Materie</sub-title>
     <category>Series</category>
-    <category>Sports</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204100045 +0000" stop="20261204103045 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="pluto">6acf364891d45be56555baa2</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Reality</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205021450 +0000" stop="20261205030818 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E20</episode-num>
+    <episode-num system="pluto">6a73272df672c3d2dfe4e07f</episode-num>
+    <episode-num system="original-air-date">20060421000000 +0000</episode-num>
+    <desc>Don kommt tief ins Grübeln, als eine seiner Ex-Freundinnen tot aufgefunden wird.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060421</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Guns ‚n‘ Roses</sub-title>
     <category>Series</category>
-    <category>Sports</category>
+    <category>Drama</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204103045 +0000" stop="20261204110045 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E03</episode-num>
     <episode-num system="pluto">6acf364891d45be56555baa2</episode-num>
@@ -81191,8 +81244,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204110045 +0000" stop="20261204113045 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E04</episode-num>
     <episode-num system="pluto">6acf364a30fb504db090069d</episode-num>
@@ -81202,8 +81255,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204113045 +0000" stop="20261204120045 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
@@ -81213,8 +81266,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204120045 +0000" stop="20261204123045 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E04</episode-num>
     <episode-num system="pluto">6acf364a30fb504db090069d</episode-num>
@@ -81224,8 +81277,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204123045 +0000" stop="20261204130045 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
@@ -81235,8 +81288,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204130045 +0000" stop="20261204133045 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
@@ -81246,8 +81299,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204133045 +0000" stop="20261204140045 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E03</episode-num>
     <episode-num system="pluto">6acf364891d45be56555baa2</episode-num>
@@ -81257,8 +81310,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204140045 +0000" stop="20261204143045 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E04</episode-num>
     <episode-num system="pluto">6acf364a30fb504db090069d</episode-num>
@@ -81268,8 +81321,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204143045 +0000" stop="20261204150045 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
@@ -81279,8 +81332,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204150045 +0000" stop="20261204151436 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E14</episode-num>
     <episode-num system="pluto">6af45a6d201a26e8b14adabf</episode-num>
@@ -81290,8 +81343,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204151436 +0000" stop="20261204151545 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
     <episode-num system="pluto">6b116d6684e6320c0f7cd537</episode-num>
@@ -81301,8 +81354,8 @@
     <date>20261201</date>
     <series-id system="pluto">6b0fe0e05d083fefb9727d2f</series-id>
     <sub-title>Bescherung im Boxring: Alex Molz vs. Fabrice Neda</sub-title>
-    <category>Reality</category>
     <category>Human Interest</category>
+    <category>Reality</category>
     <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204151545 +0000" stop="20261204154545 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E03</episode-num>
@@ -81313,8 +81366,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204154545 +0000" stop="20261204161545 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E04</episode-num>
     <episode-num system="pluto">6acf364a30fb504db090069d</episode-num>
@@ -81324,8 +81377,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204161545 +0000" stop="20261204164545 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
@@ -81335,8 +81388,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204164545 +0000" stop="20261204171545 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E03</episode-num>
     <episode-num system="pluto">6acf364891d45be56555baa2</episode-num>
@@ -81346,8 +81399,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204171545 +0000" stop="20261204174545 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
@@ -81357,8 +81410,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204174545 +0000" stop="20261204175936 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E14</episode-num>
     <episode-num system="pluto">6af45a6d201a26e8b14adabf</episode-num>
@@ -81368,8 +81421,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204175936 +0000" stop="20261204180045 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
     <episode-num system="pluto">6b116d6684e6320c0f7cd537</episode-num>
@@ -81379,8 +81432,8 @@
     <date>20261201</date>
     <series-id system="pluto">6b0fe0e05d083fefb9727d2f</series-id>
     <sub-title>Bescherung im Boxring: Alex Molz vs. Fabrice Neda</sub-title>
-    <category>Reality</category>
     <category>Human Interest</category>
+    <category>Reality</category>
     <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204180045 +0000" stop="20261204183045 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E03</episode-num>
@@ -81391,8 +81444,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204183045 +0000" stop="20261204190045 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
@@ -81402,8 +81455,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204190045 +0000" stop="20261204191436 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E14</episode-num>
     <episode-num system="pluto">6af45a6d201a26e8b14adabf</episode-num>
@@ -81413,8 +81466,8 @@
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <category>Reality</category>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204191436 +0000" stop="20261204191545 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
     <episode-num system="pluto">6b116d6684e6320c0f7cd537</episode-num>
@@ -81424,8 +81477,8 @@
     <date>20261201</date>
     <series-id system="pluto">6b0fe0e05d083fefb9727d2f</series-id>
     <sub-title>Bescherung im Boxring: Alex Molz vs. Fabrice Neda</sub-title>
-    <category>Reality</category>
     <category>Human Interest</category>
+    <category>Reality</category>
     <category>Series</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204191545 +0000" stop="20261204205338 +0000"><title>HYPE FIGHT NIGHT - COUNTDOWN 30.10.</title>
     <episode-num system="original-air-date">20261030000000 +0000</episode-num>
@@ -81433,8 +81486,89 @@
     <icon src="https://images.pluto.tv/episodes/6ae8ac757a5624e68d747147/poster_1793633397895.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20261030</date>
     <series-id system="pluto">6ae8ac747a5624e68d747129</series-id>
-    <category>Reality</category>
     <category>Human Interest</category>
+    <category>Reality</category>
+    <category>Movie</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204205338 +0000" stop="20261204220253 +0000"><title>HYPE FIGHT NIGHT - BOXEN 30.10.</title>
+    <episode-num system="original-air-date">20261030000000 +0000</episode-num>
+    <desc>Zwei Kämpfe, vier Fighter und nur ein Ziel: sich im Ring durchsetzen! Wenn die Fäuste sprechen, gibt es keinen Platz für Ausreden. Spannung, Ehrgeiz und harte Action sind garantiert. Wer behält die Nerven und verlässt den Ring als Sieger?</desc>
+    <icon src="https://images.pluto.tv/episodes/6ae8a2a4e92f473633ae0a07/poster_1793630885223.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20261030</date>
+    <series-id system="pluto">6ae8a2a4e92f473633ae09e9</series-id>
+    <category>Human Interest</category>
+    <category>Reality</category>
+    <category>Movie</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204220253 +0000" stop="20261204221936 +0000"><title>Ennesto Monte vs. Chris Broy | Boxen - Schwergewicht</title>
+    <episode-num system="original-air-date">20261030000000 +0000</episode-num>
+    <desc>Hier dürfen Fäuste fliegen! Ennesto Monte stellt sich dem HYPE-Champ Chris Broy im Boxring. Keine Ausreden mehr, jetzt zählt nur noch der Kampfgeist.</desc>
+    <icon src="https://images.pluto.tv/episodes/6ae8a4867102b85b8244e405/poster_1793631367639.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20261030</date>
+    <series-id system="pluto">6ae8a4857102b85b8244e3e7</series-id>
+    <category>Human Interest</category>
+    <category>Reality</category>
+    <category>Movie</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204221936 +0000" stop="20261204223937 +0000"><title>Kevin "Flocke" Patzer vs. Santino Schwarzenberger | Boxen - Cruiser Gewicht</title>
+    <episode-num system="original-air-date">20261030000000 +0000</episode-num>
+    <desc>Zwischen Kevin „Flocke“ Patzer und Santino Schwarzenberger knallt es schon länger. Jetzt wird der Streit ein für alle Mal im Ring geklärt. Keine leeren Worte mehr, keine Ausreden, jetzt werden die Fäuste sprechen.</desc>
+    <icon src="https://images.pluto.tv/episodes/6ae8a4817102b85b8243fdf5/poster_1793631367221.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20261030</date>
+    <series-id system="pluto">6ae8a4817102b85b8243fdd7</series-id>
+    <category>Human Interest</category>
+    <category>Reality</category>
+    <category>Movie</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261204223937 +0000" stop="20261205000338 +0000"><title>HYPE FIGHT NIGHT - SUPER SLAP 30.10.</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Hier sind starke Nerven und harte Slaps gefragt! Bei der HYPE FIGHT NIGHT – SUPER SLAP treten die Teilnehmer in zwei packenden Duellen gegeneinander an. Jeder Schlag kann entscheidend sein. Wer muss am meisten einstecken?</desc>
+    <icon src="https://images.pluto.tv/episodes/6ae8aa21eb2f854555e6d7f7/poster_1793632802682.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6ae8aa21eb2f854555e6d7da</series-id>
+    <category>Human Interest</category>
+    <category>Reality</category>
+    <category>Movie</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205000338 +0000" stop="20261205002847 +0000"><title>Walentina Doronina vs. Ginger Costello - Wollersheim | SlapFight</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Das Duell der HYPE-Siegerinnen: Während sich Walentina Doronina letztes Jahr im Boxen beweisen konnte, will sie nun Ginger Costello - Wollersheim von ihrem SlapFight Thron stoßen. Wer slapt sich diesmal zum Sieg und sichert sich erneut die Krone?</desc>
+    <icon src="https://images.pluto.tv/episodes/6ae8a4837102b85b824470fd/poster_1793633765275.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6ae8a4837102b85b824470df</series-id>
+    <category>Human Interest</category>
+    <category>Reality</category>
+    <category>Movie</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205002847 +0000" stop="20261205010329 +0000"><title>Alexander Molz vs. Marvin Manson| SlapFight</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Alexander Molz und Marvin Manson stehen sich bei der HYPE Fight Night im SlapFight gegenüber. Hier wird nicht lange geredet, sondern direkt ausgeteilt!</desc>
+    <icon src="https://images.pluto.tv/episodes/6ae89fd6b60195e27e76f7c8/poster_1793633766171.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6ae89fd6b60195e27e76f7aa</series-id>
+    <category>Human Interest</category>
+    <category>Reality</category>
+    <category>Movie</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205010329 +0000" stop="20261205020200 +0000"><title>Hype Fight Night - Super Slap 20.11.</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Die geballte Ladung Testosteron wartet beim Super Slap! In zwei spannenden Duellen wird gegeneinander angetreten. Kevin "Flocke" Patzer, Lars Maucher, Micha Klotz und Jonny Jaspers müssen nicht nur starke Nerven, sondern auch harte Slaps beweisen.</desc>
+    <icon src="https://images.pluto.tv/episodes/6b01dab91188499749a32aff/poster_1795283642748.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6b01dab91188499749a32ae2</series-id>
+    <category>Human Interest</category>
+    <category>Reality</category>
+    <category>Movie</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205020200 +0000" stop="20261205023640 +0000"><title>Community Battle | Kickboxen</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Jetzt wird abgerechnet! Adrian Moser steht für Team Konygebony im Ring und kämpft gegen Kadir Yavuz, der für Team Leon Machère antritt. Welcher Fighter holt für seinen Teamkapitän den Sieg und beweist Kampfgeist, Ausdauer und Durchhaltevermögen?</desc>
+    <icon src="https://images.pluto.tv/episodes/6b01def1e616fc79e2783e0a/poster_1795284722405.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6b01def1e616fc79e2783ded</series-id>
+    <category>Human Interest</category>
+    <category>Reality</category>
+    <category>Movie</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205023640 +0000" stop="20261205031727 +0000"><title>Walentina Doronina vs Laura Peuker | Boxen</title>
+    <episode-num system="original-air-date">20261120000000 +0000</episode-num>
+    <desc>Das Frauen-Duell des Abends: Walentina Doronina und Laura Peuker stehen sich im Boxring gegenüber. Ein Kampf auf Augenhöhe. Bleibt Walentinas Siegersträhne bestehen oder endet sie mit Laura?</desc>
+    <icon src="https://images.pluto.tv/episodes/6b01e1c4fe67523d979f662f/poster_1795285489090.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20261120</date>
+    <series-id system="pluto">6b01e1c4fe67523d979f6611</series-id>
+    <category>Human Interest</category>
+    <category>Reality</category>
     <category>Movie</category>
   </programme><channel id="NFLNetwork.us12"><display-name>NFL NETWORK HD ◉</display-name>
     <display-name>US - NFL NETWORK HD ◉</display-name>
