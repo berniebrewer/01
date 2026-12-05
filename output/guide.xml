@@ -3,14 +3,7 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2300002KX_20250107T155313SQUARE.png" />
   </channel><channel id="DE3400005QJ"><display-name>Abschnitt 40 / GSG9</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3400005QJ_20251209T125838SQUARE.png" />
-  </channel><programme channel="DE2300002KX" start="20261205081538 +0000" stop="20261205084533 +0000"><title>The Tribe</title>
-    <sub-title>Eine Welt ohne Erwachsene: Wer bin ich?</sub-title>
-    <desc>Amber und die Mall-Rats versuchen, Jay zu helfen, sein Gedächtnis wiederzubekommen. Doch diese Bemühungen scheinen aussichtslos, es gibt kein Zeichen des Erkennens oder Erinnerns. Derweil machen sich die Rebellen aus Liberty unter Slades Führung auf in Richtung Stadt. Ihr Plan sieht vor, dass sich Ram in Megas Computersystem hackt und die Stromversorgung der Stadt unterbricht. Dadurch könnten sie den Megas Schutzwall durchbrechen. Wird er es schaffen?</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
-    <rating>
-      <value>6</value>
-    </rating>
-  </programme><programme channel="DE2300002KX" start="20261205084533 +0000" stop="20261205093739 +0000"><title>Farscape</title>
+  </channel><programme channel="DE2300002KX" start="20261205084533 +0000" stop="20261205093739 +0000"><title>Farscape</title>
     <sub-title>Verschollen im All: Das Ritual der Erneuerung</sub-title>
     <desc>Nilaam, eine alte luxanische Frau, braucht die Hilfe eines anderen Luxaners, um endlich sterben zu können. D'Argo wird die Ehre zuteil, ihr bei dem Übertritt ins neue Reich zu helfen. Als Nilaam erkennt, dass er viel stärker ist, als sie erwartet hat, beschließt sie das Todesritual in ein Erneuerungsritual umzuwandeln. Unterdessen kommt es auf Moya zu rätselhaften Zerfallserscheinungen.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_870548219_0_20250509T065151054Z_1_imageprocessorclient-tvplus-linear-6fb5b47f79-x9dt2.jpeg" />
@@ -66,12 +59,19 @@
     <rating>
       <value>6</value>
     </rating>
-  </programme><programme channel="DE3400005QJ" start="20261205075033 +0000" stop="20261205083632 +0000"><title>Abschnitt 40</title>
-    <sub-title>Amoklage S04E07</sub-title>
-    <desc>Jan und Cora werden ins Arbeitsamt gerufen, wo eine Person randaliert. Als sie im Büro der belästigten Sachbearbeiterin eintreffen, hören sie irgendwo im Gebäude einen Schuss. Während Cora und Jan auf den Gängen des Arbeitsamtes nach dem schießwütigen Mann suchen, treffen draußen auf dem Parkplatz ...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263997315_4_20261007T225452577Z_109_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.jpeg" />
+  </programme><programme channel="DE2300002KX" start="20261205143702 +0000" stop="20261205150722 +0000"><title>The Tribe</title>
+    <sub-title>Eine Welt ohne Erwachsene: Das Fest</sub-title>
+    <desc>In der Mall herrscht mal wieder das reinste Gefühlschaos. Jack erfährt von Ellie, was mit Dal passiert ist. Auch deshalb reagiert Jack sehr gereizt auf Trudy, die für ihn mitverantwortlich an Dals Schicksal ist. Währenddessen versucht Pride Amber davon zu überzeugen, dass es nun Zeit wird, wieder zu ihrem Ökotribe zurück zu kehren. Doch Amber weiß nicht so recht, zu welchem Tribe sie nun eigentlich gehört. In all diesem Durcheinander bringt Trudy Amber auf die Idee, ein Fest zu veranstalten, um die Rückkehr verloren geglaubter Tribemitglieder zu feiern. Damit wird für Pride schmerzlich deutlich, für wen sich Amber entschieden hat.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
     <rating>
-      <value>NA</value>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="DE2300002KX" start="20261205150722 +0000" stop="20261205153742 +0000"><title>The Tribe</title>
+    <sub-title>Eine Welt ohne Erwachsene: Die Suche</sub-title>
+    <desc>Die Mallrats wollen ihre Wiedervereinigung feiern, doch Trudy und Amber sind wie vom Erdboden verschwunden! Wo können die beiden sein. May vermutet, dass Amber die Mall zusammen mit Pride verlassen haben könnte. Aber wieso sollte sich Trudy ihnen anschließen und Brady in der Mall lassen? Keiner will daran glauben. Doch Bray macht sich trotzdem auf die Suche nach seinem Rivalen Pride. Unterdessen fallen Andi und Tally über das unberührte Festessen her. Als KC die beiden entdeckt, hat er eine Idee: Sie verstecken einen Teil des geraubten Essens, um sich einen kleinen Vorrat anzulegen. Doch leider werden sie erwischt.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
+    <rating>
+      <value>6</value>
     </rating>
   </programme><programme channel="DE3400005QJ" start="20261205083632 +0000" stop="20261205092225 +0000"><title>Abschnitt 40</title>
     <sub-title>Schutzbehauptung S04E08</sub-title>
@@ -122,10 +122,17 @@
     <rating>
       <value>NA</value>
     </rating>
-  </programme><programme channel="DE3400005QJ" start="20261205135818 +0000" stop="20261205144413 +0000"><title>Abschnitt 40</title>
+  </programme><programme channel="DE3400005QJ" start="20261205135818 +0000" stop="20261205144412 +0000"><title>Abschnitt 40</title>
     <sub-title>Geständnisse S04E02</sub-title>
     <desc>Die Kollegen vom Abschnitt 40 werden mit einem älteren Herrn konfrontiert, der behauptet, seine Nichte Vanessa sei entführt worden. Doch die Beamten ahnen, dass die Entführung nur vorgetäuscht ist.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263995647_5_20261007T225452597Z_117_imageprocessorclient-tvplus-linear-b5879c6c6-skq5g.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme><programme channel="DE3400005QJ" start="20261205144412 +0000" stop="20261205153014 +0000"><title>Abschnitt 40</title>
+    <sub-title>Bomben S04E03</sub-title>
+    <desc>In einer Einkaufspassage bedroht ein Kampfhund die Passanten. Kurz vor dem Abschuss des Hundes taucht der Besitzer auf, über den die Beamten auf die Spur krimineller Hundehalter kommen.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263992822_13_20261007T225452952Z_77_imageprocessorclient-tvplus-linear-b5879c6c6-mlmfp.jpeg" />
     <rating>
       <value>NA</value>
     </rating>
@@ -88762,6 +88769,9 @@ Wechselhafte Gezeiten - S01E06</desc>
   </channel><channel id="KAB1DOH.de (m3u4u)"><display-name>DE: KABEL 1 DOKU HD</display-name>
     <display-name>DE: KABEL 1 DOKU HD (720P)</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s100426_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
+  </channel><channel id="N24DOKU.de (m3u4u)"><display-name>DE: N24 DOKU</display-name>
+    <display-name>JOYN: N24 DOKU  ᴿᴬᵂ</display-name>
+    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s100347_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="NGEOHD.de (m3u4u)"><display-name>DE: NATIONAL GEOGRAPHIC HD</display-name>
     <display-name>DE: NATIONAL GEOGRAPHIC HD (720P)</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s86877_light_360w_270h.png?v=4e38200a6eb7653fac13" />
@@ -119625,6 +119635,780 @@ Wechselhafte Gezeiten - S01E06</desc>
     <rating>
       <value>PG</value>
     </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261203235000 +0000" stop="20261204003000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Murder in Martinique</sub-title>
+    <desc lang="de">Erkundet wird das Château Aubéry auf der Insel Martinique. Dabei geht es um einen Drahtzieher.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S12E01</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204000000 +0000" stop="20261204004500 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Murder in Martinique</sub-title>
+    <desc lang="de">Erkundet wird das Château Aubéry auf der Insel Martinique. Dabei geht es um einen Drahtzieher.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S12E01</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204003000 +0000" stop="20261204011000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Italian Turf War</sub-title>
+    <desc lang="de">Erkunden Sie das Castel Volturno in Kampanien und das Gefängnis HMP Shepton Mallet in Somerset.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S12E02</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204004500 +0000" stop="20261204013000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Italian Turf War</sub-title>
+    <desc lang="de">Erkunden Sie das Castel Volturno in Kampanien und das Gefängnis HMP Shepton Mallet in Somerset.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S12E02</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204011000 +0000" stop="20261204015000 +0000"><title lang="de">Mayday</title>
+    <sub-title lang="de">Extreme Lenkmanöver</sub-title>
+    <desc lang="de">Während des Anflugs auf den Flughafen von Kathmandu, einen der schwierigsten Flughäfen der Welt, verfehlt eine Passagiermaschine der US-Bangla Airlines die Landebahn. Es kommt zu einem verheerenden Crash, das Flugzeug geht in Flammen auf.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S21E04</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204013000 +0000" stop="20261204021500 +0000"><title lang="de">Mayday</title>
+    <sub-title lang="de">Extreme Lenkmanöver</sub-title>
+    <desc lang="de">Während des Anflugs auf den Flughafen von Kathmandu, einen der schwierigsten Flughäfen der Welt, verfehlt eine Passagiermaschine der US-Bangla Airlines die Landebahn. Es kommt zu einem verheerenden Crash, das Flugzeug geht in Flammen auf.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S21E04</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204015000 +0000" stop="20261204023500 +0000"><title lang="de">Mayday</title>
+    <sub-title lang="de">In der Wirbelschleppe</sub-title>
+    <desc lang="de">Bei einer Luftbetankung im Golfkrieg fallen bei einem Tankflugzeug der US Air Force zwei Triebwerke aus. Die Besatzung navigiert ohne jegliche Funkunterstützung zurück zum Geschwader-Stützpunkt und versucht, das beschädigte Flugzeug zu landen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S21E07</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204021500 +0000" stop="20261204030000 +0000"><title lang="de">Mayday</title>
+    <sub-title lang="de">In der Wirbelschleppe</sub-title>
+    <desc lang="de">Bei einer Luftbetankung im Golfkrieg fallen bei einem Tankflugzeug der US Air Force zwei Triebwerke aus. Die Besatzung navigiert ohne jegliche Funkunterstützung zurück zum Geschwader-Stützpunkt und versucht, das beschädigte Flugzeug zu landen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S21E07</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204023500 +0000" stop="20261204030500 +0000"><title lang="de">Mayday</title>
+    <sub-title lang="de">Bruchlandung in Amsterdam</sub-title>
+    <desc lang="de">Im April 1994 startet der KLM-Cityhopper-Flug 433 von Amsterdam nach Cardiff. Der Pilot entscheidet sich, das aufkommende Gewitter zu überfliegen. Nach einer Triebwerkswarnung muss er wenden und zurück zum Amsterdamer Flughafen steuern.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S19E05</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204030000 +0000" stop="20261204034500 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Hunt for the Nazi Gold Train</sub-title>
+    <desc lang="de">Versteckt sich in den Felsen unter einem Schloss in Polen ein verschollener Zug, gefüllt mit Nazi-Gold? Ein Schatzjäger ortet verdächtige Hinweise. Ein Luxusanwesen in Atlanta wurde von einem Coca-Cola-Erben für Feste und Zaubershows erbaut, die kein Glück brachten. Dazu kommt ein libanesisches Luxushotel - ein Treffpunkt der politischen Elite, der im Bürgerkrieg verwüstet wurde.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204030500 +0000" stop="20261204035000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Hunt for the Nazi Gold Train</sub-title>
+    <desc lang="de">Versteckt sich in den Felsen unter einem Schloss in Polen ein verschollener Zug, gefüllt mit Nazi-Gold? Ein Schatzjäger ortet verdächtige Hinweise. Ein Luxusanwesen in Atlanta wurde von einem Coca-Cola-Erben für Feste und Zaubershows erbaut, die kein Glück brachten. Dazu kommt ein libanesisches Luxushotel - ein Treffpunkt der politischen Elite, der im Bürgerkrieg verwüstet wurde.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204034500 +0000" stop="20261204043000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Panama's Nazi Conspiracy</sub-title>
+    <desc lang="de">Im Norden Panamas versinkt eine gewaltige Festung im Dschungel. Einst erbaut, um den Panamakanal zu schützen, wurde Fort Sherman später zum Trainingslager für US-Elitesoldaten auf dem Weg nach Vietnam. Außerdem wird das unglaubliche Märchenschloss eines italienischen Grafen erkundet, der glaubte, den Krebs mit elektrischer Homöopathie besiegen zu können.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204035000 +0000" stop="20261204043000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Panama's Nazi Conspiracy</sub-title>
+    <desc lang="de">Im Norden Panamas versinkt eine gewaltige Festung im Dschungel. Einst erbaut, um den Panamakanal zu schützen, wurde Fort Sherman später zum Trainingslager für US-Elitesoldaten auf dem Weg nach Vietnam. Außerdem wird das unglaubliche Märchenschloss eines italienischen Grafen erkundet, der glaubte, den Krebs mit elektrischer Homöopathie besiegen zu können.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204043000 +0000" stop="20261204051500 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Murder in Martinique</sub-title>
+    <desc lang="de">Erkundet wird das Château Aubéry auf der Insel Martinique. Dabei geht es um einen Drahtzieher.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S12E01</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204051500 +0000" stop="20261204060500 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Italian Turf War</sub-title>
+    <desc lang="de">Erkunden Sie das Castel Volturno in Kampanien und das Gefängnis HMP Shepton Mallet in Somerset.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S12E02</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204060500 +0000" stop="20261204063000 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Verdächtiges Spielzeug</sub-title>
+    <desc lang="de">Der Grenzschutz sucht Prostituierte aus Hongkong ab. Ein illegaler Waffentransport wird aufgedeckt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S10E07</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204063000 +0000" stop="20261204065500 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Ein Netz aus Lügen</sub-title>
+    <desc lang="de">Die Spürhunde lenken die Aufmerksamkeit des Grenzschutzes auf ein Paket aus Brasilien.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S10E08</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204065500 +0000" stop="20261204072500 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Ominöse Brettspiele</sub-title>
+    <desc lang="de">Eine Frau aus Hongkong wird verdächtigt, da sie zur Besichtigung eines zerstörten Hauses anreist.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S10E09</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204072500 +0000" stop="20261204075000 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Verzockt</sub-title>
+    <desc lang="de">Die Beamten ertappen einen Drogenschmuggler aus Brasilien und ein Mann flieht vor Kredithaien.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S10E10</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204075000 +0000" stop="20261204084500 +0000"><title lang="de">Mayday</title>
+    <sub-title lang="de">Extreme Lenkmanöver</sub-title>
+    <desc lang="de">Während des Anflugs auf den Flughafen von Kathmandu, einen der schwierigsten Flughäfen der Welt, verfehlt eine Passagiermaschine der US-Bangla Airlines die Landebahn. Es kommt zu einem verheerenden Crash, das Flugzeug geht in Flammen auf.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S21E04</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204084500 +0000" stop="20261204093500 +0000"><title lang="de">Mayday</title>
+    <sub-title lang="de">In der Wirbelschleppe</sub-title>
+    <desc lang="de">Bei einer Luftbetankung im Golfkrieg fallen bei einem Tankflugzeug der US Air Force zwei Triebwerke aus. Die Besatzung navigiert ohne jegliche Funkunterstützung zurück zum Geschwader-Stützpunkt und versucht, das beschädigte Flugzeug zu landen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S21E07</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204093500 +0000" stop="20261204102000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Hunt for the Nazi Gold Train</sub-title>
+    <desc lang="de">Versteckt sich in den Felsen unter einem Schloss in Polen ein verschollener Zug, gefüllt mit Nazi-Gold? Ein Schatzjäger ortet verdächtige Hinweise. Ein Luxusanwesen in Atlanta wurde von einem Coca-Cola-Erben für Feste und Zaubershows erbaut, die kein Glück brachten. Dazu kommt ein libanesisches Luxushotel - ein Treffpunkt der politischen Elite, der im Bürgerkrieg verwüstet wurde.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204102000 +0000" stop="20261204111500 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Panama's Nazi Conspiracy</sub-title>
+    <desc lang="de">Im Norden Panamas versinkt eine gewaltige Festung im Dschungel. Einst erbaut, um den Panamakanal zu schützen, wurde Fort Sherman später zum Trainingslager für US-Elitesoldaten auf dem Weg nach Vietnam. Außerdem wird das unglaubliche Märchenschloss eines italienischen Grafen erkundet, der glaubte, den Krebs mit elektrischer Homöopathie besiegen zu können.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204111500 +0000" stop="20261204121000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Murder in Martinique</sub-title>
+    <desc lang="de">Erkundet wird das Château Aubéry auf der Insel Martinique. Dabei geht es um einen Drahtzieher.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S12E01</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204121000 +0000" stop="20261204130500 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Italian Turf War</sub-title>
+    <desc lang="de">Erkunden Sie das Castel Volturno in Kampanien und das Gefängnis HMP Shepton Mallet in Somerset.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S12E02</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204130500 +0000" stop="20261204140000 +0000"><title lang="de">East Harbour Heroes</title>
+    <sub-title lang="de">Volle Haken, volle Kraft</sub-title>
+    <desc lang="de">Ein Hurrikan legt den Hafen von St. John's lahm: Lebenswichtige Fracht steckt fest, Hochwasser und Treibgut bringen die Versorgung der Insel ins Wanken. Während Kran-Azubi Bryan hoch über dem Pier gegen seine Höhenangst kämpft, wagt Skipper.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>8+</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204140000 +0000" stop="20261204145500 +0000"><title lang="de">East Harbour Heroes</title>
+    <sub-title lang="de">Zwischen Fang und Fracht</sub-title>
+    <desc lang="de">Für Kranführer Bryan wird der erste Soloeinsatz zur Feuertaufe: Auf der schwer zu entladenden Avalon bewegt er vierzig Tonnen Chlor - ein einziger beschädigter Behälter kann das Chlor in ein gefährliches Gas verwandeln. Während Paul Duguay mit einem Treibstoffleck gegen das Ende der Kabeljausaison kämpft, liefern sich Gerard Power und seine Söhne in rauer See einen erbitterten Kampf mit einem Blauflossenthunfisch, der auf den Schiffspropeller zusteuert.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>8+</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204145500 +0000" stop="20261204155000 +0000"><title lang="de">Die Snackgiganten - Hinter den Kulissen der Süßwarenhersteller</title>
+    <desc lang="de">Die Sendung zeigt Einblicke in die Süßigkeitenherstellung. In Viersen wird der äußerst populäre Schokoriegel Mars hergestellt. Täglich werden hier 10 Millionen Riegel produziert. Auch bei Huober und Niederegger kommt die Produktion nicht zur Ruhe.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204155000 +0000" stop="20261204164500 +0000"><title lang="de">Essen.Trinken.Machen.</title>
+    <sub-title lang="de">Salami, Wiener &amp; Co - Die Wurstmacher</sub-title>
+    <desc lang="de">Deutschland ist der größte Fleischproduzent Europas. Im Schnitt verzehrt jeder Deutsche 31 Kilo Fleischwaren pro Jahr. Erfahren Sie mehr über die Welt der Wurst: vom hohen Konsum an Brühwurst bis zur ungebrochenen Beliebtheit der Salami.</desc>
+    <category lang="de">Cooking</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204164500 +0000" stop="20261204172500 +0000"><title lang="de">Die Havarie der Ever Given - Globale Lieferketten vor dem Kollaps</title>
+    <desc lang="de">Erzählt werden die Ereignisse der Havarie der Ever Given im März 2021 und was sie für Folgen hatte.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204172500 +0000" stop="20261204175000 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Zwischen Duty-Free und Drogendeal</sub-title>
+    <desc lang="de">Am Flughafen von Santiago de Chile arbeitet die Anti-Drogenbrigade an einer sensiblen Route des internationalen Schmuggels: von Brasilien nach Ozeanien. Ein Paar, das nach Neuseeland reisen will, gerät ins Visier der Ermittler.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E07</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204175000 +0000" stop="20261204181500 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Zoll auf vier Pfoten</sub-title>
+    <desc lang="de">Eine junge Kolumbianerin wirkt nervös, unter ihrer Kleidung verbirgt sich mehr, als sie preisgeben will. Die Identität eines britischen Staatsbürgers wird infrage gestellt, als ein zweiter Reisepass unter seinen Habseligkeiten gefunden wird.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E08</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204181500 +0000" stop="20261204184500 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Gestohlene Identität</sub-title>
+    <desc lang="de">Am Flughafen von Santiago de Chile gerät die Anti-Drogen-Brigade in Alarmbereitschaft: Drei Touristen ohne Gepäck entpuppen sich nach einer Röntgenuntersuchung als Teil einer riskanten Schmuggeloperation. Zeitgleich sorgt eine Familie aus Hongkong für Aufsehen, als Unstimmigkeiten in ihren Pässen entdeckt werden. Und ein aus den USA abgeschobener Chilene gibt den Behörden Rätsel auf - was wird die Kontrolle ans Licht bringen?</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E09</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204184500 +0000" stop="20261204191500 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Falsches Spiel</sub-title>
+    <desc lang="de">Eine Gruppe von Landarbeitern trifft zur Erntezeit ein, doch einer von ihnen hat eine ganz andere Vorstellung davon, wie man Geld verdienen kann. Ein Actionfiguren-Sammler kehrt aus den Vereinigten Staaten zurück, mit Koffern voller Spielzeug.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E10</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204191500 +0000" stop="20261204194500 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Vergangenheit im Gepäck</sub-title>
+    <desc lang="de">Mehrere Männer erreichen die Grenze im Norden und geben an, nach Arbeit zu suchen. Doch fördert eine Untersuchung ihres Gepäcks einige seltsame Funde zutage. Ein junger Mann verlässt die USA, die Datenbanken enthüllen eine kriminelle Vergangenheit.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E11</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204194500 +0000" stop="20261204201000 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Der Fahrradkurier</sub-title>
+    <desc lang="de">Am Flughafen von Santiago de Chile läuft die Arbeit der Zollbeamten auf Hochtouren: In einem Paket voller Fahrradstoßdämpfer entdecken sie mithilfe des Röntgenscanners verdächtiges organisches Material. Zudem gibts einen Diebstahl im Duty Free Shop.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E12</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204201000 +0000" stop="20261204203500 +0000"><title lang="de">Border Patrol New Zealand</title>
+    <sub-title lang="de">Gefährlicher Stoff aus Afrika</sub-title>
+    <desc lang="de">Ein schwedischer Reisender kommt am Flughafen Christchurch in Schwierigkeiten. Darüber hinaus erzählt ein südamerikanischer Tourist der Einwanderungsbehörde eine beunruhigende Geschichte. Die Marine stellt sich der Biosicherheit entgegen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E07</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204203500 +0000" stop="20261204210500 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Fischfang auf Ukrainisch</sub-title>
+    <desc lang="de">Der Einwanderungsbehörde Neuseelands geht eine Frau ins Netz, die einen gefälschten Pass besitzt. Darüber hinaus findet der Zoll einige Haushaltsmittel, die ihnen nicht ganz koscher sind und ein älterer Passagier hat finanzielle Probleme.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E08</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204210500 +0000" stop="20261204213500 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Der griechische Ex-Häftling</sub-title>
+    <desc lang="de">Ein griechischer Mann mit einer fragwürdigen Geschichte und keinem Geld kommt in Auckland an. Darüber hinaus entdeckt die Biosicherheit eine Trophäe eines Jägers mit einer geschützten Spezies, während der Zoll bei einer Jeans misstrauisch wird.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E09</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204213500 +0000" stop="20261204220500 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Die goldene Banane</sub-title>
+    <desc lang="de">Ein litauischer Mann hat äußerst seltsame Urlaubspläne in Neuseeland. Eine große Menge Zigaretten wird gefunden. Darüber hinaus wird die Biosicherheit gefunden, als es zu einem Vorfall im internationalen Postzentrum kommt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E10</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204220500 +0000" stop="20261204223500 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Der doppelte Boden</sub-title>
+    <desc lang="de">Die Drogenfahndung kontrolliert einen Reisenden, der nach Madrid fliegen will und auffällig wirkt. Darüber hinaus entdecken die Beamten entsetzt eine scharfe 9-mm-Kugel im Rucksack eines Kindes. Die Frage stellt sich, wie diese dorthin gelangt ist.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204223500 +0000" stop="20261204230500 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Auf Krawall gebürstet</sub-title>
+    <desc lang="de">Am Flughafen von Santiago de Chile stehen die Grenzschützer vor gleich mehreren Herausforderungen: Ein Haitianer verliert die Fassung, als ihm wegen fehlender Visa der Weiterflug verweigert wird. Zeitgleich sorgt eine verdächtige Lieferung aus Mexiko für Alarm bei der Zollkontrolle, und zwei junge Reisende geraten ins Visier der Sicherheitskameras, als sie ein Souvenir entwenden wollen. Drei Situationen, die zeigen, wie schnell Routine zur Bewährungsprobe wird.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E02</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204230500 +0000" stop="20261204233000 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Das Risiko reist mit</sub-title>
+    <desc lang="de">Eine junge Frau versucht, Kontrollen zu umgehen, indem sie eine versteckte Fracht transportiert, aber es gibt kein perfektes Verbrechen. Die Polizei nimmt einen chilenischen Staatsbürger auf, der aus den Vereinigten Staaten zurückkehrt.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E03</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261204233000 +0000" stop="20261205000000 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Seifenoper am Flughafen</sub-title>
+    <desc lang="de">Der Zoll kontrolliert einen Flug aus Brasilien. Im Gepäck wird ein verdächtiger Fund gemacht. Währenddessen bangt ein nervöser Peruaner um seine Einreise. Zudem treffen Hunderte Sendungen ein, die mit einer gefährlichen Droge kontaminiert sind.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E04</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205000000 +0000" stop="20261205004500 +0000"><title lang="de">Abgefahren - Die spektakulärsten Dashcam Clips</title>
+    <sub-title lang="de">Folge 1</sub-title>
+    <desc lang="de">Der erste Teil der Dokumentation zeigt die skurrilsten und unglaublichsten Manöver von Autofahrern, die zu Massenunfällen und Wutausbrüchen führen. Alles wird mit Kameras auf dem Armaturenbrett, sogenannten Dashcams, festgehalten.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205004500 +0000" stop="20261205013000 +0000"><title lang="de">Abgefahren - Die spektakulärsten Dashcam Clips</title>
+    <sub-title lang="de">Folge 2</sub-title>
+    <desc lang="de">Im zweiten Teil der Dokumentation werden die Top 10 der skurrilsten Dashcam-Aufnahmen gekürt. Darüber hinaus wird auch gezeigt, welche Naturereignisse, wie ein Tornado oder Aquaplaning, dem Autofahrer zum Verhängnis werden können.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205013000 +0000" stop="20261205015000 +0000"><title lang="de">Border Patrol New Zealand</title>
+    <sub-title lang="de">Gefährlicher Stoff aus Afrika</sub-title>
+    <desc lang="de">Ein schwedischer Reisender kommt am Flughafen Christchurch in Schwierigkeiten. Darüber hinaus erzählt ein südamerikanischer Tourist der Einwanderungsbehörde eine beunruhigende Geschichte. Die Marine stellt sich der Biosicherheit entgegen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E07</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205015000 +0000" stop="20261205021500 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Fischfang auf Ukrainisch</sub-title>
+    <desc lang="de">Der Einwanderungsbehörde Neuseelands geht eine Frau ins Netz, die einen gefälschten Pass besitzt. Darüber hinaus findet der Zoll einige Haushaltsmittel, die ihnen nicht ganz koscher sind und ein älterer Passagier hat finanzielle Probleme.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E08</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205021500 +0000" stop="20261205023500 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Der griechische Ex-Häftling</sub-title>
+    <desc lang="de">Ein griechischer Mann mit einer fragwürdigen Geschichte und keinem Geld kommt in Auckland an. Darüber hinaus entdeckt die Biosicherheit eine Trophäe eines Jägers mit einer geschützten Spezies, während der Zoll bei einer Jeans misstrauisch wird.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E09</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205023500 +0000" stop="20261205030000 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Die goldene Banane</sub-title>
+    <desc lang="de">Ein litauischer Mann hat äußerst seltsame Urlaubspläne in Neuseeland. Eine große Menge Zigaretten wird gefunden. Darüber hinaus wird die Biosicherheit gefunden, als es zu einem Vorfall im internationalen Postzentrum kommt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E10</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205030000 +0000" stop="20261205032500 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Der doppelte Boden</sub-title>
+    <desc lang="de">Die Drogenfahndung kontrolliert einen Reisenden, der nach Madrid fliegen will und auffällig wirkt. Darüber hinaus entdecken die Beamten entsetzt eine scharfe 9-mm-Kugel im Rucksack eines Kindes. Die Frage stellt sich, wie diese dorthin gelangt ist.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E01</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205032500 +0000" stop="20261205035000 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Auf Krawall gebürstet</sub-title>
+    <desc lang="de">Am Flughafen von Santiago de Chile stehen die Grenzschützer vor gleich mehreren Herausforderungen: Ein Haitianer verliert die Fassung, als ihm wegen fehlender Visa der Weiterflug verweigert wird. Zeitgleich sorgt eine verdächtige Lieferung aus Mexiko für Alarm bei der Zollkontrolle, und zwei junge Reisende geraten ins Visier der Sicherheitskameras, als sie ein Souvenir entwenden wollen. Drei Situationen, die zeigen, wie schnell Routine zur Bewährungsprobe wird.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E02</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205035000 +0000" stop="20261205041000 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Das Risiko reist mit</sub-title>
+    <desc lang="de">Eine junge Frau versucht, Kontrollen zu umgehen, indem sie eine versteckte Fracht transportiert, aber es gibt kein perfektes Verbrechen. Die Polizei nimmt einen chilenischen Staatsbürger auf, der aus den Vereinigten Staaten zurückkehrt.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E03</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205041000 +0000" stop="20261205043500 +0000"><title lang="de">Border Patrol Südamerika</title>
+    <sub-title lang="de">Seifenoper am Flughafen</sub-title>
+    <desc lang="de">Der Zoll kontrolliert einen Flug aus Brasilien. Im Gepäck wird ein verdächtiger Fund gemacht. Währenddessen bangt ein nervöser Peruaner um seine Einreise. Zudem treffen Hunderte Sendungen ein, die mit einer gefährlichen Droge kontaminiert sind.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S03E04</episode-num>
+    <rating>
+      <value>A14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205043500 +0000" stop="20261205051500 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Folge 67</sub-title>
+    <desc lang="de">Die Demokratische Republik Kongos ist gespickt mit den Überresten einer sehr wechselhaften Regentschaft. Heruntergekommene Gebäude und ein zerfallenes Stadion gehen auf den alten Machthaber Mobutu Sese Seko zurück.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S08E01</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205051500 +0000" stop="20261205061000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Paradise Lost</sub-title>
+    <desc lang="de">Das San-Juan-Gebirge im US-Bundesstaat Colorado ist ein Zeugnis von zerstörten Träumen des großen Geldes durch den Goldrausch. Auch der verlassene Ort Horse Sand Fort vor der Südküste Englands weist auf eine rege Geschichte hin.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S08E02</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205061000 +0000" stop="20261205070000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Murder in Martinique</sub-title>
+    <desc lang="de">Erkundet wird das Château Aubéry auf der Insel Martinique. Dabei geht es um einen Drahtzieher.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S12E01</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205070000 +0000" stop="20261205075000 +0000"><title lang="de">Strangest Things</title>
+    <sub-title lang="de">Folge 21</sub-title>
+    <desc lang="de">Die Entdeckung des nahezu unversehrten Grabes von Tutanchamun vor 100 Jahren war eine Weltsensation. Doch seit einer Restaurierung im Jahr 2015 gibt es den begründeten Verdacht, dass dieses ursprünglich für jemand anderen angefertigt wurde.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S03E01</episode-num>
+    <rating>
+      <value>9</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205075000 +0000" stop="20261205084500 +0000"><title lang="de">Strangest Things</title>
+    <sub-title lang="de">Folge 22</sub-title>
+    <desc lang="de">Auf der Osterinsel gibt ein geheimnisvoller Moai namens Tukuturi Rätsel auf. In den Wirren des Kalten Krieges entsteht das Avrocar - ein Fluggerät wie aus einem Scienc-Fiction-Film. Mesmers wundersamer Baquet soll einst Heilung gebracht haben.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S03E02</episode-num>
+    <rating>
+      <value>9</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205084500 +0000" stop="20261205093500 +0000"><title lang="de">Marvellous Machines</title>
+    <sub-title lang="de">Künstliche Intelligenz</sub-title>
+    <desc lang="de">Tony erforscht künstliche Intelligenz, einschließlich eines humanoiden Roboters.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205093500 +0000" stop="20261205102000 +0000"><title lang="de">Marvellous Machines</title>
+    <sub-title lang="de">Die grüne Revolution</sub-title>
+    <desc lang="de">Das CERN erforscht mit dem Hadronen-Speicherring die Urkraft des Universums. Parallel dazu schreitet die Grüne Revolution weiter voran: von Wasserstoffautos und CO₂-freien Elektroflugzeugen bis hin zu Gezeitenturbinen zur Energiegewinnung.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205102000 +0000" stop="20261205111500 +0000"><title lang="de">Faszination LKW</title>
+    <sub-title lang="de">Lastwagen im Minutentakt - Das größte LKW-Werk der Welt</sub-title>
+    <desc lang="de">Mit über 11.000 Mitarbeitern ist das Mercedes-Benz-Werk in Wörth die größte Lkw-Fabrik der Welt. Jeden Tag laufen hier mehr als 400 voll fahrtüchtige Lastkraftwagen vom Band. Von Wörth am Rhein aus werden sie in die ganze Welt exportiert.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205111500 +0000" stop="20261205121000 +0000"><title lang="de">Luxusautos</title>
+    <sub-title lang="de">Ein Mann. Ein Motor. Eine Legende. - AMG</sub-title>
+    <desc lang="de">Seit 1976 hat die zu Mercedes-Benz gehörende Autoschmiede AMG ihren Sitz in Affalterbach. Es wird ein Blick hinter die Kulissen des Motorenwerks geworfen und die Produktion der Hochleistungsautomobile bis zur fertigen Karosserie begleitet.</desc>
+    <category lang="de">Auto</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205121000 +0000" stop="20261205130500 +0000"><title lang="de">Mega-Maschinen</title>
+    <sub-title lang="de">Die Motorradfabrik - Ein Superbike entsteht</sub-title>
+    <desc lang="de">Im BMW-Werk in Berlin-Spandau wird bereits seit 47 Jahren eine Vielfalt an weltweit exportierten Zweirädern gefertigt. Darunter befinden sich auch wendige Cross-Maschinen, sportliche Cruiser oder umweltfreundliche Elektro-Motorräder.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205130500 +0000" stop="20261205140000 +0000"><title lang="de">Traumzüge</title>
+    <sub-title lang="de">Seven Stars</sub-title>
+    <desc lang="de">Die Sendung zeigt eine Reise an Bord einer der teuersten und begehrtesten Zugfahrten der Welt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E03</episode-num>
+    <rating>
+      <value>9</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205140000 +0000" stop="20261205145000 +0000"><title lang="de">Traumzüge</title>
+    <sub-title lang="de">Frecciarossa und Italo EVO</sub-title>
+    <desc lang="de">Die Dokumentation stellt zwei italienische Highspeed-Züge vor. Der staatliche Frecciarossa 1000 und der privat betriebene Italo EVO konkurrieren auf den gleichen Bahnhöfen und Strecken um Kunden. Sie zeichnen sich durch Technik und Eleganz aus.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S03E06</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205145000 +0000" stop="20261205152000 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Ominöse Brettspiele</sub-title>
+    <desc lang="de">Eine Frau aus Hongkong wird verdächtigt, da sie zur Besichtigung eines zerstörten Hauses anreist.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S10E09</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205152000 +0000" stop="20261205154500 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Verzockt</sub-title>
+    <desc lang="de">Die Beamten ertappen einen Drogenschmuggler aus Brasilien und ein Mann flieht vor Kredithaien.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S10E10</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205154500 +0000" stop="20261205160500 +0000"><title lang="de">Border Patrol New Zealand</title>
+    <sub-title lang="de">Liebesgrüße aus Litauen</sub-title>
+    <desc lang="de">Der Zoll findet eine große Menge Zigaretten und ein liebeskranker Litauer bittet um Nachsicht.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E01</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205160500 +0000" stop="20261205163500 +0000"><title lang="de">Border Patrol New Zealand</title>
+    <sub-title lang="de">DJ Trickreich</sub-title>
+    <desc lang="de">Ein nigerianischer Staatsbürger wird mit Grenzschutzbeamten konfrontiert. Der Zoll findet ein äußerst verdächtiges Paket aus Afrika. Währenddessen spricht die Einwanderungsbehörde mit einem DJ, der versucht, ohne Visum zu arbeiten.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E02</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205163500 +0000" stop="20261205170000 +0000"><title lang="de">Border Patrol New Zealand</title>
+    <sub-title lang="de">Brexit mal anders</sub-title>
+    <desc lang="de">In dieser Folge versucht ein britischer Staatsbürger, sein Land zu verlassen. Außerdem trifft im Postzentrum ein mysteriöses Paket ein und Beamte vom Zoll und Polizei sind auf der Suche nach einem Boot in der Bay of Islands.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E03</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205170000 +0000" stop="20261205173000 +0000"><title lang="de">Border Patrol New Zealand</title>
+    <sub-title lang="de">Katzenjammer</sub-title>
+    <desc lang="de">In dieser Folge entdecken die Beamten eine lebende Katze im Handgepäck einer Touristin. Außerdem wird ein unscheinbares Plüschtier als Drogenversteck entlarvt und die Einsatzkräfte müssen zwei Einheimische auf dem Wasser wieder zur Vernunft bringen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E04</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205173000 +0000" stop="20261205182500 +0000"><title lang="de">Spezialfahrzeuge</title>
+    <sub-title lang="de">Der Löschgigant - Hightech am Flughafen</sub-title>
+    <desc lang="de">Am Flughafen Berlin-Brandenburg befindet sich eine der modernsten Feuerwachen Deutschlands. Ein wichtiges Arbeitsinstrument dabei ist ein spezielles Hightech-Löschfahrzeug - entwickelt im baden-württembergischen Giengen.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205182500 +0000" stop="20261205191500 +0000"><title lang="de">Legenden auf Rädern - die Jagd nach den Millionen-Oldtimern</title>
+    <desc lang="de">Sie glitzern wie Schätze und atmen den Geist vergangener Zeiten. Hinter dem Steuer dieser Legenden saßen Helden, die Geschichte schrieben. Heute jagen Sammler auf der ganzen Welt nach den seltensten Exemplaren - und zahlen dafür fast jeden Preis.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205191500 +0000" stop="20261205201000 +0000"><title lang="de">Legenden auf Rädern - Vom Jugendtraum zum Klassiker</title>
+    <desc lang="de">Was macht ein Auto zur Legende? Wir begleiten Menschen, für die Klassiker weit mehr sind als Fortbewegungsmittel. Ein Sotheby's-Experte, ein Porsche-Sammler und ein Autojäger geben Einblicke in eine Welt voller Leidenschaft und Erinnerungen.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205201000 +0000" stop="20261205210500 +0000"><title lang="de">Was wirklich geschah</title>
+    <sub-title lang="de">Was wirklich geschah: Folge 9</sub-title>
+    <desc lang="de">Mithilfe von 3D-Grafiken werden drei Katastrophen rekonstruiert: die tödlichen Fehler der Boeing 737 MAX, das Kentern der Ölplattform Alexander L. Kielland aufgrund eines Materialfehlers sowie der verheerende Brand der Kathedrale Notre-Dame.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S02E01</episode-num>
+    <rating>
+      <value>TV14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205210500 +0000" stop="20261205220500 +0000"><title lang="de">Was wirklich geschah</title>
+    <sub-title lang="de">Was wirklich geschah: Folge 10</sub-title>
+    <desc lang="de">Drei weitere Katastrophen werden näher beleuchtet: die Explosion des Space-Shuttle "Challenger" 1986, das Seilbahnunglück in Italien 2021 aufgrund technischer Manipulationen sowie der verheerende Einsturz der Eishalle von Bad Reichenhall 2006.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <rating>
+      <value>TV14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205220500 +0000" stop="20261205230500 +0000"><title>Blackout - Wenn es in Deutschland dunkel wird</title>
+    <category>Documentary</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261205230500 +0000" stop="20261206000000 +0000"><title lang="de">In den Wald oder in den Keller? Trainieren für den Krisenfall</title>
+    <desc lang="de">Die Reportage beleuchtet die Prepper-Szene in Deutschland. Sie stellt die gegensätzlichen Philosophien der "Bug-Out-Prepper", die im Ernstfall in die Wildnis fliehen, und der "Bug-In-Prepper", die Schutzbunker im Keller bauen, gegenüber.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206000000 +0000" stop="20261206004500 +0000"><title lang="de">Hitlers Krieg im Osten - 1941-1943</title>
+    <sub-title lang="de">Folge 1</sub-title>
+    <desc lang="de">Am 22. Juni 1941 überfällt Deutschland die Sowjetunion. Hitler bricht den Nichtangriffspakt mit Stalin und entfesselt einen Vernichtungskrieg gegen Slawen und Juden. Er will Lebensraum im Osten schaffen. Was treibt Hitler an? Ist es Größenwahn, Rassenhass, militärischer Weitblick? Wie kann er seine Generäle für sein Vorhaben gewinnen? Das Wetter, der Widerstand der Roten Armee und der Kriegseintritt der USA treiben die Wehrmacht bis 1943 an der Ostfront in die Defensive.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206004500 +0000" stop="20261206013000 +0000"><title lang="de">Hitlers Krieg im Osten - 1941-1943</title>
+    <sub-title lang="de">Folge 2</sub-title>
+    <desc lang="de">Am 22. Juni 1941 überfällt Deutschland die Sowjetunion. Hitler bricht den Nichtangriffspakt mit Stalin und entfesselt einen Vernichtungskrieg gegen Slawen und Juden. Er will Lebensraum im Osten schaffen – im größten Land der Welt. Was treibt Hitler an? Größenwahn, Rassenhass, militärischer Weitblick? Wie kann er seine Generäle für sein Vorhaben gewinnen? Das Wetter, der Widerstand der Roten Armee und der Kriegseintritt der USA treiben die Wehrmacht bis 1943 an der Ostfront in die Defensive.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206013000 +0000" stop="20261206021500 +0000"><title lang="de">Was wirklich geschah</title>
+    <sub-title lang="de">Was wirklich geschah: Folge 9</sub-title>
+    <desc lang="de">Mithilfe von 3D-Grafiken werden drei Katastrophen rekonstruiert: die tödlichen Fehler der Boeing 737 MAX, das Kentern der Ölplattform Alexander L. Kielland aufgrund eines Materialfehlers sowie der verheerende Brand der Kathedrale Notre-Dame.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S02E01</episode-num>
+    <rating>
+      <value>TV14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206021500 +0000" stop="20261206030000 +0000"><title lang="de">Was wirklich geschah</title>
+    <sub-title lang="de">Was wirklich geschah: Folge 10</sub-title>
+    <desc lang="de">Drei weitere Katastrophen werden näher beleuchtet: die Explosion des Space-Shuttle "Challenger" 1986, das Seilbahnunglück in Italien 2021 aufgrund technischer Manipulationen sowie der verheerende Einsturz der Eishalle von Bad Reichenhall 2006.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <rating>
+      <value>TV14</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206030000 +0000" stop="20261206034500 +0000"><title>Blackout - Wenn es in Deutschland dunkel wird</title>
+    <category>Documentary</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206034500 +0000" stop="20261206043000 +0000"><title lang="de">In den Wald oder in den Keller? Trainieren für den Krisenfall</title>
+    <desc lang="de">Die Reportage beleuchtet die Prepper-Szene in Deutschland. Sie stellt die gegensätzlichen Philosophien der "Bug-Out-Prepper", die im Ernstfall in die Wildnis fliehen, und der "Bug-In-Prepper", die Schutzbunker im Keller bauen, gegenüber.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206043000 +0000" stop="20261206051500 +0000"><title lang="de">Lost Ships</title>
+    <sub-title lang="de">Die Bismarck</sub-title>
+    <desc lang="de">Der Film rekonstruiert anhand von Tauchgängen zu den Wracks die historischen Ereignisse rund um das Versinken der Schiffe HMS Hood und der Bismarck im Mai 1941. Beide waren Flaggschiffe und sanken binnen weniger Minuten.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E03</episode-num>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206051500 +0000" stop="20261206060500 +0000"><title lang="de">Lost Ships</title>
+    <sub-title lang="de">Die Gustloff - Savage Revenge</sub-title>
+    <desc lang="de">Die Wilhelm Gustloff war das erste Kreuzfahrtschiff, das das NS-Regime für Urlaubsreisen erbaute. Im Januar 1945 sind die Tage vergnügter Kreuzfahrten längst vorbei - das Schiff ist die letzte Hoffnung Tausender, vor der Roten Armee zu fliehen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E05</episode-num>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206060500 +0000" stop="20261206070000 +0000"><title lang="de">Mayday</title>
+    <sub-title lang="de">Sturzflug in den Pazifik</sub-title>
+    <desc lang="de">Die Ermittler entdecken, dass der Alaska Airlines Flug 261 am 31. Januar 2000 in den Pazifischen Ozean stürzte, weil eine spitz zulaufende Mutter am Höhenleitwerksschaft versagt hatte, sodass die Ruder nicht mehr funktionierten.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S22E05</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206070000 +0000" stop="20261206072500 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Ominöse Brettspiele</sub-title>
+    <desc lang="de">Eine Frau aus Hongkong wird verdächtigt, da sie zur Besichtigung eines zerstörten Hauses anreist.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S10E09</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206072500 +0000" stop="20261206075000 +0000"><title lang="de">Border Patrol Neuseeland</title>
+    <sub-title lang="de">Verzockt</sub-title>
+    <desc lang="de">Die Beamten ertappen einen Drogenschmuggler aus Brasilien und ein Mann flieht vor Kredithaien.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S10E10</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206075000 +0000" stop="20261206082000 +0000"><title lang="de">Border Patrol New Zealand</title>
+    <sub-title lang="de">Liebesgrüße aus Litauen</sub-title>
+    <desc lang="de">Der Zoll findet eine große Menge Zigaretten und ein liebeskranker Litauer bittet um Nachsicht.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E01</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206082000 +0000" stop="20261206084500 +0000"><title lang="de">Border Patrol New Zealand</title>
+    <sub-title lang="de">DJ Trickreich</sub-title>
+    <desc lang="de">Ein nigerianischer Staatsbürger wird mit Grenzschutzbeamten konfrontiert. Der Zoll findet ein äußerst verdächtiges Paket aus Afrika. Währenddessen spricht die Einwanderungsbehörde mit einem DJ, der versucht, ohne Visum zu arbeiten.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E02</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206084500 +0000" stop="20261206091500 +0000"><title lang="de">Border Patrol New Zealand</title>
+    <sub-title lang="de">Brexit mal anders</sub-title>
+    <desc lang="de">In dieser Folge versucht ein britischer Staatsbürger, sein Land zu verlassen. Außerdem trifft im Postzentrum ein mysteriöses Paket ein und Beamte vom Zoll und Polizei sind auf der Suche nach einem Boot in der Bay of Islands.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E03</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206091500 +0000" stop="20261206094000 +0000"><title lang="de">Border Patrol New Zealand</title>
+    <sub-title lang="de">Katzenjammer</sub-title>
+    <desc lang="de">In dieser Folge entdecken die Beamten eine lebende Katze im Handgepäck einer Touristin. Außerdem wird ein unscheinbares Plüschtier als Drogenversteck entlarvt und die Einsatzkräfte müssen zwei Einheimische auf dem Wasser wieder zur Vernunft bringen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S11E04</episode-num>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206094000 +0000" stop="20261206102000 +0000"><title lang="de">Traumzüge</title>
+    <sub-title lang="de">Seven Stars</sub-title>
+    <desc lang="de">Die Sendung zeigt eine Reise an Bord einer der teuersten und begehrtesten Zugfahrten der Welt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E03</episode-num>
+    <rating>
+      <value>9</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206102000 +0000" stop="20261206111500 +0000"><title lang="de">Traumzüge</title>
+    <sub-title lang="de">Frecciarossa und Italo EVO</sub-title>
+    <desc lang="de">Die Dokumentation stellt zwei italienische Highspeed-Züge vor. Der staatliche Frecciarossa 1000 und der privat betriebene Italo EVO konkurrieren auf den gleichen Bahnhöfen und Strecken um Kunden. Sie zeichnen sich durch Technik und Eleganz aus.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S03E06</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206111500 +0000" stop="20261206121000 +0000"><title lang="de">Spezialfahrzeuge</title>
+    <sub-title lang="de">Der Löschgigant - Hightech am Flughafen</sub-title>
+    <desc lang="de">Am Flughafen Berlin-Brandenburg befindet sich eine der modernsten Feuerwachen Deutschlands. Ein wichtiges Arbeitsinstrument dabei ist ein spezielles Hightech-Löschfahrzeug - entwickelt im baden-württembergischen Giengen.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206121000 +0000" stop="20261206130500 +0000"><title lang="de">Legenden auf Rädern - die Jagd nach den Millionen-Oldtimern</title>
+    <desc lang="de">Sie glitzern wie Schätze und atmen den Geist vergangener Zeiten. Hinter dem Steuer dieser Legenden saßen Helden, die Geschichte schrieben. Heute jagen Sammler auf der ganzen Welt nach den seltensten Exemplaren - und zahlen dafür fast jeden Preis.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206130500 +0000" stop="20261206140000 +0000"><title lang="de">Legenden auf Rädern - Vom Jugendtraum zum Klassiker</title>
+    <desc lang="de">Was macht ein Auto zur Legende? Wir begleiten Menschen, für die Klassiker weit mehr sind als Fortbewegungsmittel. Ein Sotheby's-Experte, ein Porsche-Sammler und ein Autojäger geben Einblicke in eine Welt voller Leidenschaft und Erinnerungen.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206140000 +0000" stop="20261206145500 +0000"><title lang="de">Mega-Konstruktionen</title>
+    <sub-title lang="de">Las Vegas High Roller</sub-title>
+    <desc lang="de">In dieser Sendung geht es um den "Las Vegas High Roller", der mit 167 Metern das höchste Riesenrad Nordamerikas ist. Der Bau des Rades fand an mehreren Standorten auf der ganzen Welt statt. Das Rad bietet eine atemberaubende Aussicht über Las Vegas.</desc>
+    <category lang="de">Science</category>
+    <rating>
+      <value>G</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206145500 +0000" stop="20261206155000 +0000"><title lang="de">Mission Possible - Städte der Zukunft</title>
+    <desc lang="de">Ein Rückblick aus der fiktiven Zukunft des Jahres 2075 auf unsere heutige Zeit: Wie wurden unsere Megacities aus Beton zu grünen Oasen? Mit wegweisenden Ideen: Schwammstädte, die Wasser speichern, statt darin zu versinken. Modulare Städte, die auf dem Meer schwimmen, um dem steigenden Pegel zu trotzen. Und biophile Architektur, die Menschen nicht nur in die Natur, sondern auch zueinander bringt. Faszinierende Ideen für eine CO₂-neutrale Welt.</desc>
+    <category lang="de">Science</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206155000 +0000" stop="20261206163000 +0000"><title lang="de">Mission Possible - Städte der Zukunft</title>
+    <desc lang="de">Wie hat die Menschheit den Weg in die CO₂-neutrale Welt des Jahres 2075 gefunden? Songdo in Südkorea ist die erste Smart City - vollständig vernetzt und nachhaltig. Ingenieure entwickeln fliegende E-Taxis und Straßen, auf denen Lkw ihre Batterien während der Fahrt selbst aufladen. Und im Meer wächst in Nemo's Garden Gemüse unter Wasser, während schwimmende Fischfarmen sich selbst mit Energie versorgen. Eine eindrucksvolle Reise durch die Ideen, die unseren Planeten schon heute ganz neu denken.</desc>
+    <category lang="de">Science</category>
+    <episode-num system="onscreen">S02E02</episode-num>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206163000 +0000" stop="20261206173000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">To Catch a Predator / The Secret Bunker</sub-title>
+    <desc lang="de">Einst stand ein berüchtigtes Gefängnis auf der Cockatoo-Insel, welche vor Australien liegt. Ein anderer "Lost Place" ist eine Ruine im Golf von Mexiko, um die sich Fragen drehen. Ein verlassener Gebäudekomplex ist im Ljulin-Gebirge zu finden.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S08E07</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206173000 +0000" stop="20261206182500 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">The Battle of San Pietro</sub-title>
+    <desc lang="de">Die Sendung zeigt eine Erkundung italienischer Ruinen, die von Hollywood verewigt wurden. Außerdem geht es in eine zerfallende chilenische Stadt mit zwei Leben und einem brutalen schottischen Relikt, dessen Gebete unbeantwortet blieben.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S08E08</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206182500 +0000" stop="20261206191500 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Divine Intervention</sub-title>
+    <desc lang="de">In der Sendung werden verschiedene Gebiete auf der ganzen Welt besucht, die vergessen wurden. An der Südspitze von Bali gibt es Ruinen, die mit Graffiti bedeckt sind, in Belgien die Reste einer Festung aus Stahlbeton und vieles mehr.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S08E09</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206191500 +0000" stop="20261206201000 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Shadow of the Wars</sub-title>
+    <desc lang="de">In der Nähe der US-Kleinstadt Bethlehem beschäftigte einst ein Industriegigant tausende Menschen. Inzwischen sind davon nur noch zerfallene Türme übrig. In England liegt die Ruine einer Kirche, um die sich viele Geheimnisse ranken.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S08E10</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206201000 +0000" stop="20261206210500 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Folge 77</sub-title>
+    <desc lang="de">Auf der Insel Peleliu sind heute die Relikte von zahlreichen militärischen Gebäuden zu finden. Vor St. Petersburg liegt die Festung Fort Alexander, die zur Verteidigung errichtet wurde. In Rumänien liegen die Ruinen eines alten Gefängnisses.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S08E11</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206210500 +0000" stop="20261206220500 +0000"><title lang="de">Lost Places</title>
+    <sub-title lang="de">Before The Crown</sub-title>
+    <desc lang="de">Malta war einst eine britische Kolonie und als Marinestützpunkt ein sehr wichtiger Ort für Großbritannien und seine Verbündeten. Doch hier befand sich auch ein geheimer Rückzugsort für die zukünftige Königin Elisabeth II.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S08E12</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206220500 +0000" stop="20261206230500 +0000"><title lang="de">Die Welt in Flammen</title>
+    <sub-title lang="de">1939-1940</sub-title>
+    <desc lang="de">Die Dokumentation beleuchtet, wie der Zweite Weltkrieg in verschiedenen Nationen seinen Anfang nahm.</desc>
+    <category lang="de">History</category>
+  </programme><programme channel="N24DOKU.de (m3u4u)" start="20261206230500 +0000" stop="20261207000000 +0000"><title lang="de">Die Welt in Flammen</title>
+    <sub-title lang="de">1940-1941</sub-title>
+    <desc lang="de">Japan befindet sich im Krieg mit China und Nazi-Deutschland nimmt große Teile Europas ein.</desc>
+    <category lang="de">History</category>
   </programme><programme channel="NDRHHHD.de (m3u4u)" start="20261203234500 +0000" stop="20261204001000 +0000"><title lang="de">Ein kurzes Leben lang</title>
     <sub-title lang="de">Der Anfang vom Anfang</sub-title>
     <desc lang="de">Günther und Bettina sind verheiratet, leben aber schon lange getrennt. Hilde will die beiden wieder zusammenführen. Trickreich fädelt sie ein Rendezvous ein, das nach Bettinas anfänglichem Widerstand tatsächlich zur Versöhnung führt.</desc>
