@@ -3,21 +3,7 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2300002KX_20250107T155313SQUARE.png" />
   </channel><channel id="DE3400005QJ"><display-name>Abschnitt 40 / GSG9</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3400005QJ_20251209T125838SQUARE.png" />
-  </channel><programme channel="DE2300002KX" start="20261205071458 +0000" stop="20261205074518 +0000"><title>The Tribe</title>
-    <sub-title>Eine Welt ohne Erwachsene: Die Strafe</sub-title>
-    <desc>Megas Plan ist aufgegangen, er bringt Jay sogar dazu, sich öffentlich für seine „Missetaten“ auf Citynet zu entschuldigen. Doch das scheint Mega noch nicht zu reichen, er hat noch weitere Pläne mit Amber und Jay. Und auch in Liberty geht es hoch her. Ram erzählt Ruby, dass Slade gar nicht krank ist. Er hatte sich diese Lüge nur aus den Fingern gesogen, damit sie seine Computer in Ruhe lässt. Ruby ist natürlich außer sich. Derweil versucht Sammy immer noch, Gel zu beeindrucken. Auch diesmal sind seine Bemühungen nicht von Erfolg gekrönt. Im Gegenteil, er schießt weit über das Ziel hinaus und bekommt auch prompt die Quittung dafür.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
-    <rating>
-      <value>6</value>
-    </rating>
-  </programme><programme channel="DE2300002KX" start="20261205074518 +0000" stop="20261205081538 +0000"><title>The Tribe</title>
-    <sub-title>Eine Welt ohne Erwachsene: Ram, der Retter?</sub-title>
-    <desc>Ruby ist noch immer sauer auf Slade, da er sie belogen hat. Sie weigert sich sogar, überhaupt mit ihm zu reden. Doch das sind relativ kleine Probleme im Vergleich zu den Sorgen, die sich die Mall-Rats um Amber und Jay machen. Die beiden sind noch immer in Megas Händen. Die Mall-Rats hoffen verzweifelt, dass Ram ihnen helfen kann. Er setzt alles daran, in Megas Computerprogramm einzudringen und das Programm zu manipulieren. Zuerst sieht es auch ganz gut aus, doch dann bricht Megas Computer zusammen. Hat die Zeit gereicht, konnte er Megas System unschädlich machen? Ein banges Warten beginnt.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
-    <rating>
-      <value>6</value>
-    </rating>
-  </programme><programme channel="DE2300002KX" start="20261205081538 +0000" stop="20261205084533 +0000"><title>The Tribe</title>
+  </channel><programme channel="DE2300002KX" start="20261205081538 +0000" stop="20261205084533 +0000"><title>The Tribe</title>
     <sub-title>Eine Welt ohne Erwachsene: Wer bin ich?</sub-title>
     <desc>Amber und die Mall-Rats versuchen, Jay zu helfen, sein Gedächtnis wiederzubekommen. Doch diese Bemühungen scheinen aussichtslos, es gibt kein Zeichen des Erkennens oder Erinnerns. Derweil machen sich die Rebellen aus Liberty unter Slades Führung auf in Richtung Stadt. Ihr Plan sieht vor, dass sich Ram in Megas Computersystem hackt und die Stromversorgung der Stadt unterbricht. Dadurch könnten sie den Megas Schutzwall durchbrechen. Wird er es schaffen?</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
@@ -66,12 +52,19 @@
     <rating>
       <value>6</value>
     </rating>
-  </programme><programme channel="DE3400005QJ" start="20261205070501 +0000" stop="20261205075033 +0000"><title>Abschnitt 40</title>
-    <sub-title>Zwangsmaßnahmen S04E06</sub-title>
-    <desc>Unter Führung von Egon rücken Kerstin, Sonja und Alex zu einem Routine-Einsatz aus: Sie sollen eine Zwangsräumung absichern. Doch vor Ort erwartet sie eine Überraschung: das junge Paar, Maren und Thorsten Guthoff, weiß von keinen Mietrückständen oder einer Zwangsräumung. Der Gerichtsvollzieher ist ...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263994302_15_20261007T225453066Z_86_imageprocessorclient-tvplus-linear-b5879c6c6-pjh7n.jpeg" />
+  </programme><programme channel="DE2300002KX" start="20261205133622 +0000" stop="20261205140642 +0000"><title>The Tribe</title>
+    <sub-title>Eine Welt ohne Erwachsene: Geteert und gefedert</sub-title>
+    <desc>Bray und Amber werden von den Rufen einer wütenden Meute geweckt – Alice dagegen von Neds Schnarchen. An diesem Morgen gibt es einiges, über dass sie nachdenken muss. Moz und ihre Mosquito-Mädchen haben die anderen aufgehetzt: Sie verlangen lautstark, dass der Guardian ausgeliefert wird. Sie wollen endlich Rache! Doch Amber hält eine flammende Rede, die die Menge schließlich beruhigt. Doch für wie lange? Und auch May muss sich vor den Rachegelüsten anderer schützen. Was ihr leider nicht gelingt.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
     <rating>
-      <value>NA</value>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="DE2300002KX" start="20261205140642 +0000" stop="20261205143702 +0000"><title>The Tribe</title>
+    <sub-title>Eine Welt ohne Erwachsene: Lukes gerechte Strafe</sub-title>
+    <desc>Luke wird zum Guardian in den Käfig gesperrt, wo er erst einmal sicher ist, bis es zur Verhandlung kommt. Bray möchte, dass Amber den Vorsitz bei der Gerichtsverhandlung übernimmt, doch sie will nichts davon wissen. Es reicht ihr, heraus zu finden, wer May geteert und gefedert hat. Dummerweise verplappert sich Lex und so ist die Stimmung zwischen ihm und Tai-San mal wieder schlecht. Schlecht ist auch die Stimmung auf der Straße, als Bray der wütenden Menge eröffnet, dass der Guardian nicht verurteilt werden kann, da er krank ist. Ebony kann die Gemüter in letzter Sekunde beruhigen, indem sie dafür Lukes Prozess ankündigt, bei dem sie persönlich die Anklage übernehmen will. Das überzeugt Amber endlich davon, den Vorsitz bei der Verhandlung zu übernehmen.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
+    <rating>
+      <value>6</value>
     </rating>
   </programme><programme channel="DE3400005QJ" start="20261205075033 +0000" stop="20261205083632 +0000"><title>Abschnitt 40</title>
     <sub-title>Amoklage S04E07</sub-title>
@@ -126,6 +119,13 @@
     <sub-title>Faust in der Tasche S04E01</sub-title>
     <desc>Aggressive Jugendliche pöbeln gegen den Wirt, der sie in sein Lokal nicht reinlassen will. Bald ist die Lage klar: Einige Neonazis feiern den Führergeburtstag, draußen beziehen die Autonomen Stellung.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263994110_6_20261007T225452697Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-75n7d.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme><programme channel="DE3400005QJ" start="20261205135818 +0000" stop="20261205144413 +0000"><title>Abschnitt 40</title>
+    <sub-title>Geständnisse S04E02</sub-title>
+    <desc>Die Kollegen vom Abschnitt 40 werden mit einem älteren Herrn konfrontiert, der behauptet, seine Nichte Vanessa sei entführt worden. Doch die Beamten ahnen, dass die Entführung nur vorgetäuscht ist.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263995647_5_20261007T225452597Z_117_imageprocessorclient-tvplus-linear-b5879c6c6-skq5g.jpeg" />
     <rating>
       <value>NA</value>
     </rating>
@@ -71666,17 +71666,7 @@
     <icon src="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" />
   </channel><channel id="6866525c8a412a0e95c438b4"><display-name>Dyn Sport Mix</display-name>
     <icon src="https://images.pluto.tv/channels/6866525c8a412a0e95c438b4/colorLogoPNG_1753770799796.png" />
-  </channel><programme channel="64b67f0424ade50008a3be17" start="20261205034000 +0000" stop="20261205060000 +0000"><title>Darts</title>
-    <live />
-    <episode-num system="original-air-date">20261205034000 +0000</episode-num>
-    <desc>Übertragungen von aktuellen Wettbewerben aus der Welt des Darts.</desc>
-    <icon src="https://images.pluto.tv/series/6527b59f3e6938001ac28043/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
-    <sub-title>Cazoo Masters: Halbfinals &amp; Finale</sub-title>
-    <category>Series</category>
-    <category>Sports</category>
-  </programme><programme channel="64b67f0424ade50008a3be17" start="20261205060000 +0000" stop="20261205103300 +0000"><title>Darts</title>
+  </channel><programme channel="64b67f0424ade50008a3be17" start="20261205060000 +0000" stop="20261205103300 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261205060000 +0000</episode-num>
     <desc>Übertragungen von aktuellen Wettbewerben aus der Welt des Darts.</desc>
@@ -71684,8 +71674,8 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>European Darts Grand Prix - Tag 3 (Session 1)</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="64b67f0424ade50008a3be17" start="20261205103300 +0000" stop="20261205142900 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261205103300 +0000</episode-num>
@@ -71694,8 +71684,8 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>European Darts Trophy - Tag 3 - Session 2</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="64b67f0424ade50008a3be17" start="20261205142900 +0000" stop="20261205185400 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261205142900 +0000</episode-num>
@@ -71704,8 +71694,8 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>European Darts Grand Prix - Tag 3 (Session 1)</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="64b67f0424ade50008a3be17" start="20261205185400 +0000" stop="20261205224900 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261205185400 +0000</episode-num>
@@ -71714,8 +71704,8 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>European Darts Trophy - Tag 3 - Session 2</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="64b67f0424ade50008a3be17" start="20261205224900 +0000" stop="20261206031300 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261205224900 +0000</episode-num>
@@ -71724,28 +71714,18 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>European Darts Grand Prix - Tag 3 (Session 1)</sub-title>
-    <category>Series</category>
     <category>Sports</category>
-  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205045200 +0000" stop="20261205065700 +0000"><title>Volleyball Bundesliga Frauen</title>
+    <category>Series</category>
+  </programme><programme channel="64b67f0424ade50008a3be17" start="20261206031300 +0000" stop="20261206060000 +0000"><title>PDC World Series of Darts</title>
     <live />
-    <episode-num system="original-air-date">20261205045200 +0000</episode-num>
-    <desc>Dresdner SC gegen Allianz MTV Stuttgart heute live in der DEKRA 1. Volleyball Bundesliga Frauen. Die Partie in der VBL findet am Samstag, 10. Oktober 2026, statt. Die Übertragung beginnt um 17:40 Uhr.</desc>
-    <icon src="https://images.pluto.tv/series/68aee704d2b4de67e6c650f9/tile_1756321775737.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261206031300 +0000</episode-num>
+    <desc>Dein Darts-Sender mit den besten Spielern der Welt und ausgewählten, exklusiven Live-Übertragungen und Highlight-Shows.</desc>
+    <icon src="https://images.pluto.tv/series/6a7ca729b1765d7e434752b4/tile_1786554154063.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">68aee704d2b4de67e6c650f9</series-id>
-    <sub-title>Dresdner SC - Allianz MTV Stuttgart</sub-title>
-    <category>Series</category>
+    <series-id system="pluto">6a7ca729b1765d7e434752b4</series-id>
+    <sub-title>Finals - Day 4 Session 2</sub-title>
     <category>Sports</category>
-  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205065700 +0000" stop="20261205075700 +0000"><title>Dyn Highlights All Sports</title>
-    <live />
-    <episode-num system="original-air-date">20261205065700 +0000</episode-num>
-    <desc>Dyn Highlights All Sports.</desc>
-    <icon src="https://images.pluto.tv/series/68a60ff99889a990edd7bc13/tile_1755713532280.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">68a60ff99889a990edd7bc13</series-id>
-    <sub-title>Handball</sub-title>
     <category>Series</category>
-    <category>Sports</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205075700 +0000" stop="20261205102100 +0000"><title>Basketball: easyCredit BBL</title>
     <live />
     <episode-num system="original-air-date">20261205075700 +0000</episode-num>
@@ -71754,8 +71734,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ffa9889a990edd7bf0e</series-id>
     <sub-title>Fitness First Würzburg Baskets - Bayern München</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205102100 +0000" stop="20261205125900 +0000"><title>Tischtennis</title>
     <live />
     <episode-num system="original-air-date">20261205102100 +0000</episode-num>
@@ -71764,8 +71744,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a610029889a990edd7ce4a</series-id>
     <sub-title>Konferenz - Leapmotor Grand Opening - Viertelfinale Session 2</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205125900 +0000" stop="20261205135900 +0000"><title>Dyn Highlights All Sports</title>
     <live />
     <episode-num system="original-air-date">20261205125900 +0000</episode-num>
@@ -71774,8 +71754,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bc13</series-id>
     <sub-title>Handball</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205135900 +0000" stop="20261205163500 +0000"><title>Handball Bundesliga</title>
     <live />
     <episode-num system="original-air-date">20261205135900 +0000</episode-num>
@@ -71784,8 +71764,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bd5d</series-id>
     <sub-title>ThSV Eisenach - Füchse Berlin</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205163500 +0000" stop="20261205172000 +0000"><title>Dyn Highlights All Sports</title>
     <live />
     <episode-num system="original-air-date">20261205163500 +0000</episode-num>
@@ -71794,8 +71774,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bc13</series-id>
     <sub-title>Handball</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205172000 +0000" stop="20261205195000 +0000"><title>Bundesliga Basketball</title>
     <live />
     <episode-num system="original-air-date">20261205172000 +0000</episode-num>
@@ -71804,8 +71784,8 @@
     <date>19700101</date>
     <series-id system="pluto">6b0349f2b35c4d534270cab3</series-id>
     <sub-title>Niners Chemnitz - ROSTOCK SEAWOLVES</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205195000 +0000" stop="20261205220900 +0000"><title>Handball Bundesliga</title>
     <live />
     <episode-num system="original-air-date">20261205195000 +0000</episode-num>
@@ -71814,41 +71794,28 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bd5d</series-id>
     <sub-title>VFL Gummersbach - HBW Balingen-Weilstetten</sub-title>
-    <category>Series</category>
     <category>Sports</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205045126 +0000" stop="20261205054222 +0000"><title>NCIS: New Orleans: Die schützende Hand</title>
-    <episode-num system="onscreen">S07E03</episode-num>
-    <episode-num system="pluto">6a561f3c099657513da8ed2d</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Als ein Polizist des NOPD ermordet wird, nehmen Pride und das NCIS-Team es mit korrupten Polizisten auf, da das Opfer ein wichtiger Zeuge in mehreren Fällen übermäßiger Gewaltanwendung war.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Die schützende Hand</sub-title>
     <category>Series</category>
-    <category>Drama</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205054222 +0000" stop="20261205063323 +0000"><title>NCIS: New Orleans: Schwarze Schafe</title>
-    <episode-num system="onscreen">S07E04</episode-num>
-    <episode-num system="pluto">6a56208c09ad9261a9248548</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Während das NCIS-Team weiter den Mord an einem Beamten untersucht, der im Begriff war, Fehlverhalten innerhalb des NOPD aufzudecken.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Schwarze Schafe</sub-title>
+  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205220900 +0000" stop="20261206010000 +0000"><title>Basketball: easyCredit BBL</title>
+    <live />
+    <episode-num system="original-air-date">20261205220900 +0000</episode-num>
+    <desc>Aus dem Telekom Dome in Bonn, Deutschland.</desc>
+    <icon src="https://images.pluto.tv/series/68a60ffa9889a990edd7bf0e/tile_1755713534760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">68a60ffa9889a990edd7bf0e</series-id>
+    <sub-title>Telekom Baskets Bonn - ALBA BERLIN</sub-title>
+    <category>Sports</category>
     <category>Series</category>
-    <category>Drama</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205063323 +0000" stop="20261205072053 +0000"><title>NCIS: New Orleans: Gefahr aus der Tiefe (1)</title>
-    <episode-num system="onscreen">S07E05</episode-num>
-    <episode-num system="pluto">6a56208f09ad9261a924e761</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Pride und sein Team erkennen, dass es tödliche Folgen haben könnte, wenn das fehlende Schlüsselstück an Beweismaterial - eine streng geheime Hightech-Batterie - in die falschen Hände gerät.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Gefahr aus der Tiefe (1)</sub-title>
+  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261206010000 +0000" stop="20261206035100 +0000"><title>Basketball: easyCredit BBL</title>
+    <live />
+    <episode-num system="original-air-date">20261206010000 +0000</episode-num>
+    <desc>Aus der MHP Arena in Ludwigsburg, Deutschland.</desc>
+    <icon src="https://images.pluto.tv/series/68a60ffa9889a990edd7bf0e/tile_1755713534760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">68a60ffa9889a990edd7bf0e</series-id>
+    <sub-title>MHP Riesen Ludwigsburg - EWE Baskets Oldenburg</sub-title>
+    <category>Sports</category>
     <category>Series</category>
-    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205072053 +0000" stop="20261205081128 +0000"><title>NCIS: New Orleans: Gefahr aus der Tiefe (2)</title>
     <episode-num system="onscreen">S07E06</episode-num>
     <episode-num system="pluto">6a5621f20bd9448d818df648</episode-num>
@@ -71858,8 +71825,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Gefahr aus der Tiefe (2)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205081128 +0000" stop="20261205090134 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (1)</title>
     <episode-num system="onscreen">S07E07</episode-num>
     <episode-num system="pluto">6a5621f50bd9448d818e5861</episode-num>
@@ -71869,8 +71836,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Die Angst der Opfer (1)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205090134 +0000" stop="20261205095131 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (2)</title>
     <episode-num system="onscreen">S07E08</episode-num>
     <episode-num system="pluto">6a56235c920a04f6d7a02287</episode-num>
@@ -71880,8 +71847,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Die Angst der Opfer (2)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205095131 +0000" stop="20261205103845 +0000"><title>NCIS: New Orleans: Das Schiff der Verdammten (1)</title>
     <episode-num system="onscreen">S07E01</episode-num>
     <episode-num system="pluto">6a561f24099657513da702f1</episode-num>
@@ -71891,8 +71858,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Das Schiff der Verdammten (1)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205103845 +0000" stop="20261205112748 +0000"><title>NCIS: New Orleans: Das Schiff der Verdammten (2)</title>
     <episode-num system="onscreen">S07E02</episode-num>
     <episode-num system="pluto">6a561f27099657513da76504</episode-num>
@@ -71902,8 +71869,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Das Schiff der Verdammten (2)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205112748 +0000" stop="20261205121844 +0000"><title>NCIS: New Orleans: Die schützende Hand</title>
     <episode-num system="onscreen">S07E03</episode-num>
     <episode-num system="pluto">6a561f3c099657513da8ed2d</episode-num>
@@ -71913,8 +71880,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Die schützende Hand</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205121844 +0000" stop="20261205130945 +0000"><title>NCIS: New Orleans: Schwarze Schafe</title>
     <episode-num system="onscreen">S07E04</episode-num>
     <episode-num system="pluto">6a56208c09ad9261a9248548</episode-num>
@@ -71924,8 +71891,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Schwarze Schafe</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205130945 +0000" stop="20261205135715 +0000"><title>NCIS: New Orleans: Gefahr aus der Tiefe (1)</title>
     <episode-num system="onscreen">S07E05</episode-num>
     <episode-num system="pluto">6a56208f09ad9261a924e761</episode-num>
@@ -71935,8 +71902,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Gefahr aus der Tiefe (1)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205135715 +0000" stop="20261205144750 +0000"><title>NCIS: New Orleans: Gefahr aus der Tiefe (2)</title>
     <episode-num system="onscreen">S07E06</episode-num>
     <episode-num system="pluto">6a5621f20bd9448d818df648</episode-num>
@@ -71946,8 +71913,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Gefahr aus der Tiefe (2)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205144750 +0000" stop="20261205153756 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (1)</title>
     <episode-num system="onscreen">S07E07</episode-num>
     <episode-num system="pluto">6a5621f50bd9448d818e5861</episode-num>
@@ -71957,8 +71924,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Die Angst der Opfer (1)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205153756 +0000" stop="20261205162753 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (2)</title>
     <episode-num system="onscreen">S07E08</episode-num>
     <episode-num system="pluto">6a56235c920a04f6d7a02287</episode-num>
@@ -71968,8 +71935,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Die Angst der Opfer (2)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205162753 +0000" stop="20261205171507 +0000"><title>NCIS: New Orleans: Das Schiff der Verdammten (1)</title>
     <episode-num system="onscreen">S07E01</episode-num>
     <episode-num system="pluto">6a561f24099657513da702f1</episode-num>
@@ -71979,8 +71946,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Das Schiff der Verdammten (1)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205171507 +0000" stop="20261205180410 +0000"><title>NCIS: New Orleans: Das Schiff der Verdammten (2)</title>
     <episode-num system="onscreen">S07E02</episode-num>
     <episode-num system="pluto">6a561f27099657513da76504</episode-num>
@@ -71990,8 +71957,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Das Schiff der Verdammten (2)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205180410 +0000" stop="20261205185506 +0000"><title>NCIS: New Orleans: Die schützende Hand</title>
     <episode-num system="onscreen">S07E03</episode-num>
     <episode-num system="pluto">6a561f3c099657513da8ed2d</episode-num>
@@ -72001,8 +71968,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Die schützende Hand</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205185506 +0000" stop="20261205194607 +0000"><title>NCIS: New Orleans: Schwarze Schafe</title>
     <episode-num system="onscreen">S07E04</episode-num>
     <episode-num system="pluto">6a56208c09ad9261a9248548</episode-num>
@@ -72012,8 +71979,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Schwarze Schafe</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205194607 +0000" stop="20261205203337 +0000"><title>NCIS: New Orleans: Gefahr aus der Tiefe (1)</title>
     <episode-num system="onscreen">S07E05</episode-num>
     <episode-num system="pluto">6a56208f09ad9261a924e761</episode-num>
@@ -72023,8 +71990,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Gefahr aus der Tiefe (1)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205203337 +0000" stop="20261205212412 +0000"><title>NCIS: New Orleans: Gefahr aus der Tiefe (2)</title>
     <episode-num system="onscreen">S07E06</episode-num>
     <episode-num system="pluto">6a5621f20bd9448d818df648</episode-num>
@@ -72034,41 +72001,52 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Gefahr aus der Tiefe (2)</sub-title>
-    <category>Series</category>
     <category>Drama</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205045002 +0000" stop="20261205054115 +0000"><title>Numb3rs: Primzahlen</title>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <episode-num system="pluto">6a71ca691b0eb41a7e1916e3</episode-num>
+    <category>Series</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205212412 +0000" stop="20261205221418 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (1)</title>
+    <episode-num system="onscreen">S07E07</episode-num>
+    <episode-num system="pluto">6a5621f50bd9448d818e5861</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Ein 5-jähriges Kind wird entführt. Don und Terry leiten die Untersuchungen, aber Charlie muss ihnen helfen, der Kindesvater ist nämlich auch Mathematiker.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <desc>Als eine Marine-Therapeutin mit hoher Sicherheitsfreigabe ermordet wird, entdecken Pride und ihr Team, dass sie das System umging, um Opfern sexueller Gewalt Gerechtigkeit zu verschaffen.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Primzahlen</sub-title>
-    <category>Series</category>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Die Angst der Opfer (1)</sub-title>
     <category>Drama</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205054115 +0000" stop="20261205063350 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E06</episode-num>
-    <episode-num system="pluto">6a72fe62cd7852640bf28d02</episode-num>
+    <category>Series</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205221418 +0000" stop="20261205230415 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (2)</title>
+    <episode-num system="onscreen">S07E08</episode-num>
+    <episode-num system="pluto">6a56235c920a04f6d7a02287</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Don und sein Team müssen herausfinden, wer die Terrorismus-Bekämpfungs-Übung störte, bevor noch jemand stirbt.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <desc>Während Prides Team weiter zu einem Angriff auf eine Polizistin und dem Mord an ihrer Therapeutin ermittelt, nähert sich der NCIS einem Verdächtigen, der das System seit Jahren ausnutzt.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Weiches Ziel</sub-title>
-    <category>Series</category>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Die Angst der Opfer (2)</sub-title>
     <category>Drama</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205063350 +0000" stop="20261205072422 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E07</episode-num>
-    <episode-num system="pluto">6a72fe65cd7852640bf30035</episode-num>
+    <category>Series</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205230415 +0000" stop="20261205235448 +0000"><title>NCIS: New Orleans: Am helllichten Tag</title>
+    <episode-num system="onscreen">S07E09</episode-num>
+    <episode-num system="pluto">6a56235f920a04f6d7a084a0</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei einem Hauseinbruch wird ein Vater umgebracht. Don und sein Team ermitteln in mehreren Fällen von Raub in einer reichen Nachbarschaft.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <desc>Prides Team ist auf der Suche nach einem entführten 14-jährigen Mädchen. Sie entdecken, dass ihr Vater, der bald das Sorgerecht für sie erhalten wird, radikal abseits der Zivilisation lebt.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Konvergenz</sub-title>
-    <category>Series</category>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Am helllichten Tag</sub-title>
     <category>Drama</category>
+    <category>Series</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205235448 +0000" stop="20261206004243 +0000"><title>NCIS: New Orleans: Der Jäger</title>
+    <episode-num system="onscreen">S07E10</episode-num>
+    <episode-num system="pluto">6a5624c2f672c3d2df7349ad</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Als ein Unteroffizier von einem Scharfschützen erschossen wird, jagen Pride und der NCIS den Täter und merken, dass er wohl nicht allein handelt.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>00010101</date>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Der Jäger</sub-title>
+    <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205072422 +0000" stop="20261205081242 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E08</episode-num>
     <episode-num system="pluto">6a72ffcab1765d7e431fe234</episode-num>
@@ -72078,8 +72056,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Vor aller Augen</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205081242 +0000" stop="20261205090614 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E09</episode-num>
     <episode-num system="pluto">6a7309a1e65bfef07b654a4f</episode-num>
@@ -72089,8 +72067,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Giftig</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205090614 +0000" stop="20261205095700 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E10</episode-num>
     <episode-num system="pluto">6a731212925ff998a63d6f00</episode-num>
@@ -72100,8 +72078,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Knochen des Anstoßes</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205095700 +0000" stop="20261205105021 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E11</episode-num>
     <episode-num system="pluto">6a731215925ff998a63de233</episode-num>
@@ -72111,8 +72089,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Brandstiftung</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205105021 +0000" stop="20261205114529 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E12</episode-num>
     <episode-num system="pluto">6a731379b1765d7e43217104</episode-num>
@@ -72122,8 +72100,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Das Domino-Prinzip</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205114529 +0000" stop="20261205123921 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E13</episode-num>
     <episode-num system="pluto">6a731385b1765d7e4321e437</episode-num>
@@ -72133,8 +72111,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Doppelter Einsatz</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205123921 +0000" stop="20261205133426 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E14</episode-num>
     <episode-num system="pluto">6a7314e1de5e723940fec2af</episode-num>
@@ -72144,8 +72122,8 @@
     <date>20060127</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Blutige Ernte</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205133426 +0000" stop="20261205142659 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E15</episode-num>
     <episode-num system="pluto">6a7316491de8a69a11d24cd4</episode-num>
@@ -72155,8 +72133,8 @@
     <date>20060203</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Der Läufer</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205142659 +0000" stop="20261205152059 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E16</episode-num>
     <episode-num system="pluto">6a731919e65bfef07b673a99</episode-num>
@@ -72166,8 +72144,8 @@
     <date>20060303</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Protest</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205152059 +0000" stop="20261205161604 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E17</episode-num>
     <episode-num system="pluto">6a731eb9e65bfef07b6866fb</episode-num>
@@ -72177,8 +72155,8 @@
     <date>20060310</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Das zweite Gesicht</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205161604 +0000" stop="20261205170856 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E18</episode-num>
     <episode-num system="pluto">6a732021b1765d7e4323339a</episode-num>
@@ -72188,8 +72166,8 @@
     <date>20060331</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Im Krieg und in der Liebe</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205170856 +0000" stop="20261205180224 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E20</episode-num>
     <episode-num system="pluto">6a73272df672c3d2dfe4e07f</episode-num>
@@ -72199,8 +72177,8 @@
     <date>20060421</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Guns ‚n‘ Roses</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205180224 +0000" stop="20261205185450 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E21</episode-num>
     <episode-num system="pluto">6a732891d8618839a68368ef</episode-num>
@@ -72210,8 +72188,8 @@
     <date>20060208</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Die vierte Dimension</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205185450 +0000" stop="20261205194408 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E22</episode-num>
     <episode-num system="pluto">6a7329f9cd7852640b8ae576</episode-num>
@@ -72221,8 +72199,8 @@
     <date>20060505</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Backscatter</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205194408 +0000" stop="20261205203808 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E16</episode-num>
     <episode-num system="pluto">6a731919e65bfef07b673a99</episode-num>
@@ -72232,8 +72210,8 @@
     <date>20060303</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Protest</sub-title>
-    <category>Series</category>
     <category>Drama</category>
+    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205203808 +0000" stop="20261205213313 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E17</episode-num>
     <episode-num system="pluto">6a731eb9e65bfef07b6866fb</episode-num>
@@ -72243,90 +72221,41 @@
     <date>20060310</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Das zweite Gesicht</sub-title>
-    <category>Series</category>
     <category>Drama</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205045938 +0000" stop="20261205050047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">6b116d6684e6320c0f7cd537</episode-num>
-    <episode-num system="original-air-date">20261201000000 +0000</episode-num>
-    <desc>Ganz oben auf der Naughty List: Alex Molz &amp; Fabrice Neda! Am 18.12. fliegen beim Christmas Clash die Fäuste!</desc>
-    <icon src="https://images.pluto.tv/series/6b0fe0e05d083fefb9727d2f/tile_1796202722054.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20261201</date>
-    <series-id system="pluto">6b0fe0e05d083fefb9727d2f</series-id>
-    <sub-title>Bescherung im Boxring: Alex Molz vs. Fabrice Neda</sub-title>
     <category>Series</category>
-    <category>Human Interest</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205050047 +0000" stop="20261205053047 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E15</episode-num>
-    <episode-num system="pluto">6b118d6fed0903c8f7484d06</episode-num>
-    <episode-num system="original-air-date">19700101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <sub-title>LIVE &amp; EXKLUSIV</sub-title>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205213313 +0000" stop="20261205222605 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E18</episode-num>
+    <episode-num system="pluto">6a732021b1765d7e4323339a</episode-num>
+    <episode-num system="original-air-date">20060331000000 +0000</episode-num>
+    <desc>Das FBI ermittelt im Mordfall an einer iranischen Aktivistin, die auf U.S.-Boden ermordet wurde.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060331</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Im Krieg und in der Liebe</sub-title>
+    <category>Drama</category>
     <category>Series</category>
-    <category>Sports</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205053047 +0000" stop="20261205060047 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E15</episode-num>
-    <episode-num system="pluto">6b118d6fed0903c8f7484d06</episode-num>
-    <episode-num system="original-air-date">19700101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <sub-title>LIVE &amp; EXKLUSIV</sub-title>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205222605 +0000" stop="20261205231958 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E19</episode-num>
+    <episode-num system="pluto">6a732729f672c3d2dfe46d4c</episode-num>
+    <episode-num system="original-air-date">20060407000000 +0000</episode-num>
+    <desc>Don und sein Team ermitteln in einem Schulmassaker und werden von einem der Verdächtigen überrascht.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060407</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Dunkle Materie</sub-title>
+    <category>Drama</category>
     <category>Series</category>
-    <category>Sports</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205060047 +0000" stop="20261205063047 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="pluto">6acf364891d45be56555baa2</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205231958 +0000" stop="20261206001326 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E20</episode-num>
+    <episode-num system="pluto">6a73272df672c3d2dfe4e07f</episode-num>
+    <episode-num system="original-air-date">20060421000000 +0000</episode-num>
+    <desc>Don kommt tief ins Grübeln, als eine seiner Ex-Freundinnen tot aufgefunden wird.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060421</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Guns ‚n‘ Roses</sub-title>
+    <category>Drama</category>
     <category>Series</category>
-    <category>Sports</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205063047 +0000" stop="20261205070047 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E10</episode-num>
-    <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
-    <category>Sports</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205070047 +0000" stop="20261205072938 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E17</episode-num>
-    <episode-num system="pluto">6b11abee84f640b0f492b7bc</episode-num>
-    <episode-num system="original-air-date">19700101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
-    <category>Sports</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205072938 +0000" stop="20261205073047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">6b116d6684e6320c0f7cd537</episode-num>
-    <episode-num system="original-air-date">20261201000000 +0000</episode-num>
-    <desc>Ganz oben auf der Naughty List: Alex Molz &amp; Fabrice Neda! Am 18.12. fliegen beim Christmas Clash die Fäuste!</desc>
-    <icon src="https://images.pluto.tv/series/6b0fe0e05d083fefb9727d2f/tile_1796202722054.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20261201</date>
-    <series-id system="pluto">6b0fe0e05d083fefb9727d2f</series-id>
-    <sub-title>Bescherung im Boxring: Alex Molz vs. Fabrice Neda</sub-title>
-    <category>Series</category>
-    <category>Human Interest</category>
-    <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205073047 +0000" stop="20261205080047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E15</episode-num>
     <episode-num system="pluto">6b118d6fed0903c8f7484d06</episode-num>
@@ -72336,8 +72265,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205080047 +0000" stop="20261205083047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E04</episode-num>
@@ -72347,8 +72276,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205083047 +0000" stop="20261205090047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
@@ -72358,8 +72287,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205090047 +0000" stop="20261205092938 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E17</episode-num>
@@ -72370,8 +72299,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205092938 +0000" stop="20261205093047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
@@ -72394,8 +72323,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205100047 +0000" stop="20261205103047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E03</episode-num>
@@ -72405,8 +72334,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205103047 +0000" stop="20261205110047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
@@ -72416,8 +72345,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205110047 +0000" stop="20261205112938 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E17</episode-num>
@@ -72428,8 +72357,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205112938 +0000" stop="20261205113047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
@@ -72452,8 +72381,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205120047 +0000" stop="20261205123047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E04</episode-num>
@@ -72463,8 +72392,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205123047 +0000" stop="20261205130047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
@@ -72474,8 +72403,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205130047 +0000" stop="20261205132938 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E17</episode-num>
@@ -72486,8 +72415,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205132938 +0000" stop="20261205133047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
@@ -72510,8 +72439,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205140047 +0000" stop="20261205143047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E03</episode-num>
@@ -72521,8 +72450,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205143047 +0000" stop="20261205150047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
@@ -72532,8 +72461,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205150047 +0000" stop="20261205152938 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E17</episode-num>
@@ -72544,8 +72473,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205152938 +0000" stop="20261205153047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
@@ -72568,8 +72497,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205160047 +0000" stop="20261205163047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E04</episode-num>
@@ -72579,8 +72508,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205163047 +0000" stop="20261205170047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
@@ -72590,8 +72519,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205170047 +0000" stop="20261205172938 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E17</episode-num>
@@ -72602,8 +72531,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205172938 +0000" stop="20261205173047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
@@ -72625,8 +72554,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205180047 +0000" stop="20261205181547 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E11</episode-num>
@@ -72636,8 +72565,8 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205181547 +0000" stop="20261205184547 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E15</episode-num>
@@ -72648,8 +72577,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205184547 +0000" stop="20261205191438 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E17</episode-num>
@@ -72660,8 +72589,8 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Series</category>
     <category>Sports</category>
+    <category>Series</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205191438 +0000" stop="20261205191547 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
@@ -72681,8 +72610,8 @@
     <icon src="https://images.pluto.tv/episodes/6b01d7e9e94c65a6a1f38a88/poster_1795282922426.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20261120</date>
     <series-id system="pluto">6b01d7e9e94c65a6a1f38a6a</series-id>
-    <category>Human Interest</category>
     <category>Movie</category>
+    <category>Human Interest</category>
     <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205204311 +0000" stop="20261205222104 +0000"><title>HYPE FIGHT NIGHT - COUNTDOWN 30.10.</title>
     <episode-num system="original-air-date">20261030000000 +0000</episode-num>
@@ -72690,8 +72619,35 @@
     <icon src="https://images.pluto.tv/episodes/6ae8ac757a5624e68d747147/poster_1793633397895.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20261030</date>
     <series-id system="pluto">6ae8ac747a5624e68d747129</series-id>
-    <category>Human Interest</category>
     <category>Movie</category>
+    <category>Human Interest</category>
+    <category>Reality</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205222104 +0000" stop="20261205230501 +0000"><title>Hype Fight Night - Kickboxen 20.11.</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Bei der Hype Fight Night geht es ordentlich zur Sache! In einem packenden Kickbox-Battle treten zwei Teilnehmer gegeneinander an und kämpfen um den Sieg. Harte Fäuste, großer Kampfgeist und ein actiongeladenes Community Battle sind garantiert.</desc>
+    <icon src="https://images.pluto.tv/episodes/6b01dc211188499749a3a283/poster_1795284002322.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6b01dc211188499749a3a266</series-id>
+    <category>Movie</category>
+    <category>Human Interest</category>
+    <category>Reality</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205230501 +0000" stop="20261205233010 +0000"><title>Walentina Doronina vs. Ginger Costello - Wollersheim | SlapFight</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Das Duell der HYPE-Siegerinnen: Während sich Walentina Doronina letztes Jahr im Boxen beweisen konnte, will sie nun Ginger Costello - Wollersheim von ihrem SlapFight Thron stoßen. Wer slapt sich diesmal zum Sieg und sichert sich erneut die Krone?</desc>
+    <icon src="https://images.pluto.tv/episodes/6ae8a4837102b85b824470fd/poster_1793633765275.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6ae8a4837102b85b824470df</series-id>
+    <category>Movie</category>
+    <category>Human Interest</category>
+    <category>Reality</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205233010 +0000" stop="20261206001057 +0000"><title>Walentina Doronina vs Laura Peuker | Boxen</title>
+    <episode-num system="original-air-date">20261120000000 +0000</episode-num>
+    <desc>Das Frauen-Duell des Abends: Walentina Doronina und Laura Peuker stehen sich im Boxring gegenüber. Ein Kampf auf Augenhöhe. Bleibt Walentinas Siegersträhne bestehen oder endet sie mit Laura?</desc>
+    <icon src="https://images.pluto.tv/episodes/6b01e1c4fe67523d979f662f/poster_1795285489090.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20261120</date>
+    <series-id system="pluto">6b01e1c4fe67523d979f6611</series-id>
+    <category>Movie</category>
+    <category>Human Interest</category>
     <category>Reality</category>
   </programme><channel id="NFLNetwork.us12"><display-name>NFL NETWORK HD ◉</display-name>
     <display-name>US - NFL NETWORK HD ◉</display-name>
@@ -88776,7 +88732,8 @@ Wechselhafte Gezeiten - S01E06</desc>
     <desc>NFL REPLAY INFO HD</desc>
   </programme><programme channel="NFLREPLAYINFOHD.d120" start="20261206160000 +0000" stop="20261206180000 +0000"><title>NFL REPLAY INFO HD</title>
     <desc>NFL REPLAY INFO HD</desc>
-  </programme><channel id="ORF3HD.at (m3u4u)"><display-name>PLAY+: ORF III ᴿᴬᵂ</display-name>
+  </programme><channel id="C+Action.at (src01)"><display-name>PLAY+: CANAL+ ACTION ᴿᴬᵂ</display-name>
+  </channel><channel id="ORF3HD.at (m3u4u)"><display-name>PLAY+: ORF III ᴿᴬᵂ</display-name>
     <display-name>AT: ORF 3 HD</display-name>
     <display-name>AT: ORF 3 HD (2)</display-name>
     <display-name>JOYN: ORF III ᴿᴬᵂ</display-name>
@@ -88797,6 +88754,11 @@ Wechselhafte Gezeiten - S01E06</desc>
     <display-name>AT: NITRO ᴿᴬᵂ (2)</display-name>
     <display-name>NITRO ᴴᴰ ⁵⁰ᶠᵖˢ</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s83646_white_360w_270h.png?v=4e38200a6eb7653fac13" />
+  </channel><channel id="SKYDODE.de (m3u4u)"><display-name>DE: SKY DOCUMENTARIES HD (720P)</display-name>
+    <display-name>DE: SKY DOCUMENTARIES HD (SAT)</display-name>
+    <display-name>DE: SKY DOCUMENTARIES HEVC</display-name>
+    <display-name>WOW: SKY DOCUMENTARIES ᴴᴰ ◉</display-name>
+    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s119981_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="KAB1DOH.de (m3u4u)"><display-name>DE: KABEL 1 DOKU HD</display-name>
     <display-name>DE: KABEL 1 DOKU HD (720P)</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s100426_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
@@ -154053,6 +154015,614 @@ Wechselhafte Gezeiten - S01E06</desc>
     <rating>
       <value>TV14</value>
     </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261203232000 +0000" stop="20261204001000 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Eisstarre</sub-title>
+    <desc lang="de">Um den dunklen Winter zu überleben, müssen die Bewohner Alaskas unermüdlich Vorräte anlegen.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E03</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204001000 +0000" stop="20261204005500 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Großeinsatz und der Weg zum Feuer ist versperrt</sub-title>
+    <desc lang="de">Anwohner in Bochum rufen die Feuerwehr. Aus einem Firmengebäude steigen dichte, schwarze Rauchwolken auf. Die Einsatzkräfte sind schnell vor Ort. Zudem hat eine ältere Dame ihren Notfallkopf gedrückt und reagiert auf keinen Anruf.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E01</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204005500 +0000" stop="20261204014000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Kaminbrand - Wasser ist keine Option</sub-title>
+    <desc lang="de">Dieses Mal geht es um einen Kaminbrand, um Bienenrettung und einen möglichen Herzinfarkt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E02</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204010000 +0000" stop="20261204014000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Kaminbrand - Wasser ist keine Option</sub-title>
+    <desc lang="de">Dieses Mal geht es um einen Kaminbrand, um Bienenrettung und einen möglichen Herzinfarkt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E02</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204014000 +0000" stop="20261204034000 +0000"><title lang="de">Schwarze Adler</title>
+    <desc lang="de">Die Spieler der deutschen Fußballnationalmannschaft tragen alle den schwarzen Adler auf der Brust, der ihre Einheit als Team symbolisieren soll. Doch wo heute Einheit suggeriert wird, sorgte das Nationaltrikot lange Zeit für eine gegenteilige Botschaft. Die Helden des Fußballs sollten möglichst deutsch und möglichst weiß sein. Bis zur modernen Diversität im Nationalteam war es ein langer Weg. Spieler mit Migrationshintergrund erzählen ihre Geschichten.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204034000 +0000" stop="20261204052500 +0000"><title lang="de">The Hitman: Ricky Hatton</title>
+    <desc lang="de">Der Brite Ricky Hatton ist Boxer und eine Ikone der Arbeiterklasse. Mithilfe von bisher unveröffentlichtem Archivmaterial geht die Dokumentation seiner langen Reise aus dem einfachen Hattersley bis zum Headliner in Las Vegas nach.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204052500 +0000" stop="20261204062000 +0000"><title lang="de">Einfach überirdisch!</title>
+    <sub-title lang="de">Folge 21</sub-title>
+    <desc lang="de">Diese Folge erzählt drei unglaubliche Geschichten von Menschen, die es geschafft haben, den Tod zu überlisten: Am 11. September 2001 sterben 3.000 Menschen in den Trümmern des World Trade Centers, doch ein Mann verlässt lebend die Schuttlawine.</desc>
+    <category lang="de">Paranormal</category>
+    <episode-num system="onscreen">S03E01</episode-num>
+    <rating>
+      <value>TV14</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204062000 +0000" stop="20261204071500 +0000"><title lang="de">Einfach überirdisch!</title>
+    <sub-title lang="de">Folge 22</sub-title>
+    <desc lang="de">William Shatner präsentiert diesmal drei mysteriöse Augenzeugenberichte von Begegnungen mit Mischwesen. Als eine Mutter und ihr Sohn angeblich von einem geflügelten Monster attackiert werden, sind sich beide sicher, dem berüchtigten Teufel von Jersey begegnet zu sein. In Wisconsin wurde auf einer abgelegenen Straße eine blutrünstige, werwolfähnliche Kreatur gesichtet. Und was ist dran an der Geschichte vom Echsenmann aus dem kleinen verschlafenen Dorf in South Carolina?</desc>
+    <category lang="de">Paranormal</category>
+    <episode-num system="onscreen">S03E02</episode-num>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204071500 +0000" stop="20261204081000 +0000"><title lang="de">Einfach überirdisch!</title>
+    <sub-title lang="de">Aliens mitten unter uns</sub-title>
+    <desc lang="de">Es geht um drei Geschichten über unheimliche Begegnungen der dritten Art, die nicht so einfach von der Hand zu weisen sind. Ein mexikanischer Bauer erlegt eine furchteinflößende Kreatur mit bisher unbekannter Genetik und verbrennt kurz darauf selbst in seinem eigenen Fahrzeug. In Arizona behauptet eine Frau, im Auftrag der Regierung von Außerirdischen geschwängert worden zu sein, um eine neue Spezies zu gründen.</desc>
+    <category lang="de">Paranormal</category>
+    <episode-num system="onscreen">S03E03</episode-num>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204081000 +0000" stop="20261204090500 +0000"><title lang="de">Einfach überirdisch!</title>
+    <sub-title lang="de">Folge 24</sub-title>
+    <desc lang="de">Furchteinflößende Flüche sind Thema dieser Folge. Es handelt unter anderem von einer mysteriösen Puppe aus Florida, die jeden mit einem fürchterlichen Voodoo-Fluch belegt, der an ihr vorbeikommt. In England wird eine Kette tödlicher Hausbrände mit einem übernatürlichen Feuerteufel und dem Gemälde eines weinenden Jungen in Verbindung gebracht.</desc>
+    <category lang="de">Paranormal</category>
+    <episode-num system="onscreen">S03E04</episode-num>
+    <rating>
+      <value>K12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204090500 +0000" stop="20261204095500 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Lebensgefahr bei Brand im Toilettenhäuschen</sub-title>
+    <desc lang="de">Nach einem Brand in einem Toilettenhäuschen werden die Rettungskräfte zu weiteren Notfällen gerufen: Ein kleiner Junge ist aus großer Höhe gestürzt und in einem Privatgarten hat sich ein verletzter Rehbock verirrt und muss gerettet werden.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E03</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204095500 +0000" stop="20261204104000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Verletzte nach Verkehrsunfall auf der A40</sub-title>
+    <desc lang="de">Die Einsatzkräfte retten ein verunfalltes Rentnerpaar und löschen einen nächtlichen Brand.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E04</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204104000 +0000" stop="20261204113500 +0000"><title lang="de">Boyzone: Zwischen Ruhm und Tragödie</title>
+    <sub-title lang="de">Fünf Jungs, ein Traum</sub-title>
+    <desc lang="de">Nachdem junge Iren im Jahr 1993 eine Boyband gründen, starten sie plötzlich durch. Obwohl sie eigentlich aus der Arbeiterklasse kommen, werden sie zu Stars. Doch der plötzliche Erfolg sorgt hinter den Kulissen für Streit.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204113500 +0000" stop="20261204122000 +0000"><title lang="de">Boyzone: Zwischen Ruhm und Tragödie</title>
+    <sub-title lang="de">Schattenseiten des Erfolgs</sub-title>
+    <desc lang="de">Die Band erreicht den ersten Platz in den englischen Charts. Sie spielt in ausverkauften Stadien. Der Erfolg hält weiterhin an. Doch mit der steigenden Popularität und dem Ruhm wachsen auch die Angriffe in der Boulevardpresse.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204122000 +0000" stop="20261204131500 +0000"><title lang="de">Boyzone: Zwischen Ruhm und Tragödie</title>
+    <sub-title lang="de">Ein letztes Kapitel</sub-title>
+    <desc lang="de">Im Jahr 2000 kommt es zur Trennung der Band. Dann schlägt Mikey eine Reunion vor. Ihr Comeback ist äußerst erfolgreich. Doch 2009 ereignet sich ein Schicksalsschlag, der die Band erneut wieder ins Zentrum der Klatschpresse rückt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204131500 +0000" stop="20261204140500 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Dunkelheit</sub-title>
+    <desc lang="de">Der Winter ist da und die Bewohner Alaskas kämpfen bei Unwettern um ihr Überleben. Sue schützt ihr Lager vor Wölfen. Ricko jagt währenddessen weiter Elche. Familie Hailstone bereitet sich auf die bevorstehenden harten Monate vor.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E02</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204140500 +0000" stop="20261204145500 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Eisstarre</sub-title>
+    <desc lang="de">Um den dunklen Winter zu überleben, müssen die Bewohner Alaskas unermüdlich Vorräte anlegen.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E03</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204145500 +0000" stop="20261204155000 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Krisenzeiten</sub-title>
+    <desc lang="de">Sue bereitet ihr Camp für eine lange Reise vor. Rico hilft bei der Reparatur der Hütte seines Onkels. Jessie nimmt derweil an einem Schlittenhunderennen teil und Familie Hailstone bereitet sich auf einen heftigen Sturm vor.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E04</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204155000 +0000" stop="20261204164000 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Bürden</sub-title>
+    <desc lang="de">Sue repariert ihre Hütte in Chena, in der Nähe von Fairbanks in Zentralalaska. Die DeWildes installieren ein Fischnetz. Jessie verbringt eine schöne Zeit mit seinen jungen Hunden. Chip wird nach einem Unfall medizinisch versorgt.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E05</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204164000 +0000" stop="20261204173000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Großeinsatz und der Weg zum Feuer ist versperrt</sub-title>
+    <desc lang="de">Anwohner in Bochum rufen die Feuerwehr. Aus einem Firmengebäude steigen dichte, schwarze Rauchwolken auf. Die Einsatzkräfte sind schnell vor Ort. Zudem hat eine ältere Dame ihren Notfallkopf gedrückt und reagiert auf keinen Anruf.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E01</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204173000 +0000" stop="20261204182000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Kaminbrand - Wasser ist keine Option</sub-title>
+    <desc lang="de">Dieses Mal geht es um einen Kaminbrand, um Bienenrettung und einen möglichen Herzinfarkt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E02</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204182000 +0000" stop="20261204191000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Lebensgefahr bei Brand im Toilettenhäuschen</sub-title>
+    <desc lang="de">Nach einem Brand in einem Toilettenhäuschen werden die Rettungskräfte zu weiteren Notfällen gerufen: Ein kleiner Junge ist aus großer Höhe gestürzt und in einem Privatgarten hat sich ein verletzter Rehbock verirrt und muss gerettet werden.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E03</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204191000 +0000" stop="20261204200000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Verletzte nach Verkehrsunfall auf der A40</sub-title>
+    <desc lang="de">Die Einsatzkräfte retten ein verunfalltes Rentnerpaar und löschen einen nächtlichen Brand.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E04</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204200000 +0000" stop="20261204213500 +0000"><title lang="de">Simon Messner - Aus dem Schatten</title>
+    <desc lang="de">Acht Monate, nachdem er zum ersten Mal Vater geworden ist, bricht Simon Messner zur Erstbesteigung eines entlegenen Gipfels in Pakistan auf. Zwischen Höhenangst, Verantwortung und dem Erbe seines Vaters Reinhold ringt er mit seiner Doppelrolle.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204213500 +0000" stop="20261204223000 +0000"><title lang="de">Tod am Matterhorn - Warum Bergsteiger die Gefahren unterschätzen</title>
+    <desc lang="de">Trotz moderner Infrastruktur und internationalem Ruhm bleibt das Matterhorn Schauplatz zahlreicher Tragödien. Wir begleiten Anjan Truffer, Rettungschef der Air Zermatt, ins Solvaybiwak. Er zeigt, wie die Hüttenwartin Edith mit den Unglücken lebt.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204223000 +0000" stop="20261204232000 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Krisenzeiten</sub-title>
+    <desc lang="de">Sue bereitet ihr Camp für eine lange Reise vor. Rico hilft bei der Reparatur der Hütte seines Onkels. Jessie nimmt derweil an einem Schlittenhunderennen teil und Familie Hailstone bereitet sich auf einen heftigen Sturm vor.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E04</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261204232000 +0000" stop="20261205001000 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Bürden</sub-title>
+    <desc lang="de">Sue repariert ihre Hütte in Chena, in der Nähe von Fairbanks in Zentralalaska. Die DeWildes installieren ein Fischnetz. Jessie verbringt eine schöne Zeit mit seinen jungen Hunden. Chip wird nach einem Unfall medizinisch versorgt.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E05</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205001000 +0000" stop="20261205005500 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Lebensgefahr bei Brand im Toilettenhäuschen</sub-title>
+    <desc lang="de">Nach einem Brand in einem Toilettenhäuschen werden die Rettungskräfte zu weiteren Notfällen gerufen: Ein kleiner Junge ist aus großer Höhe gestürzt und in einem Privatgarten hat sich ein verletzter Rehbock verirrt und muss gerettet werden.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E03</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205005500 +0000" stop="20261205014000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Verletzte nach Verkehrsunfall auf der A40</sub-title>
+    <desc lang="de">Die Einsatzkräfte retten ein verunfalltes Rentnerpaar und löschen einen nächtlichen Brand.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E04</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205014000 +0000" stop="20261205023000 +0000"><title lang="de">Motorway Cops - Verkehrssünder im Visier</title>
+    <sub-title lang="de">Folge 6</sub-title>
+    <desc lang="de">PC Matt versucht, ein Fahrzeug mit Verbindungen zum Drogenhandel in Macclesfield anzuhalten.</desc>
+    <category lang="de">Crime</category>
+    <episode-num system="onscreen">S02E06</episode-num>
+    <rating>
+      <value>AL</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205023000 +0000" stop="20261205040500 +0000"><title lang="de">Otto Baxter: not a F***king Horror Story</title>
+    <desc lang="de">Der Film begleitet Otto Baxter, einen 35-Jährigen mit Down-Syndrom, bei der Regie eines Films. Dabei wird sein kreativer Prozess erkundet, während er einen autobiografischen Horrorfilm über seine Vergangenheit, Gegenwart und Zukunft dreht.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205040500 +0000" stop="20261205053000 +0000"><title lang="de">SIC - The Prince of MotoGP</title>
+    <desc lang="de">Der junge Italiener Marco Simoncelli steigt mit Locken und Leidenschaft in die Motorradszene ein. Durch seinen aggressiven Fahrstil eckt er an, gewinnt aber auch Fans. Mit Talent und Ehrgeiz kämpft er sich an die Spitze. Simoncelli wird zum gefeierten Weltmeister und Publikumsliebling. Doch auf dem Höhepunkt seiner Karriere endet seine Geschichte tragisch. Der Aufstieg und Ruhm Simoncellis und sein Vermächtnis als Motorsport-Ikone werden nachgezeichnet.</desc>
+    <category lang="de">Biography</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205053000 +0000" stop="20261205062000 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Arktische Highways</sub-title>
+    <desc lang="de">Die Hailstones sind gezwungen, unerwartet eine Nacht auf dem Wasser verbringen. Sue kämpft im Fluss gegen starke Strömungen. Jessie fällt einige Bäume, um den Winter zu überstehen, und Ricko holt seine Fischernetze hervor.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S12E07</episode-num>
+    <rating>
+      <value>MA 15+</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205062000 +0000" stop="20261205071500 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Wieder daheim</sub-title>
+    <desc lang="de">Andy kehrt nach Hause zurück, um sein Leben wieder in den Griff zu bekommen. Jessie muss noch vor Ende der Fischereisaison Lachs fangen. Sue sucht in den örtlichen Gewässern nach Nahrung für den Winter, auch die Hailstones sammeln wichtige Vorräte.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S12E08</episode-num>
+    <rating>
+      <value>MA 15+</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205071500 +0000" stop="20261205080500 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Gegen die Zeit</sub-title>
+    <desc lang="de">Um ihr Überleben in der Arktis zu sichern, müssen die Bewohner Alaskas schnell die letzten Ressourcen des Sommers ernten. Die 50-jährige Sue Aikens verfolgt derweil ein einzelgängerisches Raubtier, um dessen Beute zu jagen.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S12E09</episode-num>
+    <rating>
+      <value>MA 15+</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205080500 +0000" stop="20261205085500 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Gemeinsamer Kampf</sub-title>
+    <desc lang="de">Chip Hailstone geht auf Entenjagd. Agnes und die Mädchen pflücken Beeren. Sue hält Ausschau nach Karibufleisch. Jessie geht auf die Suche nach einem Bären. Andy und Denise sammeln Wasser in der Hoffnung, das Gewächshaus wiederherstellen zu können.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S12E10</episode-num>
+    <rating>
+      <value>MA 15+</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205085500 +0000" stop="20261205095000 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Winterliche Entbehrungen</sub-title>
+    <desc lang="de">In Huslia geht Ricko DeWilde auf Elchjagd, um einem älteren Dorfbewohner zu helfen. Sue baut derweil einen besonderen Eingang. Jessie arbeitet daran, ihre Traumhütte fertigzustellen, bevor sich das Wetter verschlechtert.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S12E11</episode-num>
+    <rating>
+      <value>MA 15+</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205095000 +0000" stop="20261205104000 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Anpassen oder untergehen</sub-title>
+    <desc lang="de">Sue Aikens ist auf Bärenjagd. Ricko DeWilde jagt stattdessen Elche. Jessie Holmes muss seine Strategie für den Winter ändern und Familie Hailstone besorgt sich lebenswichtige Werkzeuge, um die kalte Jahreszeit in Noorvik zu überstehen.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E01</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205104000 +0000" stop="20261205113000 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Dunkelheit</sub-title>
+    <desc lang="de">Der Winter ist da und die Bewohner Alaskas kämpfen bei Unwettern um ihr Überleben. Sue schützt ihr Lager vor Wölfen. Ricko jagt währenddessen weiter Elche. Familie Hailstone bereitet sich auf die bevorstehenden harten Monate vor.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E02</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205113000 +0000" stop="20261205122500 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Eisstarre</sub-title>
+    <desc lang="de">Um den dunklen Winter zu überleben, müssen die Bewohner Alaskas unermüdlich Vorräte anlegen.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E03</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205122500 +0000" stop="20261205131500 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Krisenzeiten</sub-title>
+    <desc lang="de">Sue bereitet ihr Camp für eine lange Reise vor. Rico hilft bei der Reparatur der Hütte seines Onkels. Jessie nimmt derweil an einem Schlittenhunderennen teil und Familie Hailstone bereitet sich auf einen heftigen Sturm vor.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E04</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205131500 +0000" stop="20261205141000 +0000"><title lang="de">Life Below Zero: Überleben in Alaska</title>
+    <sub-title lang="de">Bürden</sub-title>
+    <desc lang="de">Sue repariert ihre Hütte in Chena, in der Nähe von Fairbanks in Zentralalaska. Die DeWildes installieren ein Fischnetz. Jessie verbringt eine schöne Zeit mit seinen jungen Hunden. Chip wird nach einem Unfall medizinisch versorgt.</desc>
+    <category lang="de">Reality</category>
+    <episode-num system="onscreen">S13E05</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205141000 +0000" stop="20261205150000 +0000"><title lang="de">Fights, Camera, Action!</title>
+    <sub-title lang="de">Folge 5</sub-title>
+    <desc lang="de">Eigentlich zur Erholung gedachte Momente kippen oft überraschend schnell ins Chaos. Experten erklären anschaulich, warum manche Methoden der Entspannung die Gemüter erhitzen und am Ende alles andere als erholsam wirken.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E05</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205150000 +0000" stop="20261205155000 +0000"><title lang="de">Fights, Camera, Action!</title>
+    <sub-title lang="de">Folge 6</sub-title>
+    <desc lang="de">Mit Einbruch der Dunkelheit spitzt sich die Lage zu, und Konflikte brechen aus. Ob Schlägereien in Fast-Food-Läden, Chaos in der Silvesternacht oder außer Kontrolle geratene Comedy-Abende - die Nacht offenbart eine dunkle Seite der Menschen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E06</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205155000 +0000" stop="20261205164000 +0000"><title lang="de">Fights, Camera, Action!</title>
+    <sub-title lang="de">Folge 7</sub-title>
+    <desc lang="de">Wenn Grenzen im Sport überschritten werden, kochen Emotionen rasch hoch. Ob Schlägereien auf der Skipiste, Tumulte beim Basketball oder eine Massenprügelei mit Kuhdung in Indien, kann der Wettkampf augenblicklich im Chaos versinken.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E07</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205164000 +0000" stop="20261205173000 +0000"><title lang="de">Fights, Camera, Action!</title>
+    <sub-title lang="de">Folge 8</sub-title>
+    <desc lang="de">Wut kann jederzeit und überall ausbrechen, häufig ausgelöst durch absolute Banalitäten. Dabei sind der Fantasie keine Grenzen gesetzt, von Auseinandersetzungen im Straßenverkehr bis hin zu Vorfällen, bei denen skurrile Waffen zum Einsatz kommen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E08</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205173000 +0000" stop="20261205182500 +0000"><title lang="de">Tod am Matterhorn - Warum Bergsteiger die Gefahren unterschätzen</title>
+    <desc lang="de">Trotz moderner Infrastruktur und internationalem Ruhm bleibt das Matterhorn Schauplatz zahlreicher Tragödien. Wir begleiten Anjan Truffer, Rettungschef der Air Zermatt, ins Solvaybiwak. Er zeigt, wie die Hüttenwartin Edith mit den Unglücken lebt.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205182500 +0000" stop="20261205200000 +0000"><title lang="de">Simon Messner - Aus dem Schatten</title>
+    <desc lang="de">Acht Monate, nachdem er zum ersten Mal Vater geworden ist, bricht Simon Messner zur Erstbesteigung eines entlegenen Gipfels in Pakistan auf. Zwischen Höhenangst, Verantwortung und dem Erbe seines Vaters Reinhold ringt er mit seiner Doppelrolle.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205200000 +0000" stop="20261205205000 +0000"><title lang="de">Nur eine Chance: Der Traum vom Profifußball</title>
+    <sub-title lang="de">Folge 1</sub-title>
+    <desc lang="de">Im Süden Londons steht mit Adulai, Yomi und Lee eine neue Generation von Fußballern bereit.</desc>
+    <category lang="de">Soccer</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205205000 +0000" stop="20261205214500 +0000"><title lang="de">Nur eine Chance: Der Traum vom Profifußball</title>
+    <desc lang="de">Lee kehrt nach seiner ersten Probezeit bei einem Profiverein wieder nach Hause zurück, und muss nun geduldig abwarten, ob er tatsächlich einen Vertrag erhält. In Tooting gibt Yomi von Mitcham FC währenddessen sein Debüt.</desc>
+    <category lang="de">Soccer</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205214500 +0000" stop="20261205224000 +0000"><title lang="de">Nur eine Chance: Der Traum vom Profifußball</title>
+    <sub-title lang="de">Folge 3</sub-title>
+    <desc lang="de">Die AFCA bestreitet ihr erstes von Spielern geführtes Spiel. Nathan bereitet sich seinerseits auf seine Abreise aus Großbritannien vor, um außer Landes nach neuen Perspektiven zu suchen. Quaine gibt währenddessen sein Debüt.</desc>
+    <category lang="de">Soccer</category>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205224000 +0000" stop="20261205233000 +0000"><title lang="de">Nur eine Chance: Der Traum vom Profifußball</title>
+    <sub-title lang="de">Folge 4</sub-title>
+    <desc lang="de">Da zwei Vereine aus Süd-London mit Siegen kämpfen, muss Yomi sich zwischen dem Fußball und Arbeit entscheiden. Nathan sucht währenddessen in Portugal nach anderen Möglichkeiten. Quaine erhält eine schockierende Nachricht.</desc>
+    <category lang="de">Soccer</category>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261205233000 +0000" stop="20261206000000 +0000"><title lang="de">Meine Geschichte</title>
+    <sub-title lang="de">Mathias Mester</sub-title>
+    <desc lang="de">Der Moderator Riccardo Basile besucht den deutschen Leichtathleten Mathias Mester.</desc>
+    <category lang="de">Talk</category>
+    <episode-num system="onscreen">S02E32</episode-num>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206000000 +0000" stop="20261206003500 +0000"><title lang="de">Meine Geschichte</title>
+    <sub-title lang="de">Simon Zoller</sub-title>
+    <desc lang="de">Der Moderator Riccardo Basile besucht den deutschen Fußballspieler Simon Zoller.</desc>
+    <category lang="de">Talk</category>
+    <episode-num system="onscreen">S02E33</episode-num>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206003500 +0000" stop="20261206010000 +0000"><title lang="de">Meine Geschichte</title>
+    <sub-title lang="de">Sasa Kalajdzic</sub-title>
+    <desc lang="de">Der Fußballspieler Sasa Kalajdzic spricht über seine vielen Verletzungen und den VfB Stuttgart. Wie gewohnt zeigt sich der von den Bayern und Dortmund umworbene österreichische Stürmer dabei offen und ehrlich. Auch die Paralympics sind ein Thema.</desc>
+    <category lang="de">Talk</category>
+    <episode-num system="onscreen">S03E01</episode-num>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206010000 +0000" stop="20261206013000 +0000"><title lang="de">Meine Geschichte</title>
+    <sub-title lang="de">Thomas Ouwejan</sub-title>
+    <desc lang="de">Der Schalker Publikumsliebling Thomas Ouwejan verrät, weshalb er "Beckham" genannt wird. Außerdem spricht er im Gespräch mit Riccardo Basile darüber, weshalb er den Wechsel zu Schalke als beste Entscheidung seines Lebens ansieht.</desc>
+    <category lang="de">Talk</category>
+    <episode-num system="onscreen">S03E02</episode-num>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206013000 +0000" stop="20261206015500 +0000"><title lang="de">Meine Geschichte</title>
+    <sub-title lang="de">Timo Baumgartl</sub-title>
+    <desc lang="de">Der Fußballspieler Timo Baumgartl spricht über seinen Umgang mit der Schockdiagnose Hodenkrebs und sein Comeback. Der 26-jährige Abwehrspieler, der derzeit von PSV Eindhoven an Union Berlin verliehen ist, zeigt sich dabei ganz privat und offen.</desc>
+    <category lang="de">Talk</category>
+    <episode-num system="onscreen">S03E03</episode-num>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206015500 +0000" stop="20261206024000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Großfeuer in Bochum</sub-title>
+    <desc lang="de">Es wird gezeigt, wie die Einschränkungen durch das Coronavirus die Arbeit der Feuerwehrmänner der Bochumer Wachen bestimmt. Ein normaler Wachalltag ist während der Coronapandemie in seiner ursprünglichen Form so nicht mehr umsetzbar.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E01</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206024000 +0000" stop="20261206032500 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Schwerer Verkehrsunfall</sub-title>
+    <desc lang="de">Die Themen sind unter anderem: "Rettungseinsatz unter erschwerten Corona-Bedingungen bei einer älteren Dame mit starker Atemnot", "Übung für den Ernstfall mit exotischen und giftigen Tieren" und "Feuerwehr-Azubis löschen einen Brand".</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E02</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206032500 +0000" stop="20261206041500 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Nächtlicher Containerbrand</sub-title>
+    <desc lang="de">Das Thema lautet unter anderem: "Nächtliche Brandbekämpfung im Industriegebiet".</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E03</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206041500 +0000" stop="20261206050500 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Baby in Auto eingeschlossen</sub-title>
+    <desc lang="de">Das Thema lautet unter anderem: "Feuer in einem Wohnhaus" und "Baby im verschlossenem Auto".</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E04</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206050500 +0000" stop="20261206055000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Rettung nach Verkehrsunfall</sub-title>
+    <desc lang="de">Das Thema lautet unter anderem: "Übung mit den Höhenrettern und der Hundestaffel: Vermisstensuche".</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E05</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206055000 +0000" stop="20261206064000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Großbrand in einem Reifenlager</sub-title>
+    <desc lang="de">Das Thema lautet unter anderem: "Feuerwehrazubis müssen einen Fuchs retten - Großeinsatz bei Nacht".</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S04E06</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206064000 +0000" stop="20261206073000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Großeinsatz und der Weg zum Feuer ist versperrt</sub-title>
+    <desc lang="de">Anwohner in Bochum rufen die Feuerwehr. Aus einem Firmengebäude steigen dichte, schwarze Rauchwolken auf. Die Einsatzkräfte sind schnell vor Ort. Zudem hat eine ältere Dame ihren Notfallkopf gedrückt und reagiert auf keinen Anruf.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E01</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206073000 +0000" stop="20261206082000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Kaminbrand - Wasser ist keine Option</sub-title>
+    <desc lang="de">Dieses Mal geht es um einen Kaminbrand, um Bienenrettung und einen möglichen Herzinfarkt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E02</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206082000 +0000" stop="20261206091000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Lebensgefahr bei Brand im Toilettenhäuschen</sub-title>
+    <desc lang="de">Nach einem Brand in einem Toilettenhäuschen werden die Rettungskräfte zu weiteren Notfällen gerufen: Ein kleiner Junge ist aus großer Höhe gestürzt und in einem Privatgarten hat sich ein verletzter Rehbock verirrt und muss gerettet werden.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E03</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206091000 +0000" stop="20261206100000 +0000"><title lang="de">Feuer &amp; Flamme</title>
+    <sub-title lang="de">Verletzte nach Verkehrsunfall auf der A40</sub-title>
+    <desc lang="de">Die Einsatzkräfte retten ein verunfalltes Rentnerpaar und löschen einen nächtlichen Brand.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E04</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206100000 +0000" stop="20261206105500 +0000"><title lang="de">Tod am Matterhorn - Warum Bergsteiger die Gefahren unterschätzen</title>
+    <desc lang="de">Trotz moderner Infrastruktur und internationalem Ruhm bleibt das Matterhorn Schauplatz zahlreicher Tragödien. Wir begleiten Anjan Truffer, Rettungschef der Air Zermatt, ins Solvaybiwak. Er zeigt, wie die Hüttenwartin Edith mit den Unglücken lebt.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206105500 +0000" stop="20261206123000 +0000"><title lang="de">Simon Messner - Aus dem Schatten</title>
+    <desc lang="de">Acht Monate, nachdem er zum ersten Mal Vater geworden ist, bricht Simon Messner zur Erstbesteigung eines entlegenen Gipfels in Pakistan auf. Zwischen Höhenangst, Verantwortung und dem Erbe seines Vaters Reinhold ringt er mit seiner Doppelrolle.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206123000 +0000" stop="20261206132500 +0000"><title lang="de">Frontlines</title>
+    <sub-title lang="de">Midway</sub-title>
+    <desc lang="de">Vor den Midwayinseln beginnt die Entscheidungsschlacht im Pazifik mit einer Falle der japanischen Streitkräfte und endet in einem Hinterhalt der US-Flotte. Etappensiege beruhen auf Glück, geknackten Codes, Instinkt und hoher Risikobereitschaft.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206132500 +0000" stop="20261206142000 +0000"><title lang="de">Frontlines</title>
+    <sub-title lang="de">Monte Cassino</sub-title>
+    <desc lang="de">Im Januar 1944 sammeln sich Tausende Mann starke Alliiertenverbände bei der Benediktinerabtei Monte Cassino. Die Alliierten vermuten dort einen Artillerie-Wachposten. Das jahrhundertealte Kloster wird über vier Monate lang umkämpft.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206142000 +0000" stop="20261206152000 +0000"><title lang="de">Frontlines</title>
+    <sub-title lang="de">Anzio</sub-title>
+    <desc lang="de">Am 22. Januar 1944 landen zwei Divisionen der Alliierten im Hafen der italienischen Stadt Anzio nahe Rom. Doch die Amerikaner und Briten lassen den Deutschen Zeit zur Truppenverstärkung. Was folgt, ist ein grausames Artillerieduell.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206152000 +0000" stop="20261206162000 +0000"><title lang="de">Frontlines</title>
+    <sub-title lang="de">Omaha</sub-title>
+    <desc lang="de">Ein von befestigten Steilufern gesäumter Küstenabschnitt in der Normandie wird für die US-Armee zur Feuertaufe mit hohen Verlusten. Misslungene Pläne, verpasste Chancen und ein kühner Ansturm prägen diesen Wendepunkt des Zweiten Weltkriegs.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206162000 +0000" stop="20261206171500 +0000"><title lang="de">Einfach überirdisch!</title>
+    <sub-title lang="de">Folge 21</sub-title>
+    <desc lang="de">Diese Folge erzählt drei unglaubliche Geschichten von Menschen, die es geschafft haben, den Tod zu überlisten: Am 11. September 2001 sterben 3.000 Menschen in den Trümmern des World Trade Centers, doch ein Mann verlässt lebend die Schuttlawine.</desc>
+    <category lang="de">Paranormal</category>
+    <episode-num system="onscreen">S03E01</episode-num>
+    <rating>
+      <value>TV14</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206171500 +0000" stop="20261206181000 +0000"><title lang="de">Einfach überirdisch!</title>
+    <sub-title lang="de">Folge 22</sub-title>
+    <desc lang="de">William Shatner präsentiert diesmal drei mysteriöse Augenzeugenberichte von Begegnungen mit Mischwesen. Als eine Mutter und ihr Sohn angeblich von einem geflügelten Monster attackiert werden, sind sich beide sicher, dem berüchtigten Teufel von Jersey begegnet zu sein. In Wisconsin wurde auf einer abgelegenen Straße eine blutrünstige, werwolfähnliche Kreatur gesichtet. Und was ist dran an der Geschichte vom Echsenmann aus dem kleinen verschlafenen Dorf in South Carolina?</desc>
+    <category lang="de">Paranormal</category>
+    <episode-num system="onscreen">S03E02</episode-num>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206181000 +0000" stop="20261206190500 +0000"><title lang="de">Einfach überirdisch!</title>
+    <sub-title lang="de">Aliens mitten unter uns</sub-title>
+    <desc lang="de">Es geht um drei Geschichten über unheimliche Begegnungen der dritten Art, die nicht so einfach von der Hand zu weisen sind. Ein mexikanischer Bauer erlegt eine furchteinflößende Kreatur mit bisher unbekannter Genetik und verbrennt kurz darauf selbst in seinem eigenen Fahrzeug. In Arizona behauptet eine Frau, im Auftrag der Regierung von Außerirdischen geschwängert worden zu sein, um eine neue Spezies zu gründen.</desc>
+    <category lang="de">Paranormal</category>
+    <episode-num system="onscreen">S03E03</episode-num>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206190500 +0000" stop="20261206200000 +0000"><title lang="de">Einfach überirdisch!</title>
+    <sub-title lang="de">Folge 24</sub-title>
+    <desc lang="de">Furchteinflößende Flüche sind Thema dieser Folge. Es handelt unter anderem von einer mysteriösen Puppe aus Florida, die jeden mit einem fürchterlichen Voodoo-Fluch belegt, der an ihr vorbeikommt. In England wird eine Kette tödlicher Hausbrände mit einem übernatürlichen Feuerteufel und dem Gemälde eines weinenden Jungen in Verbindung gebracht.</desc>
+    <category lang="de">Paranormal</category>
+    <episode-num system="onscreen">S03E04</episode-num>
+    <rating>
+      <value>K12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206200000 +0000" stop="20261206213500 +0000"><title lang="de">Simon Messner - Aus dem Schatten</title>
+    <desc lang="de">Acht Monate, nachdem er zum ersten Mal Vater geworden ist, bricht Simon Messner zur Erstbesteigung eines entlegenen Gipfels in Pakistan auf. Zwischen Höhenangst, Verantwortung und dem Erbe seines Vaters Reinhold ringt er mit seiner Doppelrolle.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206213500 +0000" stop="20261206223000 +0000"><title lang="de">Tod am Matterhorn - Warum Bergsteiger die Gefahren unterschätzen</title>
+    <desc lang="de">Trotz moderner Infrastruktur und internationalem Ruhm bleibt das Matterhorn Schauplatz zahlreicher Tragödien. Wir begleiten Anjan Truffer, Rettungschef der Air Zermatt, ins Solvaybiwak. Er zeigt, wie die Hüttenwartin Edith mit den Unglücken lebt.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206223000 +0000" stop="20261206232000 +0000"><title lang="de">Boyzone: Zwischen Ruhm und Tragödie</title>
+    <sub-title lang="de">Fünf Jungs, ein Traum</sub-title>
+    <desc lang="de">Nachdem junge Iren im Jahr 1993 eine Boyband gründen, starten sie plötzlich durch. Obwohl sie eigentlich aus der Arbeiterklasse kommen, werden sie zu Stars. Doch der plötzliche Erfolg sorgt hinter den Kulissen für Streit.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>15</value>
+    </rating>
+  </programme><programme channel="SKYDODE.de (m3u4u)" start="20261206232000 +0000" stop="20261207000500 +0000"><title lang="de">Boyzone: Zwischen Ruhm und Tragödie</title>
+    <sub-title lang="de">Schattenseiten des Erfolgs</sub-title>
+    <desc lang="de">Die Band erreicht den ersten Platz in den englischen Charts. Sie spielt in ausverkauften Stadien. Der Erfolg hält weiterhin an. Doch mit der steigenden Popularität und dem Ruhm wachsen auch die Angriffe in der Boulevardpresse.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>15</value>
+    </rating>
   </programme><programme channel="SKYF1DE.de (m3u4u)" start="20261204000000 +0000" stop="20261204003000 +0000"><title lang="de">F1 Academy Highlights</title>
     <sub-title lang="de">Weekend Wrapped - GP Las Vegas</sub-title>
     <desc lang="de">Frauenpower auf dem Weg in die Formel 1: Sky zeigt die F1 Academy. Welche Fahrerin setzt sich in der vierten Saison der Rennserie durch? Die Highlights des vergangenen Rennens.</desc>
@@ -196371,6 +196941,285 @@ Tiger Woods.</desc>
   </programme><programme channel="eurosport1.de" start="20261207230000 +0000" stop="20261208003000 +0000"><title lang="de">Langlauf: Weltcup Trondheim - Sprint freier Stil der Damen und Herren</title>
     <sub-title lang="de">Cross-country Skiing: Men's and Women's World Cup in Trondheim ║ Ski Freistil ║ N  ║ 2026</sub-title>
     <desc lang="de">Übertragung der Einzelsprints im Langlauf im freien Stil der Damen und Herren. Aus Trondheim in Norwegen. Im Langlauf-Weltcup kämpfen die besten Athletinnen und Athleten der Welt über die gesamte Saison um Punkte und Siege. Neben der großen Kristallkugel für den Gesamtsieg werden auch kleine Kristallkugeln für die besten Leistungen in den Disziplinwertungen Sprint und Distanz vergeben.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261203234000 +0000" stop="20261204001500 +0000"><title lang="de">The Big Pete</title>
+    <sub-title lang="de">Sue Smith</sub-title>
+    <desc lang="de">CANAL+ präsentiert eine Original-Serie in der Petr &amp;#268;ech, einer der erfolgreichsten Fußball-Torhüter der Geschichte, Schlüsselmomente seiner Karriere beleuchtet und dabei einzigartige Einblicke in die Welt von Fußball-Legenden, die er auf und abseits des Fußballplatzes kennengelernt hat, gibt. In jed.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204001500 +0000" stop="20261204010500 +0000"><title lang="de">Sternstunde Der Mörder</title>
+    <sub-title lang="de">D</sub-title>
+    <desc lang="de">Prag in den Wirren der letzten Monate der deutschen Besatzung: Der tschechische Kommissar Beran und sein Assistent Morava stehen vor einer heiklen Aufgabe. Gemeinsam mit dem deutschen Oberkriminalrat Buback sollen sie den Mord an einer deutschen Generalswitwe aufklären. Doch welche Rolle spielt Buba.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204010500 +0000" stop="20261204015000 +0000"><title lang="de">The Night Shift</title>
+    <sub-title lang="de">E6 ║ Gefallene Helden</sub-title>
+    <desc lang="de">Nachtschicht in der Notaufnahme des San Antonio Memorial: Hier operieren Ärzte mit komplexen Persönlichkeiten. Ihre Fälle sind dunkel, drastisch und mitunter skurril. TC Callahan (Eoin Macken) etwa ist ein Adrenalin-Junkie, der direkt nach seiner Rückkehr aus Afghanistan zum Dienst antritt. Mit sein.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204015000 +0000" stop="20261204023500 +0000"><title lang="de">The Night Shift</title>
+    <sub-title lang="de">E7 ║ Wiedergutmachung</sub-title>
+    <desc lang="de">Nachtschicht in der Notaufnahme des San Antonio Memorial: Hier operieren Ärzte mit komplexen Persönlichkeiten. Ihre Fälle sind dunkel, drastisch und mitunter skurril. TC Callahan (Eoin Macken) etwa ist ein Adrenalin-Junkie, der direkt nach seiner Rückkehr aus Afghanistan zum Dienst antritt. Mit sein.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204023500 +0000" stop="20261204044000 +0000"><title lang="de">Saltburn</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">Ein Student wird unwiderstehlich von der Welt einer aristokratischen Familie angezogen und erlebt einen Sommer, den er nie vergessen wird.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204044000 +0000" stop="20261204050000 +0000"><title lang="de">The Big Simple</title>
+    <sub-title lang="de">E8 ║ Wie wirksam ist ein Coffee-Nap?</sub-title>
+    <desc lang="de">Marino und Valeria sprechen unter anderem mit einer Traumforscherin über luzides Träumen, testen den Coffee Nap und erfahren von einem Betroffenen, was hinter der Schlafkrankheit "Narkolepsie" steckt.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204050000 +0000" stop="20261204052000 +0000"><title lang="de">The Big Simple</title>
+    <sub-title lang="de">E9 ║ Wer trägt die Verantwortung?</sub-title>
+    <desc lang="de">Auf Instagram vergeben wir täglich 35 Milliarden Likes. Scheine aus Papier regieren die Welt. Warum? Wir, Marino &amp; Valeria, gehen genau solchen Fragen auf den Grund. Themen, die uns alle betreffen, über die wir uns aber selten noch Gedanken machen, werden wieder spannend. Mit unterschiedlichen Blick.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204052000 +0000" stop="20261204054000 +0000"><title lang="de">Ärdoo</title>
+    <sub-title lang="de">Think Little</sub-title>
+    <desc lang="de">Um potentielle Investoren zu beeindrucken möchte Julius sein Start-up von der Schokoseite präsentieren. Deshalb soll von einigen Kollegen im Office besser bisschen weniger zu sehen sein.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204054000 +0000" stop="20261204060500 +0000"><title lang="de">Ärdoo</title>
+    <sub-title lang="de">Party Hard</sub-title>
+    <desc lang="de">Julius ist verkatert und beordert Malina damit, die Sales-Agenda zu übernehmen. Malina wendet sich mit der Aufgabe Flo zu. Weil die Gehaltszahlungen stocken, greift Henk zu unlauteren Methoden, um auf Julius Druck auszuüben.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204060500 +0000" stop="20261204063000 +0000"><title lang="de">Ärdoo</title>
+    <sub-title lang="de">Feel the Breeze</sub-title>
+    <desc lang="de">Julius demonstriert, welche Techniken er sich von der Branchenlegende Frank Frantzmann abgeguckt hat. Flo hat sich von seiner Oma ein altes Hausmittel schicken lassen, um Malina mit ihrem Hautausschlag zu helfen. Weil Flo den Verdacht hegt, dass Henk bereits seit längerem im Büro wohnt, stellt er Henk deswegen zur Rede.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204063000 +0000" stop="20261204065500 +0000"><title lang="de">Ärdoo</title>
+    <sub-title lang="de">Pitness Test</sub-title>
+    <desc lang="de">Henk empfängt den neuen Praktikanten im Büro. Flo hat sich herausgeputzt, um Malina auf ein Date zu fragen. Julius' Sales-Coaching für den Praktikanten nimmt skurrile Züge an. Der spontane Besuch des Investors kommt zu einem ungünstigen Zeitpunkt.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204065500 +0000" stop="20261204073000 +0000"><title lang="de">The Big Pete</title>
+    <sub-title lang="de">John Terry</sub-title>
+    <desc lang="de">Petr &amp;#268;ech und John Terry erzählen, was es bedeutet, als Legende eines weltberühmten Fußballvereins zu gelten. Die beiden führen ein offenes Gespräch darüber, wie man mental stark und bescheiden bleibt und mit der großen Aufmerksamkeit der Öffentlichkeit umgeht.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204073000 +0000" stop="20261204080500 +0000"><title lang="de">The Big Pete</title>
+    <sub-title lang="de">Robert Pirès</sub-title>
+    <desc lang="de">CANAL+ präsentiert eine Original-Serie in der Petr &amp;#268;ech, einer der erfolgreichsten Fußball-Torhüter der Geschichte, Schlüsselmomente seiner Karriere beleuchtet und dabei einzigartige Einblicke in die Welt von Fußball-Legenden, die er auf und abseits des Fußballplatzes kennengelernt hat, gibt. In jed.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204080500 +0000" stop="20261204090000 +0000"><title lang="de">Falk</title>
+    <sub-title lang="de">E6 ║ Die Qual der Wahl</sub-title>
+    <desc lang="de">Anwalt Falk landet nach einer Auszeit als Gastronom in der renommierten Düsseldorfer Kanzlei "Offergeld und Partner". Dort eckt er mit seinem ungewöhnlichen Auftreten oft an und trifft immer wieder auf schillernde Gestalten, die seinen anwaltlichen Beistand benötigen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204090000 +0000" stop="20261204095500 +0000"><title lang="de">Falk</title>
+    <sub-title lang="de">E1 ║ Ehehygiene</sub-title>
+    <desc lang="de">Anwalt Falk landet nach einer Auszeit als Gastronom in der renommierten Düsseldorfer Kanzlei "Offergeld und Partner". Dort eckt er mit seinem ungewöhnlichen Auftreten oft an und trifft immer wieder auf schillernde Gestalten, die seinen anwaltlichen Beistand benötigen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204095500 +0000" stop="20261204105000 +0000"><title lang="de">Death In Paradise</title>
+    <sub-title lang="de">E2 ║ Tod einer Künstlerin</sub-title>
+    <desc lang="de">Das Team untersucht die Vergiftung einer berühmten Künstlerin in ihrem Atelier.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204105000 +0000" stop="20261204114500 +0000"><title lang="de">Death In Paradise</title>
+    <sub-title lang="de">E3 ║ Gegen die Uhr</sub-title>
+    <desc lang="de">Jacks Romanze mit Anna blüht auf, während er den Tod eines Radrennfahrers untersucht.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204114500 +0000" stop="20261204122000 +0000"><title lang="de">Scooore Niederlande! Alle Tore</title>
+    <sub-title lang="de">D 2026 /</sub-title>
+    <desc lang="de">Die Highlights der niederländischen Fußball-Liga.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204122000 +0000" stop="20261204125500 +0000"><title lang="de">Scooore Portugal! Alle Tore</title>
+    <sub-title lang="de">D 2026 /</sub-title>
+    <desc lang="de">Die Highlights der portugiesischen Fußball-Liga.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204125500 +0000" stop="20261204134000 +0000"><title lang="de">Scooore! Das internationale Fußballmagazin</title>
+    <sub-title lang="de">D 2026 /</sub-title>
+    <desc lang="de">Die Highlights des internationalen Fußballs.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204134000 +0000" stop="20261204143500 +0000"><title lang="de">Falk</title>
+    <sub-title lang="de">E2 ║ Der letzte Dandy</sub-title>
+    <desc lang="de">Anwalt Falk landet nach einer Auszeit als Gastronom in der renommierten Düsseldorfer Kanzlei "Offergeld und Partner". Dort eckt er mit seinem ungewöhnlichen Auftreten oft an und trifft immer wieder auf schillernde Gestalten, die seinen anwaltlichen Beistand benötigen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204143500 +0000" stop="20261204153000 +0000"><title lang="de">Falk</title>
+    <sub-title lang="de">E3 ║ Der Mutterschaftstest</sub-title>
+    <desc lang="de">Anwalt Falk landet nach einer Auszeit als Gastronom in der renommierten Düsseldorfer Kanzlei "Offergeld und Partner". Dort eckt er mit seinem ungewöhnlichen Auftreten oft an und trifft immer wieder auf schillernde Gestalten, die seinen anwaltlichen Beistand benötigen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204153000 +0000" stop="20261204162500 +0000"><title lang="de">Death In Paradise</title>
+    <sub-title lang="de">E4 ║ Trügerischer Schein</sub-title>
+    <desc lang="de">Jack steht vor einer lebensverändernden Entscheidung, während er im Mord eines Mannes ermittelt.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204162500 +0000" stop="20261204172000 +0000"><title lang="de">Death In Paradise</title>
+    <sub-title lang="de">E5 ║ Die tödliche halbe Stunde</sub-title>
+    <desc lang="de">Der Neuankömmling DI Neville Parker untersucht einen Todesfall in einem Luxus-Timeshare-Resort.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204172000 +0000" stop="20261204175500 +0000"><title lang="de">Scooore Niederlande! Alle Tore</title>
+    <sub-title lang="de">D 2026 /</sub-title>
+    <desc lang="de">Die Highlights der niederländischen Fußball-Liga.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204175500 +0000" stop="20261204183000 +0000"><title lang="de">Scooore Portugal! Alle Tore</title>
+    <sub-title lang="de">D 2026 /</sub-title>
+    <desc lang="de">Die Highlights der portugiesischen Fußball-Liga.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204183000 +0000" stop="20261204191500 +0000"><title lang="de">Scooore! Das internationale Fußballmagazin</title>
+    <sub-title lang="de">D 2026 /</sub-title>
+    <desc lang="de">Die Highlights des internationalen Fußballs.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204191500 +0000" stop="20261204210500 +0000"><title lang="de">Deception - Tödliche Versuchung</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">Buchhalter Jonathan prüft gerade die Finanzen einer Firma, als der smarte Anwalt Wyatt seinen Weg kreuzt. Fasziniert entdeckt Jonathan auf Wyatts Anregung eine schillernde Sexclub-Subkultur.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204210500 +0000" stop="20261204220000 +0000"><title lang="de">From</title>
+    <sub-title lang="de">E3 ║ Am Ende der Kraft</sub-title>
+    <desc lang="de">Kenny und Ellis machen eine grausige Entdeckung im Wald. Boyd kämpft mit der Realität dessen, was mit ihm geschieht.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204220000 +0000" stop="20261204225000 +0000"><title lang="de">From</title>
+    <sub-title lang="de">E4 ║ Dieser gewählte Weg</sub-title>
+    <desc lang="de">Während Boyds Zustand immer besorgniserregender wird, bringt Saras Rückkehr in die Stadt ihn in eine schwierige Lage. Jim teilt eine beunruhigende neue Theorie über die Stadt mit.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261204225000 +0000" stop="20261205002000 +0000"><title lang="de">Die Spur Der Mörder</title>
+    <sub-title lang="de">D</sub-title>
+    <desc lang="de">Der unnachgiebige Kriminalhauptkommissar INGO THIEL muss mit seiner Kommission einen kaltblütigen Mehrfachmord aufklären, der ihn hinter die Fassade der verborgenen Mafia-Aktivitäten in Deutschland blicken lässt und ihn bis zu den Wurzeln der 'Ndrangheta nach Kalabrien führt. Inspiriert von dem Fall der sogenannten "Mafiamorde von Duisburg" im Jahre 2007.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205002000 +0000" stop="20261205015000 +0000"><title lang="de">Sherlock</title>
+    <sub-title lang="de">Die Braut des Grauens</sub-title>
+    <desc lang="de">Sherlock klärt im London des 19. Jahrhunderts den Mord der Frauenrechtlerin Emilia Ricoletti auf.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205015000 +0000" stop="20261205044000 +0000"><title lang="de">Alexander</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">Das historische Epos ALEXANDER erzählt von der impulsiven, turbulenten Beziehung zu seinen Eltern, die entschlossen waren, ihren Sohn mit allen Mitteln der Macht auf den Thron zu bringen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205044000 +0000" stop="20261205050000 +0000"><title lang="de">The Big Simple</title>
+    <sub-title lang="de">E10 ║ ZEIT - Warum dauert eine Sekunde eine Sekunde?</sub-title>
+    <desc lang="de">Zeit ist das, was man von der Uhr abliest. Aber wie funktioniert überhaupt die genaueste aller Uhren? Wie misst man Zeit? Wie komme ich in einer Großstadt pünktlich von A nach B? Und was macht man mit 80 Jahren Lebenszeit?</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205050000 +0000" stop="20261205051500 +0000"><title lang="de">Vienna Street Art Stories</title>
+    <sub-title lang="de">Rip-Off Crew</sub-title>
+    <desc lang="de">Die Rip-Off Crew: 3 selbstbewusste Frauen als erste komplett weibliche Street Art Crew in Wien. In dieser Folge beleuchten wir das Trio im Detail und die künstlerischen Einzelpositionen, ihre Ansichten und was sie herausstechen lässt.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205051500 +0000" stop="20261205065000 +0000"><title lang="de">Sherlock</title>
+    <sub-title lang="de">E1 ║ Ein Fall von Pink</sub-title>
+    <desc lang="de">Eine in Pink gekleidete Frau liegt tot in einem baufälligen Haus. Sie ist bereits die vierte Leiche in einer Serie scheinbar unmöglicher Suizide. Detective Inspector Lestrade ist der beste Mann bei Scotland Yard, aber zunehmend ratlos. Er weiß, dass es nur einen Mann gibt, der in diesem Fall weiterh.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205065000 +0000" stop="20261205082500 +0000"><title lang="de">Sherlock</title>
+    <sub-title lang="de">E2 ║ Der blinde Banker</sub-title>
+    <desc lang="de">Mysteriöse Chiffren tauchen plötzlich auf Mauern in London auf. Die Chiffren finden sich in ganz London vom glänzenden Finanzzentrum in der Stadt bis hin zum chinesischen Wanderzirkus. Jeder, der diese Chiffren sieht, ist innerhalb von Stunden tot. Sherlock und Watson sollen die tödlichen Symbole en.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205082500 +0000" stop="20261205085500 +0000"><title lang="de">UEFA Champions League</title>
+    <sub-title lang="de">A</sub-title>
+    <desc lang="de">Das UEFA Champions League bietet spannende Einblicke in die Welt des europäischen Klubfußballs. Mit exklusiven Inhalten wie Spieler- und Trainerinterviews, Fan-Features, Spielberichten und vielem mehr hält es Fußballfans immer auf dem neuesten Stand.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205085500 +0000" stop="20261205104500 +0000"><title lang="de">Die Frau In Gold</title>
+    <sub-title lang="de">GB</sub-title>
+    <desc lang="de">Das bewegende Drama erzählt die wahre Geschichte von Maria Altmann, die im mutigen Kampf um ihr Erbe und um Gerechtigkeit bis vor das höchste Gericht der United States of America zieht. In einem spektakulären Prozess verklagt sie die Republik Österreich auf die Herausgabe der Kunstsammlung ihrer Familie, die einst von den Nationalsozialisten enteignet wurde. Unter den Bildern befindet sich auch eines der berühmtesten Bilder der Welt: "Die goldene Adele", Gustav Klimts Portrait der Wiener Industriellen-Gattin Adele Bloch-Bauer _ Marias Tante. Mit Hilfe des jungen und unerschrockenen Anwalts Randy Schoenberg beginnt für Maria nicht nur ein siebenjähriger Kampf à la "David gegen Goliath", sondern auch eine Reise in die Vergangenheit.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205104500 +0000" stop="20261205124500 +0000"><title lang="de">Trautmann</title>
+    <sub-title lang="de">D</sub-title>
+    <desc lang="de">Der junge deutsche Kriegsgefangene Bert Trautmann wird von Jack Friar, dem unkonventionellen Trainer einer englischen Fußballmannschaft, als Torwart eingesetzt. Der hochtalentierte Trautmann gewinnt als Deutscher nach schwerer Anlaufzeit nicht nur die Herzen der Mannschaft und Fans des lokalen Clubs, sondern auch das Herz von Friars Tochter Margaret. Kurze Zeit nach seiner Entlassung aus der Kriegsgefangenschaft kehrt Trautmann nach England zurück, heiratet Margaret und schafft es, trotz enormer Widerstände als Torwart bei Manchester City zu spielen. Anfänglich hasst man den Deutschen, dann aber lieben die Fans Trautmann, der trotz einer schweren Verletzung und dem Unfalltod seines Sohnes nicht aufgibt, schließlich wieder auf den Rasen zurückkehrt und zu einem der berühmtesten Goalkeeper Englands wird.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205124500 +0000" stop="20261205144500 +0000"><title lang="de">Tomb Raider</title>
+    <sub-title lang="de">GB</sub-title>
+    <desc lang="de">Lara Croft ist die wilde, unabhängige Tochter eines exzentrischen Abenteurers, den sie als junger Teenager verloren hat. Jetzt ist Lara 21 und kämpft, um ihren Weg in der Welt zu finden. Sie ist entschlossen, ihren eigenen Weg zu gehen, anstatt die Herrschaft über das globale Imperium ihres Vaters zu übernehmen... Sie kann selbst nicht verstehen, was sie dazu treibt, das Rätsel um seinen mysteriösen Tod zu lösen. Da ihr Leben auf Schritt und Tritt bedroht ist und sie über kein Training und keine Erfahrung verfügt, sind Laras scharfer Verstand, blindes Vertrauen und Eigensinn die einzigen Waffen, auf die sie während diesem atemlosen, actiongeladenen Abenteuer in das Unbekannte vertrauen kann. Gegen den ausdrücklichen Wunsch ihres sterbenden Vaters verlässt Lara die vertrauten Straßen Londons auf der Suche nach einer mythischen Insel, die irgendwo vor der Küste Hongkongs liegen soll.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205144500 +0000" stop="20261205162000 +0000"><title lang="de">Eyjafjallajökull - Der Unaussprechliche Vulkanfilm</title>
+    <sub-title lang="de">F</sub-title>
+    <desc lang="de">Die Welt der Reisenden kämpft mit der Aschewolke. Noch brodelnder als der isländische Vulkan mit dem unaussprechlichen Namen Eyjafjallakökull ist allerdings die Beziehung zwischen Alain und Valérie: seit 20 Jahren geschieden, verbindet das Ex-Ehepaar nur noch der abgrundtiefe Hass füreinander. Im Flugzeug unterwegs zur Hochzeit ihrer Tochter müssen die beiden aufgrund des Ausbruchs des Vulkans in München notlanden. Die restlichen 2.100 Kilometer ihrer Reise nach Athen sind sie gezwungen, im einzig verbliebenen und heiß umkämpften Mietwagen gemeinsam anzutreten. Ein nicht ganz reibungsloser Roadtrip und ein aberwitziger Beziehungskrieg beginnen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205162000 +0000" stop="20261205165000 +0000"><title lang="de">UEFA Champions League</title>
+    <sub-title lang="de">A</sub-title>
+    <desc lang="de">Das UEFA Champions League bietet spannende Einblicke in die Welt des europäischen Klubfußballs. Mit exklusiven Inhalten wie Spieler- und Trainerinterviews, Fan-Features, Spielberichten und vielem mehr hält es Fußballfans immer auf dem neuesten Stand.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205165000 +0000" stop="20261205191500 +0000"><title lang="de">Das Parfum - Die Geschichte Eines Mörders</title>
+    <sub-title lang="de">D</sub-title>
+    <desc lang="de">Im 18. Jahrhundert wird in Paris Jean-Baptiste Grenouille mit einer sensorischen Anomalie geboren _ er besitzt einen einmaligen Geruchssinn. Als Jugendlicher tötet Grenouille unwillentlich ein Mädchen und stellt fest, dass ihr Duft nach ihrem Tod verschwindet. Dies erweckt seinen Wunsch, Düfte dauerhaft konservieren zu können. Über Umwege gerät Grenouille an den Parfümeur Guiseppe Baldini, bei dem er sodann in die Lehre geht, um die Kunst des Konservierens von Düften zu erlernen. Im Gegenzug profitiert Baldini vom Talent des jungen Grenouille, jede Zutat eines Parfüms zu erriechen, sie blind mischen und verfeinern zu können. Grenouille verfolgt große Ziele _ er will den wunderbarsten Duft der Welt herstellen und reist dafür nach Grasse, der Hauptstadt der Parfümeure. Auf seinem Weg dorthin findet er die passende Blume: Laure, die Tochter des wohlhabenden Antoine Richis. Plötzlich kommt es in der Gegend von Grasse zu einer Reihe von Todesfällen unter jungen, hübschen Mädchen ….</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205191500 +0000" stop="20261205210500 +0000"><title lang="de">Operation: Overlord</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">Auf ein so atemberaubendes Chaos wie Operation: Overlord kann einen nichts vorbereiten. Der Mega-Produzent J.J. Abrams erschafft eine irre filmische Achterbahnfahrt über amerikanische Soldaten, die sich plötzlich Nazi-Supersoldaten gegenübersehen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205210500 +0000" stop="20261205224000 +0000"><title lang="de">The Ritual Killer</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">Drei Tage vor seiner Pensionierung wird NYPD Detective Boyd Lukas in die Ermittlungen in einer schrecklichen Mordserie verwickelt: Grauenhaft verstümmelte junge Opfer werden nämlich gefunden.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261205224000 +0000" stop="20261206002500 +0000"><title lang="de">Eye In the Sky</title>
+    <sub-title lang="de">GB</sub-title>
+    <desc lang="de">Die in London stationierte Geheimdienstagentin Colonel Katherine Powell leitet aus der Ferne eine geheime Dronenmission in Kenia, bei der eine Gruppe Terroristen gefangen genommen werden soll.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206002500 +0000" stop="20261206020000 +0000"><title lang="de">Angel Of Mine</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">Vor sieben Jahren hat Lizzie ihre neugeborene Tochter bei einem Unfall verloren. Diesen Schicksalsschlag konnte sie nie wirklich verarbeiten und leidet seitdem unter psychischen Problemen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206020000 +0000" stop="20261206033000 +0000"><title lang="de">The Misfits</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">Richard Pace (Pierce Brosnan) wird von einer Bande moderner Robin Hoods als professioneller Meisterdieb für den Goldraub des Jahrhunderts rekrutiert.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206033000 +0000" stop="20261206040000 +0000"><title lang="de">Green Explorers - Große Reisen, Kleiner Fußabdruck</title>
+    <sub-title lang="de">A</sub-title>
+    <desc lang="de">Julian le Play &amp; Philipp Hansa erkunden den Nationalpark Hohe Tauern, Valerie Huber &amp; Lou Anne sind in Cassis und schauen sich ein Weingut an, Matthias Strolz ist in Amsterdamse Waterleidingduinen und begutachtet Wasser, Angelika &amp; Manfred machen eine Stadtführung durch Krakau.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206040000 +0000" stop="20261206043000 +0000"><title lang="de">Green Explorers - Große Reisen, Kleiner Fußabdruck</title>
+    <sub-title lang="de">A</sub-title>
+    <desc lang="de">Julian le Play &amp; Philipp Hansa machen Yoga bei den Jagdhausalmen und gehen zum Pfauenauge auf dem Berg hinauf, Matthias Strolz besichtigt die Stadt Marken und fertigt Holzschuhe an, Valierie Huber &amp; Lou-Anne machen SUP in Cassis und sehen sich den Sonnenuntergang aus, Angelika Niedetzky und ihr Verlobter bemalen Porzellan in Lanckorona und besuchen Marcyporeba.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206043000 +0000" stop="20261206050000 +0000"><title lang="de">Green Explorers - Große Reisen, Kleiner Fußabdruck</title>
+    <sub-title lang="de">A</sub-title>
+    <desc lang="de">Die vier Green Explorer Teams sitzen in einer Kreisrunde und erzählen von ihren Erlebnissen der vorigen Episoden. Sie diskutieren außerdem rund um das Thema Nachhaltigkeit.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206050000 +0000" stop="20261206052000 +0000"><title lang="de">The Big Simple</title>
+    <sub-title lang="de">E1 ║ Spezial: 5G - Was bringt die 5. Generation?</sub-title>
+    <desc lang="de">Auf Instagram vergeben wir täglich 35 Milliarden Likes. Scheine aus Papier regieren die Welt. Warum? Wir, Marino &amp; Valeria, gehen genau solchen Fragen auf den Grund. Themen, die uns alle betreffen, über die wir uns aber selten noch Gedanken machen, werden wieder spannend. Mit unterschiedlichen Blick.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206052000 +0000" stop="20261206053500 +0000"><title lang="de">Vienna Street Art Stories</title>
+    <sub-title lang="de">Thomas Grötschnig</sub-title>
+    <desc lang="de">Der Street Art Fotograf Thomas Grötschnig führt uns in dieser Folge durch verschiedene Bezirke und zeigt uns seine Lieblingspieces im öffentlichen Raum. Er stellt dabei seine 2 Bücher und eine interaktive Online-Map vor, mit der man Bilder in Wien findet.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206053500 +0000" stop="20261206071000 +0000"><title lang="de">Sherlock</title>
+    <sub-title lang="de">E3 ║ Das große Spiel</sub-title>
+    <desc lang="de">Als ein verrückter Bombenleger seinen Verstand mit Sherlock Holmes messen möchte, beginnt ein erschreckendes Katz- und Maus-Spiel. Ein 20 Jahre alter Mord, ein blutgetränktes Auto und ein Millionen teures, wiederentdecktes Kunstwerk _ genau diese Art von Abenteuer lieben Sherlock Holmes und John Wat.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206071000 +0000" stop="20261206084500 +0000"><title lang="de">Sherlock</title>
+    <sub-title lang="de">E1 ║ Ein Skandal in Belgravia</sub-title>
+    <desc lang="de">Nachdem sie bei einer Konfrontation mit ihrem Erzfeind Moriarty noch einmal knapp mit dem Leben davongekommen sind, widmen Sherlock Holmes und Dr. Watson sich in den folgenden Wochen einer Reihe wenig aufregender Fälle _ bis sie von Sherlocks Bruder Mycroft, einem einflussreichen Mitarbeiter des bri.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206084500 +0000" stop="20261206094000 +0000"><title lang="de">UEFA Europa League / Conference League Magazine</title>
+    <sub-title lang="de">A</sub-title>
+    <desc lang="de">Tauchen Sie mit unseren Magazinen in die UEFA Europa League und die UEFA Conference League ein. Sehen Sie fesselnde Hintergrundstories, exklusive Interviews, Spielvorschauen und vieles mehr.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206094000 +0000" stop="20261206114000 +0000"><title lang="de">The Green Hornet</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">Britt Reid verbringt die Tage als Faulenzer und die Nächte als Partylöwe... bis er eine echt seriöse, echt coole Karriere als Verbrechen bekämpfender Actionheld startet. Als The Green Hornet schließt er sich mit dem genialen Tüftler und Kampfsportmeister Kato zusammen, um die Unterwelt von LA aufzumischen. Nicht mal Britts Assistentin Lenore vermutet hinter dem ungleichen Paar das maskierte Duo, das die schlimmsten Verbrecher der Stadt, samt ihrem Anführer Chudnofsky , hochgehen lässt. Mit Stil, Überheblichkeit und einem ganzen Arsenal an fantastischer Ausrüstung sorgen The Green Hornet und Kato auf ihre Weise für Gerechtigkeit, was aus jeder ihrer Missionen eine Mischung aus überzogener Action und haarsträubender Comedy macht.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206114000 +0000" stop="20261206143000 +0000"><title lang="de">Der Hobbit - Eine Unerwartete Reise</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">Auftakt zur dreiteiligen Verfilmung von J.R.R. Tolkiens Meisterwerk "Der Hobbit": Für den Vorgänger der "Herr der Ringe"-Saga konnte ebenfalls Regisseur Peter Jackson gewonnen werden, in der Titelrolle agiert Martin Freeman an der Seite bewährter Darsteller wie Ian McKellen, Cate Blanchett und Andy Serkis.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206143000 +0000" stop="20261206164500 +0000"><title lang="de">Creed: Rocky's Legacy</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">In diesem neuen Kapitel der "Rocky"-Saga übernimmt Oscar-Kandidat Sylvester Stallone erneut seine legendäre Rolle. Adonis Johnson hat seinen Vater, den Schwergewicht-Weltmeister Apollo Creed, nie kennengelernt, denn der starb bereits vor Adonis' Geburt. Aber dass ihm das Boxen im Blut liegt, daran besteht kein Zweifel _ also macht sich Adonis auf nach Philadelphia, wo Apollo Creed einst seinen berühmten Kampf gegen den zähen Nachwuchsboxer namens Rocky Balboa bestritt. In der Stadt der Bruderliebe sucht Adonis Rocky auf und bittet ihn, sein Trainer zu werden. Rocky lehnt das entschieden ab, weil er mit dem Kampfsport nichts mehr zu tun haben will. Er erkennt allerdings sofort, dass Adonis jene Kraft und Entschlossenheit geerbt hat, für die Apollo bekannt war _ aus der erbitterten Rivalität zwischen Apollo und Rocky entstand später eine enge Freundschaft. Rocky gibt also nach und beginnt den jungen Fighter zu trainieren, obwohl er selbst gerade einen Gegner konfrontieren muss, der gefährlicher ist als alle seine vorigen Gegner im Ring. Seit Adonis von Rocky betreut wird, ist es nur noch eine Frage der Zeit, bis er eine Chance auf den Titelkampf bekommt.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206164500 +0000" stop="20261206174000 +0000"><title lang="de">UEFA Europa League / Conference League Magazine</title>
+    <sub-title lang="de">A</sub-title>
+    <desc lang="de">Tauchen Sie mit unseren Magazinen in die UEFA Europa League und die UEFA Conference League ein. Sehen Sie fesselnde Hintergrundstories, exklusive Interviews, Spielvorschauen und vieles mehr.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206174000 +0000" stop="20261206191500 +0000"><title lang="de">Freund Oder Feind. Ein Krimi Aus Passau</title>
+    <sub-title lang="de">D</sub-title>
+    <desc lang="de">In einem Passauer Supermarkt kommt es zu einer Begegnung, die Frederike Baders Leben eine weitere entscheidende Wendung gibt: Die Ex-Polizistin rettet den Privatdetektiv Ferdinand Zankl aus einer gewalttätigen Auseinandersetzung mit einem Ladendieb. Für Frederike, bis vor kurzem Gruppenleiterin bei der Polizei, ist es ein Leichtes, den Dieb außer Gefecht zu setzen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206191500 +0000" stop="20261206205000 +0000"><title lang="de">Die Spur Der Mörder</title>
+    <sub-title lang="de">D</sub-title>
+    <desc lang="de">Der unnachgiebige Kriminalhauptkommissar INGO THIEL muss mit seiner Kommission einen kaltblütigen Mehrfachmord aufklären, der ihn hinter die Fassade der verborgenen Mafia-Aktivitäten in Deutschland blicken lässt und ihn bis zu den Wurzeln der 'Ndrangheta nach Kalabrien führt. Inspiriert von dem Fall der sogenannten "Mafiamorde von Duisburg" im Jahre 2007.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206205000 +0000" stop="20261206224000 +0000"><title lang="de">Deception - Tödliche Versuchung</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">Buchhalter Jonathan prüft gerade die Finanzen einer Firma, als der smarte Anwalt Wyatt seinen Weg kreuzt. Fasziniert entdeckt Jonathan auf Wyatts Anregung eine schillernde Sexclub-Subkultur.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261206224000 +0000" stop="20261207001000 +0000"><title lang="de">The Silence</title>
+    <sub-title lang="de">D</sub-title>
+    <desc lang="de">Horrorthriller basierend auf dem gleichnamigen Bestseller-Roman, der vom Überlebenskampf einer jungen Familie in einer Welt erzählt, in der Monster dank ihres feinen Gehörs Jagd auf Menschen machen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207001000 +0000" stop="20261207020500 +0000"><title lang="de">Das Schweigen Der Lämmer</title>
+    <sub-title lang="de">USA</sub-title>
+    <desc lang="de">Clarice Starling , eine FBI-Praktikantin, die von ihrer Vergangenheit verfolgt wird, riskiert ihr Leben, um eine vermisste Frau vor dem sicheren Tod zu retten. Die verzweifelte, tödliche Suche nach einem Mörder zwingt Clarice, sich ihren tiefsten Ängsten zu stellen, als sie einen verurteilten Mörder, Doktor Hannibal "den Kannibalen" Lecter , einen monströsen, aber brillianten Psychiater interviewt, der sie zum Mörder führen kann. Aber gibt es Kosten? Gewinner von fünf Oscars®, darunter Bester Film, Beste Schauspielerin , Bester Schauspieler und Bester Regisseur .</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207020500 +0000" stop="20261207035000 +0000"><title lang="de">Die Frau In Gold</title>
+    <sub-title lang="de">GB</sub-title>
+    <desc lang="de">Das bewegende Drama erzählt die wahre Geschichte von Maria Altmann, die im mutigen Kampf um ihr Erbe und um Gerechtigkeit bis vor das höchste Gericht der United States of America zieht. In einem spektakulären Prozess verklagt sie die Republik Österreich auf die Herausgabe der Kunstsammlung ihrer Familie, die einst von den Nationalsozialisten enteignet wurde. Unter den Bildern befindet sich auch eines der berühmtesten Bilder der Welt: "Die goldene Adele", Gustav Klimts Portrait der Wiener Industriellen-Gattin Adele Bloch-Bauer _ Marias Tante. Mit Hilfe des jungen und unerschrockenen Anwalts Randy Schoenberg beginnt für Maria nicht nur ein siebenjähriger Kampf à la "David gegen Goliath", sondern auch eine Reise in die Vergangenheit.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207035000 +0000" stop="20261207041000 +0000"><title lang="de">The Big Simple</title>
+    <sub-title lang="de">E2 ║ GELD - WTF sind ETFs?</sub-title>
+    <desc lang="de">In der ersten Folge der zweiten Staffel gilt: It's all about the money! Woher kommt Geld? Was sind Aktien und warum können Hasen sie genauso gut auswählen wie ExpertInnen? Was macht meine Bank mit meinem Geld? Und was ist wertvoller: 1000€ oder ein Twinni? Valeria und Marino finden es heraus!</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207041000 +0000" stop="20261207043000 +0000"><title lang="de">The Big Simple</title>
+    <sub-title lang="de">E3 ║ SPORT - Ist Sport in Österreich lächerlich?</sub-title>
+    <desc lang="de">Auf Instagram vergeben wir täglich 35 Milliarden Likes. Scheine aus Papier regieren die Welt. Warum? Wir, Marino &amp; Valeria, gehen genau solchen Fragen auf den Grund. Themen, die uns alle betreffen, über die wir uns aber selten noch Gedanken machen, werden wieder spannend. Mit unterschiedlichen Blick.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207043000 +0000" stop="20261207045000 +0000"><title lang="de">The Big Simple</title>
+    <sub-title lang="de">E4 ║ Warum haben wir Todesangst?</sub-title>
+    <desc lang="de">Auf Instagram vergeben wir täglich 35 Milliarden Likes. Scheine aus Papier regieren die Welt. Warum? Wir, Marino &amp; Valeria, gehen genau solchen Fragen auf den Grund. Themen, die uns alle betreffen, über die wir uns aber selten noch Gedanken machen, werden wieder spannend. Mit unterschiedlichen Blick.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207045000 +0000" stop="20261207050000 +0000"><title lang="de">Vienna Street Art Stories</title>
+    <sub-title lang="de">Soon Art Studio</sub-title>
+    <desc lang="de">Soon Art Studio wurde 2019 von Rob Perez und Elisabeth Marek gegründet. Die beiden organisieren regelmäßig Workshops, Ausstellungen, Networking Events und unterstützen außerdem Künstler in Wien.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207050000 +0000" stop="20261207051000 +0000"><title lang="de">Vienna Street Art Stories</title>
+    <sub-title lang="de">Improper Walls</sub-title>
+    <desc lang="de">Improper Walls ist ein von 5 internationalen Frauen gegründeter Kulturverein. Ihr Off-Space im 15. Bezirk Wiens bietet Raum für soziokulturelle Initiativen und Veranstaltungen zur Förderung von Kunst.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207051000 +0000" stop="20261207060500 +0000"><title lang="de">Falk</title>
+    <sub-title lang="de">Der Mutterschaftstest</sub-title>
+    <desc lang="de">Moses Halberstadt weiß zwar, wer sein Vater ist, aber weder Moses noch sein Vater wissen, wer die leibliche Mutter ist. Klingt erst mal seltsam, ist es auch. Bei dem Versuch, die Mutterschaft zu klären, wirft Falk einen Blick in eine bewegte Vergangenheit und stößt dabei unweigerlich auf den Hallodri-Anwalt aus Rock'n Roll-Zeiten: Martin Blankenstein.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207060500 +0000" stop="20261207070000 +0000"><title lang="de">Death in Paradise</title>
+    <sub-title lang="de">Trügerischer Schein</sub-title>
+    <desc lang="de">Jack steht vor einer lebensverändernden Entscheidung, während er im Mord eines Mannes ermittelt, der vor der Küste von Saint Marie tot in einem Boot aufgefunden wurde.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207070000 +0000" stop="20261207075500 +0000"><title lang="de">Death in Paradise</title>
+    <sub-title lang="de">Die tödliche halbe Stunde</sub-title>
+    <desc lang="de">Der Neuankömmling DI Neville Parker wird unangenehm überrascht, als er den mysteriösen Tod einer jungen Frau bei der Eröffnungsfeier eines luxuriösen Timeshare-Resorts untersucht.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207075500 +0000" stop="20261207090000 +0000"><title lang="de">Der Bestatter</title>
+    <sub-title lang="de">Schweres Erbe</sub-title>
+    <desc lang="de">Eine Tote auf dem Hühnerhof der Familie Suter bringt Kriminalbeamtin Anna-Maria Giovanoli und Bestatter Luc Conrad nach einem Jahr Funkstille wieder zusammen. Die beiden waren einmal ein Paar _ im richtigen Leben und im Beruf.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207090000 +0000" stop="20261207100500 +0000"><title lang="de">Der Bestatter</title>
+    <sub-title lang="de">Treibgut</sub-title>
+    <desc lang="de">An der Aare liegt ein toter Afrikaner, auf seiner Stirn ist ein Hakenkreuz eingeritzt. Die Ermittlungen führen Luc und Anna-Maria von der Neonazi-Szene bis in die faszinierende Welt der afrikanischen Kunst.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207100500 +0000" stop="20261207105500 +0000"><title lang="de">SOKO Donau</title>
+    <sub-title lang="de">Tod im Taxi</sub-title>
+    <desc lang="de">Valerie Lechner, Callgirl-Ringbetreiberin, wird erstochen am Donauufer angeschwemmt. Alles deutet auf einen Mord im Prostituiertenmilieu hin. Eine Videoaufzeichnung vor ihrer Agentur zeigt, dass sie mit einer jungen Frau im Taxi geflüchtet ist, um dem wütenden Exzuhälter Siggi Koch zu entkommen, dem sie Geld schuldig ist. Siggi ist zwar ein verurteilter Totschläger, aber diesmal hat er ein Alibi. Maria Radu wird aufgespürt, sie weiß nichts von Lechners Tod, erzählt, dass ihr der Taxifahrer zur Flucht verhalf, bevor Lechner sie zwangsprostituieren konnte. Schutzbehauptung einer verzweifelten Mörderin? Dazu muss der Taxifahrer, den Maria kaum beschreiben kann, erst gefunden werden. Plötzlich tauchen Fälle von gefesselten Kleinkriminellen und zusammengeschlagenen Gewalttätern mit einer Gemeinsamkeit auf: Der Täter war ein Taxifahrer. Und es gibt detailliertere Beschreibungen von ihm und seinem Auto. So stößt die Soko auf Kurt Geiger. Er gibt zu, dass er dem Drogenhändler seiner Tochter eine Lektion erteilen wollte. Vom Mord an Lechner weiß er nichts. Was stimmt, denn er wurde zum Tatzeitpunkt woanders gesichtet. Ein neuer Mord passiert. Der Messerabdruck beim Opfer lässt keinen Zweifel: Der Taximörder hat wieder zugeschlagen. Ein selbsterwählter Rächer wütet weiter und nur die Soko kann ihn stoppen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207105500 +0000" stop="20261207114500 +0000"><title lang="de">SOKO Donau</title>
+    <sub-title lang="de">Alte Indianer</sub-title>
+    <desc lang="de">Was als nächtliches Lagerfeuer von vier Jugendlichen startet, endet als Mordgemetzel im Wald. Nur Rosi, Tochter des einheimischen Dorfcops, taucht verletzt und geschockt bei Mechaniker Toni auf. Opfer sind Lara und Raini, ein mit Rosi befreundetes Pärchen. Doch wieso gibt es fünf Fußabdrücke am Tatort? Und wem gehört das in der Nähe versteckte Auto mit Blutspuren? Wie sich herausstellt Nils, Rosis Ex, und für ihren Vater Rolli Hardlinger eindeutig der Täter. Nils gibt zu, bei der Gruppe gewesen zu sein, hat diese jedoch aufgrund eines Streites mit Rosi frühzeitig verlassen. Rosi erzählt von einem unheimlichen Beobachter, den sie in der Nähe ihrer Zelte gesehen hat. Laut ihres Vaters ein sich seit vielen Jahren im Wald herumtreibender Einsiedler. Weil er seine Personalien aufgenommen hat, kann die Soko seiner Spur nachgehen. Oberst Dirnberger ist elektrisiert. Auch wenn ihm der Name dieses Mannes nichts sagt, erkennt er doch seinen alten Kollegen Peter Walser wieder. Dieser galt seit 1990 als verschwunden, nur die Leiche seiner Ehefrau hat man damals im Meer gefunden. Und nun entdecken unsere Leute das Tatmesser des Gemetzels in seiner Hütte. Ist er tatsächlich der Mörder des jungen Pärchens? Was war sein Motiv? Und wieso hat Dirnberger noch eine Rechnung mit dem Totgeglaubten offen?</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207114500 +0000" stop="20261207124000 +0000"><title lang="de">Falk</title>
+    <sub-title lang="de">Die Arzt-Patienten-Grenze</sub-title>
+    <desc lang="de">Susanne Diehl beauftragt den "Amateur" Michi Heck damit, ihren Mann zu erschießen. Statt ihren Mann tötet Michi Heck bei dem Versuch aber sich selbst! Und nun stellt sich für Falk die Frage, ob und wenn ja wie, Susanne Diehl dafür belangt werden kann. Parallel dazu muss Sophie Dr. Kanzow gegen den Vorwurf verteidigen, einen Behandlungsfehler begangen zu haben.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207124000 +0000" stop="20261207133500 +0000"><title lang="de">Falk</title>
+    <sub-title lang="de">Kampf gegen Windmühlen</sub-title>
+    <desc lang="de">Das Ehepaar Warner will Klemens Pilz, den Vorsitzenden einer Umweltschutz-NGO, wegen Korruption verklagen. Er soll Bestechungsgelder erhalten haben. Gleich neben einem Naturschutzgebiet ist ein Windpark in Planung, der Tausenden Vögeln das Leben kosten wird. Und Pilz unternimmt gar nichts. Falk zweifelt an der Aufrichtigkeit des Klägerpaars wie an der Integrität des NGO-Vorsitzenden.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207133500 +0000" stop="20261207143000 +0000"><title lang="de">Death in Paradise</title>
+    <sub-title lang="de">Mosquito Island</sub-title>
+    <desc lang="de">Ein Survival Camp geht schief, als der Leiter _ ein ausgebildeter Survival-Experte und ehemaliger SAS-Soldat _ im Wald einer abgelegenen Insel in der Nähe von Saint Marie tot aufgefunden wird. Der Verdacht fällt schon bald auf die Teilnehmer des Camps, doch wie kann einer von ihnen den Mord begangen haben, wenn sich alle gegenseitig ein Alibi geben? Da DI Neville Parker immer noch nicht nach Manchester zurückfliegen kann, wird seine Hilfe bei der Aufklärung dieses mysteriösen Mordfalls erbeten, weswegen er und Commissioner Patterson einer auf die abgelegene Insel führenden Spur folgen. Werden die beiden sich aufgrund des am Horizont aufziehenden Sturms in einer ausweglosen Situation wiederfinden?</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207143000 +0000" stop="20261207152500 +0000"><title lang="de">Death in Paradise</title>
+    <sub-title lang="de">Familienangelegenheiten</sub-title>
+    <desc lang="de">Das Team ist ratlos, als die Besitzerin eines Friseursalons vor ihrer Familie getötet wird, ohne dass jemand sieht, was geschehen ist.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207152500 +0000" stop="20261207163000 +0000"><title lang="de">Der Bestatter</title>
+    <sub-title lang="de">Von Null auf Hundert</sub-title>
+    <desc lang="de">In einem Naturschutzgebiet kommt es zu einem tödlichen Raserunfall. Bestatter Luc Conrad und Polizistin Anna-Maria Giovanoli stellen bei ihren Untersuchungen schnell fest, dass dieser absichtlich herbeigeführt worden ist.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207163000 +0000" stop="20261207173500 +0000"><title lang="de">Der Bestatter</title>
+    <sub-title lang="de">Stachel im Fleisch</sub-title>
+    <desc lang="de">Lucs handfester Streit mit dem zwielichtigen Anwalt Ilgner hat Folgen. Als dieser tot in einem Bordell gefunden wird, ist Luc auf einen Schlag Hauptverdächtiger. Anna-Maria hat keine andere Wahl, als ihren Ex einzubuchten.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207173500 +0000" stop="20261207182500 +0000"><title lang="de">SOKO Donau</title>
+    <sub-title lang="de">Bis aufs Blut</sub-title>
+    <desc lang="de">Der Motorschaden ihres Opels zwingt Carl und Simon zu einem nächtlichen Stopp in der Steiermark. Sie landen in einem Schloss und als Simon die tote Kelly entdeckt, mitten in einem Fall. Die Amerikanerin ist Gast im Schloss, ihre blutende Kopfwunde zeugt von einem Mordanschlag. Der Doktor vor Ort ist verwundert, sie wirkt, als ob sie schon ewig tot wäre, obwohl die Tat gerade erst passiert sein muss, ausgeführt mit einem verschwundenen Kruzifix. Gerade in der Bahre weggebracht, entkommt der scheinbar Toten plötzlich ein Seufzer, bevor sie wieder bewusstlos wird. Sie lebt. Trotzdem gibt es einen Mordversuch, der aufgeklärt werden muss. Die einzigen Bewohner sind Schlossbesitzerin Marianne Degen, ihre Tochter Theresa und Hausmeister Ferdl. Alle Recherchen über das Schloss führen in die gleiche Richtung. Vampire sollen hier ihr Unwesen getrieben haben, sogar dokumentiert in einem Roman. Ein gerade restauriertes Gemälde zeigt eine frühere Schlossherrin, die Kelly frappierend ähnlich sieht. Tatsächlich ist sie eine von Kranstein, jene Familie, die im Besitz des Schlosses war, bevor sie nach Amerika gegangen ist. Waren Kellys' Annäherungsversuche mit Theresa nur gespielt, um ihre ehrgeizigen Pläne für das Schloss durchzubringen? Ist Theresas Freund Hannes deshalb handgreiflich geworden? Wer wollte die Amerikanerin töten?</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207182500 +0000" stop="20261207191500 +0000"><title lang="de">SOKO Donau</title>
+    <sub-title lang="de">Ein Akt der Gewalt</sub-title>
+    <desc lang="de">Robert Pröhl, den unsere Leute aus einem Anti-Gewalt-Kurs in Steyr kennen, wird erstochen. Trafikant Alexander Häusler findet den Toten beim Spazierengehen mit seinem Hund. Pröhls Verlobte Jasmin ist erschüttert über die Nachricht, wirkt auf unsere Leute sehr verunsichert. Könnte auch sie Opfer ihres gewaltbereiten Verlobten sein, von dessen Kursteilnahme sie angeblich gar nichts wusste? Steffi Kreichberger, die Kursleiterin, erzählt, dass Pröhl im Clinch mit Heiko Wurzinger war, weswegen beide zur Teilnahme verdonnert wurden. In Wurzingers Wohnung werden Drogen und ein Messer gefunden, aber es ist nicht die Tatwaffe. Diese wird in der Nähe des Tatortes in einen Gulli entdeckt, doch ohne Spur von fremder DNA. Der Inhaber eines Waffengeschäftes identifiziert eindeutig Jasmin als Käuferin. Tatsächlich will sie das Messer als Geburtstagsgeschenk für Pröhl gekauft haben. Die auf seiner Social Media Seite gelöschten Posts waren mit Fotos unterlegt, die Alexander Häusler geschossen hat. Sein großes Interesse gilt nicht nur der Fotographie, sondern vor allem Jasmin. Auffällig oft hat er sie an ihrem Arbeitsplatz, einem Kaffeehaus, besucht, nur um in der Nähe der jungen Frau zu sein. Könnte er mit allen Mitteln versucht haben, sie aus ihrer brutalen Beziehung zu befreien?</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207191500 +0000" stop="20261207202000 +0000"><title lang="de">Outlander: Blood of My Blood</title>
+    <sub-title lang="de">Drei-Königs-Nacht</sub-title>
+    <desc lang="de">Outlander: Blood of my Blood führt die Zuschauer von den vom Krieg zerrütteten Schlachtfeldern des Ersten Weltkriegs in die weitläufigen Highlands Schottlands des 18. Jahrhunderts und verspricht zwei neue Liebesgeschichten voller Loyalität, Leidenschaft und Sehnsucht, in denen die jungen Paare jenen Kräften trotzen, die sie einander entreißen wollen.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207202000 +0000" stop="20261207210500 +0000"><title lang="de">The Rookie</title>
+    <sub-title lang="de">Der zweite Sohn</sub-title>
+    <desc lang="de">Harper begleitet ihren Rekruten Thorsen am "Tag in Zivil" jedoch nimmt diese Übung durch einen unerwarteten Besuch einen ganz anderen Verlauf. Als in einem Gerichtsverfahren außerdem zwei Jurymitglieder ermordet werden, muss das Einsatzteam die Täter finden, bevor es zu spät ist.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207210500 +0000" stop="20261207215000 +0000"><title lang="de">The Rookie</title>
+    <sub-title lang="de">True Crime</sub-title>
+    <desc lang="de">Um ein für alle Mal mit seiner Vergangenheit aufzuräumen und seinen negativen Ruf zu bereinigen, lässt sich Officer Thorsen auf eine Reality-Show ein und begibt sich damit in eine gefährliche Situation.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207215000 +0000" stop="20261207223500 +0000"><title lang="de">The Rookie</title>
+    <sub-title lang="de">Herzstillstand</sub-title>
+    <desc lang="de">Officer John Nolan und das Team müssen notgedrungen mit einem verstörten Geiselnehmer in einem Krankenhaus verhandeln, der eine lebensrettende Operation für seine Frau erzwingt.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207223500 +0000" stop="20261207232500 +0000"><title lang="de">Playing Nice</title>
+    <sub-title lang="de">E3</sub-title>
+    <desc lang="de">Maddie konfrontiert Pete mit der Frage, wieso er gelogen hat, um eine Krankenschwester zu schützen, statt mit allem Einsatz für seine Familie zu kämpfen. Darüber hinaus kommt eine Klatschzeitung _ mit Hilfe von Miles _ an Petes geheimstes Innenleben und berichtet schamlos über seine Angst, dass er David nicht so sehr lieben könnte wie Theo, sowie davor, dass Maddie einen weiteren postnatalen Zusammenbruch erleiden könnte. Der Artikel kostet Pete den Job und sorgt für Wut bei Maddie, die ihn zuhause rauswirft und sich vorerst allein um Theo kümmern will. Ratlos und am Boden zerstört beschließt Pete, in Miles' Vergangenheit zu wühlen. Er reist in dessen schottische Heimatstadt und stößt dort auf ein dunkles Geheimnis. Doch am Vorabend der ersten Anhörung isst Theo mit Gras versetzte Gummibärchen und die Anhörung wird zur Katastrophe. Daraufhin soll Theo bis zum finalen Gerichtsverfahren bei den Lamberts bleiben und der schadenfrohe Miles tut etwas Unverzeihliches.</desc>
+  </programme><programme channel="C+Action.at (src01)" start="20261207232500 +0000" stop="20261208002000 +0000"><title lang="de">Playing Nice</title>
+    <sub-title lang="de">E4</sub-title>
+    <desc lang="de">Pete und Maddie erscheinen zur gerichtlichen Anhörung über Theo und David. Ihre Chancen auf einen glücklichen Ausgang sind dank der Lügen, die Miles den Behörden über sie erzählt hat, nicht gut. Beide treten in den Zeugenstand und sagen ehrlich und aufrichtig aus _ zu ihrer Beziehung, ihren Schwierigkeiten während Maddies Wochenbettdepression und ihrer bedingungslosen Liebe nicht nur für ihren einen, sondern ihre beiden Söhne. Als Miles schließlich im Zeugenstand sitzt, wird er von einer Überraschung aus seiner Vergangenheit überrumpelt. Petes Reise nach Schottland hat sich anscheinend gelohnt … Am nächsten Morgen wird dem Richter ein anonymes Video zugespielt, das zeigt, wie Miles Theo die THC-Gummibärchen verabreicht. Das ändert alles und der Richter entscheidet, dass Theo zu Pete und Maddie zurückkehren und David bei Lucy bleiben soll. Miles wird aus seinem Zuhause geworfen und hat eine strafrechtliche Untersuchung zu erwarten. Die Risse in der Ehe von Lucy und Miles brechen weiter auf. Miles ist an seinem absoluten Tiefpunkt angekommen und plant seine Rache an Pete und Maddie. Plötzlich sind nicht nur beide Kinder in Gefahr, auch Lucy muss versuchen, sich von Miles zu befreien.</desc>
   </programme><programme channel="SciFi.de (src01)" start="20261203232000 +0000" stop="20261204000500 +0000"><title lang="de">Stargate SG-1</title>
     <sub-title lang="de">S9E19 ║ Der Kreuzzug ║ 2006 ║ 12+ ║ CA, US</sub-title>
     <desc lang="de">Vala nimmt mithilfe eines alten Geräts der Antiker Kontakt mit dem Stargate-Center auf. Genauer: Sie hat sich in Daniel Jacksons Körper transferiert, um dem SG-1-Team wichtige Informationen über die Ori zukommen zu lassen.
