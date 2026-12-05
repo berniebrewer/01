@@ -3,14 +3,7 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2300002KX_20250107T155313SQUARE.png" />
   </channel><channel id="DE3400005QJ"><display-name>Abschnitt 40 / GSG9</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3400005QJ_20251209T125838SQUARE.png" />
-  </channel><programme channel="DE2300002KX" start="20261205093739 +0000" stop="20261205102945 +0000"><title>Farscape</title>
-    <sub-title>Verschollen im All: Der Stein der Todgeweihten</sub-title>
-    <desc>Nach dem Tod ihres Bruders schließt sich Chiana einer Gruppe junger Aliens an, deren ganzes Leben sich um die Suche nach Abenteuern dreht. Eine spezielle Mutprobe ist ein Sprung von einer Klippe, der nur durch Schallwellen gedämpft wird, die der Springer durch Schreie erzeugt. Crichton, Aeryn und Rygel versuchen alles, um Chiana zur Rückkehr zur Moya zu bewegen. Doch sie will unbedingt den gefährlichen Sprung wagen.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_870548219_0_20250509T065151054Z_1_imageprocessorclient-tvplus-linear-6fb5b47f79-x9dt2.jpeg" />
-    <rating>
-      <value>6</value>
-    </rating>
-  </programme><programme channel="DE2300002KX" start="20261205102945 +0000" stop="20261205112151 +0000"><title>Farscape</title>
+  </channel><programme channel="DE2300002KX" start="20261205102945 +0000" stop="20261205112151 +0000"><title>Farscape</title>
     <sub-title>Verschollen im All: Im Licht der fünf Pulsare</sub-title>
     <desc>Der blinde Alien Traltixx verspricht der Crew, Moya unsichtbar und damit für die Peacekeeper unauffindbar zu machen. Zuerst skeptisch, fliegen sie schließlich mit Traltixx zu seinem Umwandlungsdock. Auf dem Weg dorthin müssen sie fünf Pulsarlichter durchqueren, vor denen der Alien sie eindringlich warnt. Tatsächlich verändern sich die Crewmitglieder: Sie leiden unter Paranoia und beginnen, sich gegenseitig anzugreifen.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_870548219_0_20250509T065151054Z_1_imageprocessorclient-tvplus-linear-6fb5b47f79-x9dt2.jpeg" />
@@ -80,12 +73,19 @@
     <rating>
       <value>6</value>
     </rating>
-  </programme><programme channel="DE3400005QJ" start="20261205100851 +0000" stop="20261205105443 +0000"><title>Abschnitt 40</title>
-    <sub-title>Vertrauensbruch S05E02</sub-title>
-    <desc>Georg und Cora werden in ein Hotel gerufen. Herr Steingreber behauptet, dass die bestellte Nutte ihm KO-Tropfen verabreichen und dann ausrauben wollte. Er hat die Frau gefesselt. Cora kennt das 16-jährige Mädchen Marie von einem früheren Einsatz. Marie behauptet, dass sie es nur mal mit der ...</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263995587_4_20261007T225452577Z_119_imageprocessorclient-tvplus-linear-b5879c6c6-ldnh6.jpeg" />
+  </programme><programme channel="DE2300002KX" start="20261205163822 +0000" stop="20261205170842 +0000"><title>The Tribe</title>
+    <sub-title>Eine Welt ohne Erwachsene: Jacks Abschied</sub-title>
+    <desc>Am Morgen der Übergabe des Guardians eröffnet Bray den anderen Mallrats, dass er den Entführern von Amber und Trudy eine Falle stellen wird. Er selbst wird sich als Guardian verkleiden! Durch diesen Plan bringt er sich natürlich selbst in Gefahr, doch er ist dazu bereit. In der Mall bleiben nur KC, Tally, Andi und Ebony, die auf den Guardian aufpassen soll. Die Kleinen werden von KC dazu überredet, dass sie dem Guardian seinen Ring stehlen. Das Los fällt auf Andi, der sich zuerst an Ebony vorbei schmuggeln muss, um dann eine erschreckende Entdeckung zu machen. Daraufhin verlässt Jack tieftraurig die Mall.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
     <rating>
-      <value>NA</value>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="DE2300002KX" start="20261205170842 +0000" stop="20261205173902 +0000"><title>The Tribe</title>
+    <sub-title>Eine Welt ohne Erwachsene: Ist Bray am Ende?</sub-title>
+    <desc>Pride ist sauer auf Bray, weil sein Plan, Amber und Trudy zu befreien, fehlgeschlagen ist. Die Situation spitzt sich noch zu, als Alice den neuesten Brief der Entführer findet. Es ist natürlich nicht das Original, es ist der Brief, den Ebony geschrieben hat und der erklärt, dass die Mallrats Amber und Trudy nie wiedersehen werden, weil sie die Vereinbarung nicht eingehalten haben. Bray ist außer sich vor Schmerz und Selbstvorwürfen! Und Ned wundert sich und versteht die Welt nicht mehr. Derweil eröffnen Ellie und Luke dem Tribe, dass sie nun ein Paar sind, doch alle haben nur Mitleid mit Jack .</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_USQO570425A_1003981892_0_20250624T072850326Z_38_imageprocessorclient-tvplus-linear-5db7c6bc99-cnnbq.jpeg" />
+    <rating>
+      <value>6</value>
     </rating>
   </programme><programme channel="DE3400005QJ" start="20261205105443 +0000" stop="20261205114046 +0000"><title>Abschnitt 40</title>
     <sub-title>Abendland S05E03</sub-title>
@@ -140,6 +140,13 @@
     <sub-title>Blutrache S04E05</sub-title>
     <desc>Als Sebastian und sein neuer Kollege Alex mehr aus einer Laune heraus einen Wagen kontrollieren, ahnen sie nicht, dass sie damit eine blutige Familientragödie heraufbeschwören.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263994238_10_20261007T225452954Z_40_imageprocessorclient-tvplus-linear-b5879c6c6-djnqj.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme><programme channel="DE3400005QJ" start="20261205170131 +0000" stop="20261205174703 +0000"><title>Abschnitt 40</title>
+    <sub-title>Zwangsmaßnahmen S04E06</sub-title>
+    <desc>Unter Führung von Egon rücken Kerstin, Sonja und Alex zu einem Routine-Einsatz aus: Sie sollen eine Zwangsräumung absichern. Doch vor Ort erwartet sie eine Überraschung: das junge Paar, Maren und Thorsten Guthoff, weiß von keinen Mietrückständen oder einer Zwangsräumung. Der Gerichtsvollzieher ist ...</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/DE_DEQY392104A_2263994302_15_20261007T225453066Z_86_imageprocessorclient-tvplus-linear-b5879c6c6-pjh7n.jpeg" />
     <rating>
       <value>NA</value>
     </rating>
@@ -71680,17 +71687,7 @@
     <icon src="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" />
   </channel><channel id="6866525c8a412a0e95c438b4"><display-name>Dyn Sport Mix</display-name>
     <icon src="https://images.pluto.tv/channels/6866525c8a412a0e95c438b4/colorLogoPNG_1753770799796.png" />
-  </channel><programme channel="64b67f0424ade50008a3be17" start="20261205060000 +0000" stop="20261205103300 +0000"><title>Darts</title>
-    <live />
-    <episode-num system="original-air-date">20261205060000 +0000</episode-num>
-    <desc>Übertragungen von aktuellen Wettbewerben aus der Welt des Darts.</desc>
-    <icon src="https://images.pluto.tv/series/6527b59f3e6938001ac28043/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
-    <sub-title>European Darts Grand Prix - Tag 3 (Session 1)</sub-title>
-    <category>Sports</category>
-    <category>Series</category>
-  </programme><programme channel="64b67f0424ade50008a3be17" start="20261205103300 +0000" stop="20261205142900 +0000"><title>Darts</title>
+  </channel><programme channel="64b67f0424ade50008a3be17" start="20261205103300 +0000" stop="20261205142900 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261205103300 +0000</episode-num>
     <desc>Darts: European Darts Trophy ----- PDC 2026 ----- Tag 3 - Session 2 ----- Das Event in voller Länge.</desc>
@@ -71698,8 +71695,8 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>European Darts Trophy - Tag 3 - Session 2</sub-title>
-    <category>Sports</category>
     <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="64b67f0424ade50008a3be17" start="20261205142900 +0000" stop="20261205185400 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261205142900 +0000</episode-num>
@@ -71708,8 +71705,8 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>European Darts Grand Prix - Tag 3 (Session 1)</sub-title>
-    <category>Sports</category>
     <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="64b67f0424ade50008a3be17" start="20261205185400 +0000" stop="20261205224900 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261205185400 +0000</episode-num>
@@ -71718,8 +71715,8 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>European Darts Trophy - Tag 3 - Session 2</sub-title>
-    <category>Sports</category>
     <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="64b67f0424ade50008a3be17" start="20261205224900 +0000" stop="20261206031300 +0000"><title>Darts</title>
     <live />
     <episode-num system="original-air-date">20261205224900 +0000</episode-num>
@@ -71728,8 +71725,8 @@
     <date>19700101</date>
     <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
     <sub-title>European Darts Grand Prix - Tag 3 (Session 1)</sub-title>
-    <category>Sports</category>
     <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="64b67f0424ade50008a3be17" start="20261206031300 +0000" stop="20261206060000 +0000"><title>PDC World Series of Darts</title>
     <live />
     <episode-num system="original-air-date">20261206031300 +0000</episode-num>
@@ -71738,18 +71735,18 @@
     <date>19700101</date>
     <series-id system="pluto">6a7ca729b1765d7e434752b4</series-id>
     <sub-title>Finals - Day 4 Session 2</sub-title>
-    <category>Sports</category>
     <category>Series</category>
-  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205075700 +0000" stop="20261205102100 +0000"><title>Basketball: easyCredit BBL</title>
+    <category>Sports</category>
+  </programme><programme channel="64b67f0424ade50008a3be17" start="20261206060000 +0000" stop="20261206101700 +0000"><title>Darts</title>
     <live />
-    <episode-num system="original-air-date">20261205075700 +0000</episode-num>
-    <desc>Aus der tectake ARENA in Würzburg, Deutschland.</desc>
-    <icon src="https://images.pluto.tv/series/68a60ffa9889a990edd7bf0e/tile_1755713534760.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <episode-num system="original-air-date">20261206060000 +0000</episode-num>
+    <desc>Übertragungen von aktuellen Wettbewerben aus der Welt des Darts.</desc>
+    <icon src="https://images.pluto.tv/series/6527b59f3e6938001ac28043/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>19700101</date>
-    <series-id system="pluto">68a60ffa9889a990edd7bf0e</series-id>
-    <sub-title>Fitness First Würzburg Baskets - Bayern München</sub-title>
-    <category>Sports</category>
+    <series-id system="pluto">6527b59f3e6938001ac28043</series-id>
+    <sub-title>Night 8 - Berlin</sub-title>
     <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205102100 +0000" stop="20261205125900 +0000"><title>Tischtennis</title>
     <live />
     <episode-num system="original-air-date">20261205102100 +0000</episode-num>
@@ -71758,8 +71755,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a610029889a990edd7ce4a</series-id>
     <sub-title>Konferenz - Leapmotor Grand Opening - Viertelfinale Session 2</sub-title>
-    <category>Sports</category>
     <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205125900 +0000" stop="20261205135900 +0000"><title>Dyn Highlights All Sports</title>
     <live />
     <episode-num system="original-air-date">20261205125900 +0000</episode-num>
@@ -71768,8 +71765,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bc13</series-id>
     <sub-title>Handball</sub-title>
-    <category>Sports</category>
     <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205135900 +0000" stop="20261205163500 +0000"><title>Handball Bundesliga</title>
     <live />
     <episode-num system="original-air-date">20261205135900 +0000</episode-num>
@@ -71778,8 +71775,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bd5d</series-id>
     <sub-title>ThSV Eisenach - Füchse Berlin</sub-title>
-    <category>Sports</category>
     <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205163500 +0000" stop="20261205172000 +0000"><title>Dyn Highlights All Sports</title>
     <live />
     <episode-num system="original-air-date">20261205163500 +0000</episode-num>
@@ -71788,8 +71785,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ff99889a990edd7bc13</series-id>
     <sub-title>Handball</sub-title>
-    <category>Sports</category>
     <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205172000 +0000" stop="20261205195000 +0000"><title>Bundesliga Basketball</title>
     <live />
     <episode-num system="original-air-date">20261205172000 +0000</episode-num>
@@ -71798,18 +71795,8 @@
     <date>19700101</date>
     <series-id system="pluto">6b0349f2b35c4d534270cab3</series-id>
     <sub-title>Niners Chemnitz - ROSTOCK SEAWOLVES</sub-title>
-    <category>Sports</category>
     <category>Series</category>
-  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205195000 +0000" stop="20261205220900 +0000"><title>Handball Bundesliga</title>
-    <live />
-    <episode-num system="original-air-date">20261205195000 +0000</episode-num>
-    <desc>Aus der Schwalbe Arena in Cologne, North Rhine-Westphalia, Germany.</desc>
-    <icon src="https://images.pluto.tv/series/68a60ff99889a990edd7bd5d/tile_1755713588336.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">68a60ff99889a990edd7bd5d</series-id>
-    <sub-title>VFL Gummersbach - HBW Balingen-Weilstetten</sub-title>
     <category>Sports</category>
-    <category>Series</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261205220900 +0000" stop="20261206010000 +0000"><title>Basketball: easyCredit BBL</title>
     <live />
     <episode-num system="original-air-date">20261205220900 +0000</episode-num>
@@ -71818,8 +71805,8 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ffa9889a990edd7bf0e</series-id>
     <sub-title>Telekom Baskets Bonn - ALBA BERLIN</sub-title>
-    <category>Sports</category>
     <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6866525c8a412a0e95c438b4" start="20261206010000 +0000" stop="20261206035100 +0000"><title>Basketball: easyCredit BBL</title>
     <live />
     <episode-num system="original-air-date">20261206010000 +0000</episode-num>
@@ -71828,52 +71815,18 @@
     <date>19700101</date>
     <series-id system="pluto">68a60ffa9889a990edd7bf0e</series-id>
     <sub-title>MHP Riesen Ludwigsburg - EWE Baskets Oldenburg</sub-title>
+    <category>Series</category>
     <category>Sports</category>
+  </programme><programme channel="6866525c8a412a0e95c438b4" start="20261206035100 +0000" stop="20261206072600 +0000"><title>Volleyball</title>
+    <live />
+    <episode-num system="original-air-date">20261206035100 +0000</episode-num>
+    <desc>BADEN VOLLEYS SSC Karlsruhe gegen FT 1844 Freiburg heute live in der DVV-Pokal Männer. Die Partie im Achtelfinale findet am Samstag, 07. November 2026, um 20:00 Uhr statt. Die Übertragung beginnt um 19:40 Uhr.</desc>
+    <icon src="https://images.pluto.tv/series/68a60ff99889a990edd7bc6c/tile_1755713547085.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>19700101</date>
+    <series-id system="pluto">68a60ff99889a990edd7bc6c</series-id>
+    <sub-title>DVV-Pokal: BADEN VOLLEYS SSC Karlsruhe - FT 1844 Freiburg</sub-title>
     <category>Series</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205072053 +0000" stop="20261205081128 +0000"><title>NCIS: New Orleans: Gefahr aus der Tiefe (2)</title>
-    <episode-num system="onscreen">S07E06</episode-num>
-    <episode-num system="pluto">6a5621f20bd9448d818df648</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Als ein Torpedo einen Fischkutter auf See trifft, ist die gesamte Golfküste in Gefahr. Pride und der NCIS versuchen fieberhaft das U-Boot zu finden, bevor es erneut feuern kann.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Gefahr aus der Tiefe (2)</sub-title>
-    <category>Drama</category>
-    <category>Series</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205081128 +0000" stop="20261205090134 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (1)</title>
-    <episode-num system="onscreen">S07E07</episode-num>
-    <episode-num system="pluto">6a5621f50bd9448d818e5861</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Als eine Marine-Therapeutin mit hoher Sicherheitsfreigabe ermordet wird, entdecken Pride und ihr Team, dass sie das System umging, um Opfern sexueller Gewalt Gerechtigkeit zu verschaffen.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Die Angst der Opfer (1)</sub-title>
-    <category>Drama</category>
-    <category>Series</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205090134 +0000" stop="20261205095131 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (2)</title>
-    <episode-num system="onscreen">S07E08</episode-num>
-    <episode-num system="pluto">6a56235c920a04f6d7a02287</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Während Prides Team weiter zu einem Angriff auf eine Polizistin und dem Mord an ihrer Therapeutin ermittelt, nähert sich der NCIS einem Verdächtigen, der das System seit Jahren ausnutzt.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Die Angst der Opfer (2)</sub-title>
-    <category>Drama</category>
-    <category>Series</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205095131 +0000" stop="20261205103845 +0000"><title>NCIS: New Orleans: Das Schiff der Verdammten (1)</title>
-    <episode-num system="onscreen">S07E01</episode-num>
-    <episode-num system="pluto">6a561f24099657513da702f1</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Während New Orleans mit den Auswirkungen von COVID-19 zu kämpfen hat, schickt Pride Tammy und Carter los, um einen verdächtigen Todesfall an Bord eines humanitären Schiffes zu untersuchen.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Das Schiff der Verdammten (1)</sub-title>
-    <category>Drama</category>
-    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205103845 +0000" stop="20261205112748 +0000"><title>NCIS: New Orleans: Das Schiff der Verdammten (2)</title>
     <episode-num system="onscreen">S07E02</episode-num>
     <episode-num system="pluto">6a561f27099657513da76504</episode-num>
@@ -71883,8 +71836,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Das Schiff der Verdammten (2)</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205112748 +0000" stop="20261205121844 +0000"><title>NCIS: New Orleans: Die schützende Hand</title>
     <episode-num system="onscreen">S07E03</episode-num>
     <episode-num system="pluto">6a561f3c099657513da8ed2d</episode-num>
@@ -71894,8 +71847,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Die schützende Hand</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205121844 +0000" stop="20261205130945 +0000"><title>NCIS: New Orleans: Schwarze Schafe</title>
     <episode-num system="onscreen">S07E04</episode-num>
     <episode-num system="pluto">6a56208c09ad9261a9248548</episode-num>
@@ -71905,8 +71858,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Schwarze Schafe</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205130945 +0000" stop="20261205135715 +0000"><title>NCIS: New Orleans: Gefahr aus der Tiefe (1)</title>
     <episode-num system="onscreen">S07E05</episode-num>
     <episode-num system="pluto">6a56208f09ad9261a924e761</episode-num>
@@ -71916,8 +71869,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Gefahr aus der Tiefe (1)</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205135715 +0000" stop="20261205144750 +0000"><title>NCIS: New Orleans: Gefahr aus der Tiefe (2)</title>
     <episode-num system="onscreen">S07E06</episode-num>
     <episode-num system="pluto">6a5621f20bd9448d818df648</episode-num>
@@ -71927,8 +71880,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Gefahr aus der Tiefe (2)</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205144750 +0000" stop="20261205153756 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (1)</title>
     <episode-num system="onscreen">S07E07</episode-num>
     <episode-num system="pluto">6a5621f50bd9448d818e5861</episode-num>
@@ -71938,8 +71891,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Die Angst der Opfer (1)</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205153756 +0000" stop="20261205162753 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (2)</title>
     <episode-num system="onscreen">S07E08</episode-num>
     <episode-num system="pluto">6a56235c920a04f6d7a02287</episode-num>
@@ -71949,8 +71902,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Die Angst der Opfer (2)</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205162753 +0000" stop="20261205171507 +0000"><title>NCIS: New Orleans: Das Schiff der Verdammten (1)</title>
     <episode-num system="onscreen">S07E01</episode-num>
     <episode-num system="pluto">6a561f24099657513da702f1</episode-num>
@@ -71960,8 +71913,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Das Schiff der Verdammten (1)</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205171507 +0000" stop="20261205180410 +0000"><title>NCIS: New Orleans: Das Schiff der Verdammten (2)</title>
     <episode-num system="onscreen">S07E02</episode-num>
     <episode-num system="pluto">6a561f27099657513da76504</episode-num>
@@ -71971,8 +71924,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Das Schiff der Verdammten (2)</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205180410 +0000" stop="20261205185506 +0000"><title>NCIS: New Orleans: Die schützende Hand</title>
     <episode-num system="onscreen">S07E03</episode-num>
     <episode-num system="pluto">6a561f3c099657513da8ed2d</episode-num>
@@ -71982,8 +71935,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Die schützende Hand</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205185506 +0000" stop="20261205194607 +0000"><title>NCIS: New Orleans: Schwarze Schafe</title>
     <episode-num system="onscreen">S07E04</episode-num>
     <episode-num system="pluto">6a56208c09ad9261a9248548</episode-num>
@@ -71993,41 +71946,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Schwarze Schafe</sub-title>
-    <category>Drama</category>
     <category>Series</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205194607 +0000" stop="20261205203337 +0000"><title>NCIS: New Orleans: Gefahr aus der Tiefe (1)</title>
-    <episode-num system="onscreen">S07E05</episode-num>
-    <episode-num system="pluto">6a56208f09ad9261a924e761</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Pride und sein Team erkennen, dass es tödliche Folgen haben könnte, wenn das fehlende Schlüsselstück an Beweismaterial - eine streng geheime Hightech-Batterie - in die falschen Hände gerät.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Gefahr aus der Tiefe (1)</sub-title>
     <category>Drama</category>
-    <category>Series</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205203337 +0000" stop="20261205212412 +0000"><title>NCIS: New Orleans: Gefahr aus der Tiefe (2)</title>
-    <episode-num system="onscreen">S07E06</episode-num>
-    <episode-num system="pluto">6a5621f20bd9448d818df648</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Als ein Torpedo einen Fischkutter auf See trifft, ist die gesamte Golfküste in Gefahr. Pride und der NCIS versuchen fieberhaft das U-Boot zu finden, bevor es erneut feuern kann.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Gefahr aus der Tiefe (2)</sub-title>
-    <category>Drama</category>
-    <category>Series</category>
-  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205212412 +0000" stop="20261205221418 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (1)</title>
-    <episode-num system="onscreen">S07E07</episode-num>
-    <episode-num system="pluto">6a5621f50bd9448d818e5861</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Als eine Marine-Therapeutin mit hoher Sicherheitsfreigabe ermordet wird, entdecken Pride und ihr Team, dass sie das System umging, um Opfern sexueller Gewalt Gerechtigkeit zu verschaffen.</desc>
-    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
-    <sub-title>Die Angst der Opfer (1)</sub-title>
-    <category>Drama</category>
-    <category>Series</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205221418 +0000" stop="20261205230415 +0000"><title>NCIS: New Orleans: Die Angst der Opfer (2)</title>
     <episode-num system="onscreen">S07E08</episode-num>
     <episode-num system="pluto">6a56235c920a04f6d7a02287</episode-num>
@@ -72037,8 +71957,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Die Angst der Opfer (2)</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205230415 +0000" stop="20261205235448 +0000"><title>NCIS: New Orleans: Am helllichten Tag</title>
     <episode-num system="onscreen">S07E09</episode-num>
     <episode-num system="pluto">6a56235f920a04f6d7a084a0</episode-num>
@@ -72048,8 +71968,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Am helllichten Tag</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261205235448 +0000" stop="20261206004243 +0000"><title>NCIS: New Orleans: Der Jäger</title>
     <episode-num system="onscreen">S07E10</episode-num>
     <episode-num system="pluto">6a5624c2f672c3d2df7349ad</episode-num>
@@ -72059,52 +71979,41 @@
     <date>00010101</date>
     <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
     <sub-title>Der Jäger</sub-title>
-    <category>Drama</category>
     <category>Series</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205072422 +0000" stop="20261205081242 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E08</episode-num>
-    <episode-num system="pluto">6a72ffcab1765d7e431fe234</episode-num>
+    <category>Drama</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261206004243 +0000" stop="20261206013245 +0000"><title>NCIS: New Orleans: Die Route</title>
+    <episode-num system="onscreen">S07E11</episode-num>
+    <episode-num system="pluto">6a5624c5f672c3d2df73abc3</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Megan deckt mit ihrem Team ein Meth-Labor auf. Dabei entwischt jedoch der Bandenchef, indem er eine Bombe zündet, bei der ein Agent stirbt.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <desc>Sebastians Leben ist in Gefahr, da ein Verbrecher, den er hinter Gitter gebracht hat, aus dem Polizeigewahrsam entkommen ist.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Vor aller Augen</sub-title>
-    <category>Drama</category>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Die Route</sub-title>
     <category>Series</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205081242 +0000" stop="20261205090614 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E09</episode-num>
-    <episode-num system="pluto">6a7309a1e65bfef07b654a4f</episode-num>
+    <category>Drama</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261206013245 +0000" stop="20261206022242 +0000"><title>NCIS: New Orleans: Es war einmal</title>
+    <episode-num system="onscreen">S07E12</episode-num>
+    <episode-num system="pluto">6a5624d5f672c3d2df740dd9</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Ein ehemaliger Chemiker eines Pharma-Unternehmens hat Medikamente verunreinigt. Don und Megan ermitteln.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <desc>Nachdem ein Molotowcocktail in Prides Bar geworfen wurde, führen ihn die Spuren direkt zu seiner alten Erzfeindin Sasha Broussard.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Giftig</sub-title>
-    <category>Drama</category>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Es war einmal</sub-title>
     <category>Series</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205090614 +0000" stop="20261205095700 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E10</episode-num>
-    <episode-num system="pluto">6a731212925ff998a63d6f00</episode-num>
+    <category>Drama</category>
+  </programme><programme channel="69fca82ff6ac24413f5338fa" start="20261206022242 +0000" stop="20261206031247 +0000"><title>NCIS: New Orleans: Der Sohn</title>
+    <episode-num system="onscreen">S07E13</episode-num>
+    <episode-num system="pluto">6a56262af672c3d2df74765d</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Ein Wissenschaftler des Volkskundemuseums wird tot aufgefunden. Don und Megan ermitteln in diesem Mordfall.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <desc>Das Team untersucht den tödlichen Bombenanschlag auf die Bar und den drohenden Revierkrieg, in den Sasha Broussard involviert ist.</desc>
+    <icon src="https://images.pluto.tv/series/6a3a50b09ee0ad741be68b04/tile_1786973041092.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Knochen des Anstoßes</sub-title>
-    <category>Drama</category>
+    <series-id system="pluto">6a3a50b09ee0ad741be68b04</series-id>
+    <sub-title>Der Sohn</sub-title>
     <category>Series</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205095700 +0000" stop="20261205105021 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E11</episode-num>
-    <episode-num system="pluto">6a731215925ff998a63de233</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Don und sein Team suchen nach einem Serien-Gifttäter. "Bill Nye, the Science Guy" hat einen Gastauftritt als Professor Waldie und hilft dem Team, in dem er im Cal Sci Labor eine Explosion verursacht.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Brandstiftung</sub-title>
     <category>Drama</category>
-    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205105021 +0000" stop="20261205114529 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E12</episode-num>
     <episode-num system="pluto">6a731379b1765d7e43217104</episode-num>
@@ -72114,8 +72023,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Das Domino-Prinzip</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205114529 +0000" stop="20261205123921 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E13</episode-num>
     <episode-num system="pluto">6a731385b1765d7e4321e437</episode-num>
@@ -72125,8 +72034,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Doppelter Einsatz</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205123921 +0000" stop="20261205133426 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E14</episode-num>
     <episode-num system="pluto">6a7314e1de5e723940fec2af</episode-num>
@@ -72136,8 +72045,8 @@
     <date>20060127</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Blutige Ernte</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205133426 +0000" stop="20261205142659 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E15</episode-num>
     <episode-num system="pluto">6a7316491de8a69a11d24cd4</episode-num>
@@ -72147,8 +72056,8 @@
     <date>20060203</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Der Läufer</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205142659 +0000" stop="20261205152059 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E16</episode-num>
     <episode-num system="pluto">6a731919e65bfef07b673a99</episode-num>
@@ -72158,8 +72067,8 @@
     <date>20060303</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Protest</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205152059 +0000" stop="20261205161604 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E17</episode-num>
     <episode-num system="pluto">6a731eb9e65bfef07b6866fb</episode-num>
@@ -72169,8 +72078,8 @@
     <date>20060310</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Das zweite Gesicht</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205161604 +0000" stop="20261205170856 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E18</episode-num>
     <episode-num system="pluto">6a732021b1765d7e4323339a</episode-num>
@@ -72180,8 +72089,8 @@
     <date>20060331</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Im Krieg und in der Liebe</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205170856 +0000" stop="20261205180224 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E20</episode-num>
     <episode-num system="pluto">6a73272df672c3d2dfe4e07f</episode-num>
@@ -72191,8 +72100,8 @@
     <date>20060421</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Guns ‚n‘ Roses</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205180224 +0000" stop="20261205185450 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E21</episode-num>
     <episode-num system="pluto">6a732891d8618839a68368ef</episode-num>
@@ -72202,8 +72111,8 @@
     <date>20060208</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Die vierte Dimension</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205185450 +0000" stop="20261205194408 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E22</episode-num>
     <episode-num system="pluto">6a7329f9cd7852640b8ae576</episode-num>
@@ -72213,41 +72122,8 @@
     <date>20060505</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Backscatter</sub-title>
-    <category>Drama</category>
     <category>Series</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205194408 +0000" stop="20261205203808 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E16</episode-num>
-    <episode-num system="pluto">6a731919e65bfef07b673a99</episode-num>
-    <episode-num system="original-air-date">20060303000000 +0000</episode-num>
-    <desc>Ein Anti-Kriegs-Bombenattentat wird zu Don und Charlies persönlichem Fall, nachdem sie Überraschendes aus der Vergangenheit ihres Vaters erfahren.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20060303</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Protest</sub-title>
     <category>Drama</category>
-    <category>Series</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205203808 +0000" stop="20261205213313 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E17</episode-num>
-    <episode-num system="pluto">6a731eb9e65bfef07b6866fb</episode-num>
-    <episode-num system="original-air-date">20060310000000 +0000</episode-num>
-    <desc>Als ein Wahrsager die Agenten zu einem angeblichen Tatort führt, beweist Charlie das alles nur erlogen ist. John Glover als Samuel Kraft, der das FBI in die Wildnis führt.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20060310</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Das zweite Gesicht</sub-title>
-    <category>Drama</category>
-    <category>Series</category>
-  </programme><programme channel="69fca95dc45cded79a20992e" start="20261205213313 +0000" stop="20261205222605 +0000"><title>Numb3rs</title>
-    <episode-num system="onscreen">S02E18</episode-num>
-    <episode-num system="pluto">6a732021b1765d7e4323339a</episode-num>
-    <episode-num system="original-air-date">20060331000000 +0000</episode-num>
-    <desc>Das FBI ermittelt im Mordfall an einer iranischen Aktivistin, die auf U.S.-Boden ermordet wurde.</desc>
-    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20060331</date>
-    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
-    <sub-title>Im Krieg und in der Liebe</sub-title>
-    <category>Drama</category>
-    <category>Series</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205222605 +0000" stop="20261205231958 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E19</episode-num>
     <episode-num system="pluto">6a732729f672c3d2dfe46d4c</episode-num>
@@ -72257,8 +72133,8 @@
     <date>20060407</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Dunkle Materie</sub-title>
-    <category>Drama</category>
     <category>Series</category>
+    <category>Drama</category>
   </programme><programme channel="69fca95dc45cded79a20992e" start="20261205231958 +0000" stop="20261206001326 +0000"><title>Numb3rs</title>
     <episode-num system="onscreen">S02E20</episode-num>
     <episode-num system="pluto">6a73272df672c3d2dfe4e07f</episode-num>
@@ -72268,89 +72144,52 @@
     <date>20060421</date>
     <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
     <sub-title>Guns ‚n‘ Roses</sub-title>
+    <category>Series</category>
     <category>Drama</category>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261206001326 +0000" stop="20261206010552 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E21</episode-num>
+    <episode-num system="pluto">6a732891d8618839a68368ef</episode-num>
+    <episode-num system="original-air-date">20060208000000 +0000</episode-num>
+    <desc>Ein Attentäter stürmt bewaffnet ins FBI-Büro. Charlie kommt in die Schusslinie von Täter und FBI.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060208</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Die vierte Dimension</sub-title>
     <category>Series</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205073047 +0000" stop="20261205080047 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E15</episode-num>
-    <episode-num system="pluto">6b118d6fed0903c8f7484d06</episode-num>
-    <episode-num system="original-air-date">19700101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Sports</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261206010552 +0000" stop="20261206015510 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E22</episode-num>
+    <episode-num system="pluto">6a7329f9cd7852640b8ae576</episode-num>
+    <episode-num system="original-air-date">20060505000000 +0000</episode-num>
+    <desc>Die Untersuchung eines Hacker-Betrugfalls wird zu einem persönlichen Fall für Don, als die russische Mafia Charlie und Alan bedroht.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060505</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Backscatter</sub-title>
     <category>Series</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205080047 +0000" stop="20261205083047 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="pluto">6acf364a30fb504db090069d</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261206015510 +0000" stop="20261206025013 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E23</episode-num>
+    <episode-num system="pluto">6a732b61925ff998a67cc8f0</episode-num>
+    <episode-num system="original-air-date">20060512000000 +0000</episode-num>
+    <desc>Don braucht Charlies Hilfe, als die Leichen von fünf jungen Asiatinnen gefunden werden, die sich mit der Vogelgrippe angesteckt hatten.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060512</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Vogelgrippe</sub-title>
     <category>Series</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205083047 +0000" stop="20261205090047 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E10</episode-num>
-    <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
+    <category>Drama</category>
+  </programme><programme channel="69fca95dc45cded79a20992e" start="20261206025013 +0000" stop="20261206034407 +0000"><title>Numb3rs</title>
+    <episode-num system="onscreen">S02E24</episode-num>
+    <episode-num system="pluto">6a732b65925ff998a67d3c22</episode-num>
+    <episode-num system="original-air-date">20060519000000 +0000</episode-num>
+    <desc>Im Staffelfinale suchen Don und sein Team einen Serienvergewaltiger und -mörder. JoBeth Williams als die verstorbene Margaret Eppes und Olympia Dukakis als Charlotte Yates.</desc>
+    <icon src="https://images.pluto.tv/series/6a71c79bb1765d7e43f1ee24/tile_1792677241447.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
+    <date>20060519</date>
+    <series-id system="pluto">6a71c79bb1765d7e43f1ee24</series-id>
+    <sub-title>Ein Teufelskerl</sub-title>
     <category>Series</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205090047 +0000" stop="20261205092938 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E17</episode-num>
-    <episode-num system="pluto">6b11abee84f640b0f492b7bc</episode-num>
-    <episode-num system="original-air-date">19700101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Sports</category>
-    <category>Series</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205092938 +0000" stop="20261205093047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">6b116d6684e6320c0f7cd537</episode-num>
-    <episode-num system="original-air-date">20261201000000 +0000</episode-num>
-    <desc>Ganz oben auf der Naughty List: Alex Molz &amp; Fabrice Neda! Am 18.12. fliegen beim Christmas Clash die Fäuste!</desc>
-    <icon src="https://images.pluto.tv/series/6b0fe0e05d083fefb9727d2f/tile_1796202722054.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20261201</date>
-    <series-id system="pluto">6b0fe0e05d083fefb9727d2f</series-id>
-    <sub-title>Bescherung im Boxring: Alex Molz vs. Fabrice Neda</sub-title>
-    <category>Series</category>
-    <category>Human Interest</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205093047 +0000" stop="20261205100047 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E15</episode-num>
-    <episode-num system="pluto">6b118d6fed0903c8f7484d06</episode-num>
-    <episode-num system="original-air-date">19700101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>19700101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Sports</category>
-    <category>Series</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205100047 +0000" stop="20261205103047 +0000"><title>The Ultimate Hype</title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="pluto">6acf364891d45be56555baa2</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Bei "The Ultimate HYPE - Fighting Series" treffen Reality-Stars, Content Creator und Profisportler im Ring aufeinander. Erlebe spektakuläre Fights, hitzige Duelle, große Emotionen und exklusive Einblicke hinter die Kulissen.</desc>
-    <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>00010101</date>
-    <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
-    <category>Series</category>
-    <category>Reality</category>
+    <category>Drama</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205103047 +0000" stop="20261205110047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
@@ -72359,9 +72198,9 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205110047 +0000" stop="20261205112938 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E17</episode-num>
     <episode-num system="pluto">6b11abee84f640b0f492b7bc</episode-num>
@@ -72371,9 +72210,9 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205112938 +0000" stop="20261205113047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
     <episode-num system="pluto">6b116d6684e6320c0f7cd537</episode-num>
@@ -72383,9 +72222,9 @@
     <date>20261201</date>
     <series-id system="pluto">6b0fe0e05d083fefb9727d2f</series-id>
     <sub-title>Bescherung im Boxring: Alex Molz vs. Fabrice Neda</sub-title>
+    <category>Reality</category>
     <category>Series</category>
     <category>Human Interest</category>
-    <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205113047 +0000" stop="20261205120047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E15</episode-num>
     <episode-num system="pluto">6b118d6fed0903c8f7484d06</episode-num>
@@ -72395,9 +72234,9 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205120047 +0000" stop="20261205123047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E04</episode-num>
     <episode-num system="pluto">6acf364a30fb504db090069d</episode-num>
@@ -72406,9 +72245,9 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205123047 +0000" stop="20261205130047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
@@ -72417,9 +72256,9 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205130047 +0000" stop="20261205132938 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E17</episode-num>
     <episode-num system="pluto">6b11abee84f640b0f492b7bc</episode-num>
@@ -72429,9 +72268,9 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205132938 +0000" stop="20261205133047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
     <episode-num system="pluto">6b116d6684e6320c0f7cd537</episode-num>
@@ -72441,9 +72280,9 @@
     <date>20261201</date>
     <series-id system="pluto">6b0fe0e05d083fefb9727d2f</series-id>
     <sub-title>Bescherung im Boxring: Alex Molz vs. Fabrice Neda</sub-title>
+    <category>Reality</category>
     <category>Series</category>
     <category>Human Interest</category>
-    <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205133047 +0000" stop="20261205140047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E15</episode-num>
     <episode-num system="pluto">6b118d6fed0903c8f7484d06</episode-num>
@@ -72453,9 +72292,9 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205140047 +0000" stop="20261205143047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E03</episode-num>
     <episode-num system="pluto">6acf364891d45be56555baa2</episode-num>
@@ -72464,9 +72303,9 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205143047 +0000" stop="20261205150047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
@@ -72475,9 +72314,9 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205150047 +0000" stop="20261205152938 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E17</episode-num>
     <episode-num system="pluto">6b11abee84f640b0f492b7bc</episode-num>
@@ -72487,9 +72326,9 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205152938 +0000" stop="20261205153047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
     <episode-num system="pluto">6b116d6684e6320c0f7cd537</episode-num>
@@ -72499,9 +72338,9 @@
     <date>20261201</date>
     <series-id system="pluto">6b0fe0e05d083fefb9727d2f</series-id>
     <sub-title>Bescherung im Boxring: Alex Molz vs. Fabrice Neda</sub-title>
+    <category>Reality</category>
     <category>Series</category>
     <category>Human Interest</category>
-    <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205153047 +0000" stop="20261205160047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E15</episode-num>
     <episode-num system="pluto">6b118d6fed0903c8f7484d06</episode-num>
@@ -72511,9 +72350,9 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205160047 +0000" stop="20261205163047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E04</episode-num>
     <episode-num system="pluto">6acf364a30fb504db090069d</episode-num>
@@ -72522,9 +72361,9 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205163047 +0000" stop="20261205170047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E10</episode-num>
     <episode-num system="pluto">6af44b465f4eb7a5e5689f24</episode-num>
@@ -72533,9 +72372,9 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205170047 +0000" stop="20261205172938 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E17</episode-num>
     <episode-num system="pluto">6b11abee84f640b0f492b7bc</episode-num>
@@ -72545,9 +72384,9 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205172938 +0000" stop="20261205173047 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
     <episode-num system="onscreen">S01E02</episode-num>
     <episode-num system="pluto">6b116d6684e6320c0f7cd537</episode-num>
@@ -72557,9 +72396,9 @@
     <date>20261201</date>
     <series-id system="pluto">6b0fe0e05d083fefb9727d2f</series-id>
     <sub-title>Bescherung im Boxring: Alex Molz vs. Fabrice Neda</sub-title>
+    <category>Reality</category>
     <category>Series</category>
     <category>Human Interest</category>
-    <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205173047 +0000" stop="20261205180047 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E03</episode-num>
     <episode-num system="pluto">6acf364891d45be56555baa2</episode-num>
@@ -72568,9 +72407,9 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205180047 +0000" stop="20261205181547 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E11</episode-num>
     <episode-num system="pluto">6af45712d2ae5a36b30b593d</episode-num>
@@ -72579,9 +72418,9 @@
     <icon src="https://images.pluto.tv/series/6acf3439e6621e77d3ab8a3f/tile_1791964930025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
     <date>00010101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205181547 +0000" stop="20261205184547 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E15</episode-num>
     <episode-num system="pluto">6b118d6fed0903c8f7484d06</episode-num>
@@ -72591,9 +72430,9 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
-    <category>Sports</category>
-    <category>Series</category>
     <category>Reality</category>
+    <category>Series</category>
+    <category>Sports</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205184547 +0000" stop="20261205191438 +0000"><title>The Ultimate Hype</title>
     <episode-num system="onscreen">S01E17</episode-num>
     <episode-num system="pluto">6b11abee84f640b0f492b7bc</episode-num>
@@ -72603,66 +72442,81 @@
     <date>19700101</date>
     <series-id system="pluto">6acf3439e6621e77d3ab8a3f</series-id>
     <sub-title>LIVE &amp; EXKLUSIV</sub-title>
+    <category>Reality</category>
+    <category>Series</category>
     <category>Sports</category>
-    <category>Series</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205191438 +0000" stop="20261205191547 +0000"><title>TRAILER - The Ultimate HYPE - Fight 8</title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="pluto">6b116d6684e6320c0f7cd537</episode-num>
-    <episode-num system="original-air-date">20261201000000 +0000</episode-num>
-    <desc>Ganz oben auf der Naughty List: Alex Molz &amp; Fabrice Neda! Am 18.12. fliegen beim Christmas Clash die Fäuste!</desc>
-    <icon src="https://images.pluto.tv/series/6b0fe0e05d083fefb9727d2f/tile_1796202722054.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900" />
-    <date>20261201</date>
-    <series-id system="pluto">6b0fe0e05d083fefb9727d2f</series-id>
-    <sub-title>Bescherung im Boxring: Alex Molz vs. Fabrice Neda</sub-title>
-    <category>Series</category>
-    <category>Human Interest</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205191547 +0000" stop="20261205204311 +0000"><title>Hype Fight Night - Countdown 20.11.</title>
-    <episode-num system="original-air-date">20261120000000 +0000</episode-num>
-    <desc>Die Hype Fight Night inklusive Miami Vibes steht an! Bevor die ersten Kämpfe starten, kitzeln Cecilia Asoro und C-Bas den heißesten Gossip aus den prominenten Gästen heraus. Denn auf dem Red Carpet gibt es die schönsten Looks und das beste Drama!</desc>
-    <icon src="https://images.pluto.tv/episodes/6b01d7e9e94c65a6a1f38a88/poster_1795282922426.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20261120</date>
-    <series-id system="pluto">6b01d7e9e94c65a6a1f38a6a</series-id>
-    <category>Movie</category>
-    <category>Human Interest</category>
-    <category>Reality</category>
-  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205204311 +0000" stop="20261205222104 +0000"><title>HYPE FIGHT NIGHT - COUNTDOWN 30.10.</title>
-    <episode-num system="original-air-date">20261030000000 +0000</episode-num>
-    <desc>Bevor die große HYPE FIGHT NIGHT startet, gehen die Promis über den Red Carpet. Es warten jede Menge Gossip, Dramen, aber auch exklusive Einblicke in ihre Erwartungen und Outfits. Der ganz große Nervenkitzel!</desc>
-    <icon src="https://images.pluto.tv/episodes/6ae8ac757a5624e68d747147/poster_1793633397895.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
-    <date>20261030</date>
-    <series-id system="pluto">6ae8ac747a5624e68d747129</series-id>
-    <category>Movie</category>
-    <category>Human Interest</category>
-    <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205222104 +0000" stop="20261205230501 +0000"><title>Hype Fight Night - Kickboxen 20.11.</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
     <desc>Bei der Hype Fight Night geht es ordentlich zur Sache! In einem packenden Kickbox-Battle treten zwei Teilnehmer gegeneinander an und kämpfen um den Sieg. Harte Fäuste, großer Kampfgeist und ein actiongeladenes Community Battle sind garantiert.</desc>
     <icon src="https://images.pluto.tv/episodes/6b01dc211188499749a3a283/poster_1795284002322.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>00010101</date>
     <series-id system="pluto">6b01dc211188499749a3a266</series-id>
+    <category>Reality</category>
     <category>Movie</category>
     <category>Human Interest</category>
-    <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205230501 +0000" stop="20261205233010 +0000"><title>Walentina Doronina vs. Ginger Costello - Wollersheim | SlapFight</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
     <desc>Das Duell der HYPE-Siegerinnen: Während sich Walentina Doronina letztes Jahr im Boxen beweisen konnte, will sie nun Ginger Costello - Wollersheim von ihrem SlapFight Thron stoßen. Wer slapt sich diesmal zum Sieg und sichert sich erneut die Krone?</desc>
     <icon src="https://images.pluto.tv/episodes/6ae8a4837102b85b824470fd/poster_1793633765275.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>00010101</date>
     <series-id system="pluto">6ae8a4837102b85b824470df</series-id>
+    <category>Reality</category>
     <category>Movie</category>
     <category>Human Interest</category>
-    <category>Reality</category>
   </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261205233010 +0000" stop="20261206001057 +0000"><title>Walentina Doronina vs Laura Peuker | Boxen</title>
     <episode-num system="original-air-date">20261120000000 +0000</episode-num>
     <desc>Das Frauen-Duell des Abends: Walentina Doronina und Laura Peuker stehen sich im Boxring gegenüber. Ein Kampf auf Augenhöhe. Bleibt Walentinas Siegersträhne bestehen oder endet sie mit Laura?</desc>
     <icon src="https://images.pluto.tv/episodes/6b01e1c4fe67523d979f662f/poster_1795285489090.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
     <date>20261120</date>
     <series-id system="pluto">6b01e1c4fe67523d979f6611</series-id>
+    <category>Reality</category>
     <category>Movie</category>
     <category>Human Interest</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261206001057 +0000" stop="20261206004537 +0000"><title>Community Battle | Kickboxen</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Jetzt wird abgerechnet! Adrian Moser steht für Team Konygebony im Ring und kämpft gegen Kadir Yavuz, der für Team Leon Machère antritt. Welcher Fighter holt für seinen Teamkapitän den Sieg und beweist Kampfgeist, Ausdauer und Durchhaltevermögen?</desc>
+    <icon src="https://images.pluto.tv/episodes/6b01def1e616fc79e2783e0a/poster_1795284722405.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6b01def1e616fc79e2783ded</series-id>
     <category>Reality</category>
+    <category>Movie</category>
+    <category>Human Interest</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261206004537 +0000" stop="20261206010251 +0000"><title>Kevin “Flocke” Patzer vs. Lars Maucher | SlapFight</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Explosionsgefahr beim Slapfight! Zwischen Lars Maucher und Kevin “Flocke” Patzer ist noch eine Rechnung offen. Jetzt soll endlich Klarheit geschaffen werden. Es fliegen nicht nur ordentlich die Fetzen, sondern auch Backpfeifen!</desc>
+    <icon src="https://images.pluto.tv/episodes/6b01e1c1fe67523d979ef061/poster_1795285444232.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6b01e1c1fe67523d979ef044</series-id>
+    <category>Reality</category>
+    <category>Movie</category>
+    <category>Human Interest</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261206010251 +0000" stop="20261206012751 +0000"><title>Micha Klotz vs. Jonny Jaspers | SlapFight</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Jonny Jaspers hat im Vorfeld bereits ordentlich Sprüche geklopft. Jetzt müssen auch Taten folgen! Beim Slapfight treffen Micha Klotz und Jonny Jaspers aufeinander. Es wird ausgeteilt, eingesteckt und um den Sieg geslappt!</desc>
+    <icon src="https://images.pluto.tv/episodes/6b01e329b21bb5ab0256b55f/poster_1795285803186.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6b01e329b21bb5ab0256b542</series-id>
+    <category>Reality</category>
+    <category>Movie</category>
+    <category>Human Interest</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261206012751 +0000" stop="20261206020233 +0000"><title>Alexander Molz vs. Marvin Manson| SlapFight</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Alexander Molz und Marvin Manson stehen sich bei der HYPE Fight Night im SlapFight gegenüber. Hier wird nicht lange geredet, sondern direkt ausgeteilt!</desc>
+    <icon src="https://images.pluto.tv/episodes/6ae89fd6b60195e27e76f7c8/poster_1793633766171.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>00010101</date>
+    <series-id system="pluto">6ae89fd6b60195e27e76f7aa</series-id>
+    <category>Reality</category>
+    <category>Movie</category>
+    <category>Human Interest</category>
+  </programme><programme channel="6a8eaea2fad3326545c281f1" start="20261206020233 +0000" stop="20261206032823 +0000"><title>Hype Fight Night - Boxen 20.11.</title>
+    <episode-num system="original-air-date">20261120000000 +0000</episode-num>
+    <desc>Ein Ring, ein Kampf, zwei Frauen: Auf diesen Boxkampf haben sich Walentina Doronina und Laura Peuker mehr als nur vorbereitet. Eins ist sicher: Nur eine der Beiden wird am Ende als Siegerin aus dem Ring steigen. Die Fäuste werden fliegen!</desc>
+    <icon src="https://images.pluto.tv/episodes/6b01d9515d083fefb923133b/poster_1795283342382.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694" />
+    <date>20261120</date>
+    <series-id system="pluto">6b01d9515d083fefb923131d</series-id>
+    <category>Reality</category>
+    <category>Movie</category>
+    <category>Human Interest</category>
   </programme><channel id="NFLNetwork.us12"><display-name>NFL NETWORK HD ◉</display-name>
     <display-name>US - NFL NETWORK HD ◉</display-name>
     <display-name>NFL NETWORK</display-name>
@@ -89297,11 +89151,6 @@ Wechselhafte Gezeiten - S01E06</desc>
     <display-name>FIX &amp; FOXI ᴴᴰ ⁵⁰ᶠᵖˢ</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s91390_white_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="HEIMHD.de (m3u4u)"><display-name>DE: HEIMATKANAL</display-name>
-  </channel><channel id="HGTVUK.de (m3u4u)"><display-name>DE: HGTV HD</display-name>
-    <display-name>JOYN: HGTV ᴿᴬᵂ</display-name>
-    <display-name>JOYN: HGTV  ᴿᴬᵂ</display-name>
-    <display-name>PRIME: HGTV ᴿᴬᵂ</display-name>
-    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s21257_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="HSE24G.de (m3u4u)"><display-name>DE: HSE 24 HD</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s91980_gray_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="JUKEBOX.de (m3u4u)"><display-name>DE: JUKE BOX</display-name>
@@ -89350,8 +89199,6 @@ Wechselhafte Gezeiten - S01E06</desc>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s84352_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="PRO7SAT1.de (m3u4u)"><display-name>DE: PROSIEBENSAT.1 UHD</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s120565_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
-  </channel><channel id="QVCUHD.de (m3u4u)"><display-name>DE: QVC UHD</display-name>
-    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s113659_light_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="DF1HDDE.de (m3u4u)"><display-name>DE: DF1 ᵁᴴᴰ</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s149958_white_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="RADBRHD.de (m3u4u)"><display-name>DE: RADIO BREMEN TV</display-name>
@@ -89623,8 +89470,6 @@ Wechselhafte Gezeiten - S01E06</desc>
     <icon src="https://images.open-epg.com/8707.png" />
   </channel><channel id="ZiggoSport5.nl"><display-name>NL: ZIGGO SPORT 5 ᴿᴬᵂ</display-name>
     <icon src="https://images.open-epg.com/8708.png" />
-  </channel><channel id="ZiggoSport6.nl"><display-name>NL: ZIGGO SPORT 6 ᴿᴬᵂ</display-name>
-    <icon src="https://images.open-epg.com/8709.png" />
   </channel><channel id="KRONEHD.at (m3u4u)"><display-name>JOYN: KRONE.TV ᴿᴬᵂ</display-name>
     <display-name>AT: KRONE.TV ᴿᴬᵂ (2)</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s117392_white_360w_270h.png?v=4e38200a6eb7653fac13" />
@@ -110932,120 +110777,6 @@ Wechselhafte Gezeiten - S01E06</desc>
     <category lang="de">Drama</category>
     <rating>
       <value>6</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261203220000 +0000" stop="20261204020000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204020000 +0000" stop="20261204060000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204060000 +0000" stop="20261204100000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204100000 +0000" stop="20261204140000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204140000 +0000" stop="20261204180000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204180000 +0000" stop="20261204220000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261204220000 +0000" stop="20261205020000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205020000 +0000" stop="20261205060000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205060000 +0000" stop="20261205100000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205100000 +0000" stop="20261205140000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205140000 +0000" stop="20261205180000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205180000 +0000" stop="20261205220000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261205220000 +0000" stop="20261206020000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206020000 +0000" stop="20261206060000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206060000 +0000" stop="20261206100000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206100000 +0000" stop="20261206140000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206140000 +0000" stop="20261206180000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206180000 +0000" stop="20261206220000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
-    </rating>
-  </programme><programme channel="HGTVUK.de (m3u4u)" start="20261206220000 +0000" stop="20261207020000 +0000"><title lang="en-GB">Channel No Longer Available</title>
-    <desc lang="en-GB">This channel is no longer available.</desc>
-    <category lang="en-GB">Entertainment</category>
-    <rating>
-      <value>U</value>
     </rating>
   </programme><programme channel="HSE24G.de (m3u4u)" start="20261204000000 +0000" stop="20261204010000 +0000"><title lang="de">Unsere Highlights</title>
     <desc lang="de">Die Sendung präsentiert die beliebtesten und tollsten Produkte des Jahres.</desc>
@@ -135177,242 +134908,6 @@ Wechselhafte Gezeiten - S01E06</desc>
     <rating>
       <value>12</value>
     </rating>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204000000 +0000" stop="20261204010000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204010000 +0000" stop="20261204020000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204020000 +0000" stop="20261204030000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204030000 +0000" stop="20261204040000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204040000 +0000" stop="20261204050000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204050000 +0000" stop="20261204060000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204060000 +0000" stop="20261204070000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204070000 +0000" stop="20261204080000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204080000 +0000" stop="20261204090000 +0000"><title lang="de">DENIM &amp; CO. Fashion</title>
-    <desc lang="de">Wer DENIM &amp; CO. liebt, sollte heute einschalten! Denn zum Saisonende haben wir ausgesuchte Mode-Highlights der beliebten Marke stark im Preis gesenkt. Wir zeigen feminine Fashion für den Alltag, in der man sich einfach wohlfühlt.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204090000 +0000" stop="20261204100000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204100000 +0000" stop="20261204110000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204110000 +0000" stop="20261204120000 +0000"><title lang="de">CASA FONDO Fußmatten</title>
-    <sub-title lang="de">Dekoration trifft Funktion</sub-title>
-    <desc lang="de">Der Hersteller „Casa Fondo" bietet eine große Auswahl an dekorativen, modernen und hochwertigen Fußmatten, Teppichen und Läufern an. Die weichen, flauschigen Bodenbeläge mit stilvoller Optik bestehen aus pflegeleichten Materialien.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204120000 +0000" stop="20261204130000 +0000"><title lang="de">DAWID by Dawid Tomaszewski Fashion</title>
-    <desc lang="de">Designer Dawid Tomaszewski präsentiert seine Mix-&amp;-Match-Kollektion. Hochwertige Materialien, handwerkliches Know-how sowie die ausgeprägte Liebe zum Detail machen die Marke zu einem luxuriösen Ready-to-Wear-Label mit Couture Appeal.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204130000 +0000" stop="20261204140000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204140000 +0000" stop="20261204150000 +0000"><title lang="de">STEFFEN SCHRAUT Luxury Fashion</title>
-    <desc lang="de">Luxuriös, zeitlos, modern: Der deutsche Trendscout und Modemacher Steffen Schraut vereint in seiner nach ihm benannten Marke nicht nur visionäre Designermode mit luxuriösen Stoffen, sondern schafft auch selbstbewusste Styles von morgen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204150000 +0000" stop="20261204160000 +0000"><title lang="de">DIAMOUR Luxury Diamonds</title>
-    <sub-title lang="de">Diamantschmuck in großer Vielfalt</sub-title>
-    <desc lang="de">Die Marke Diamour steht für luxuriösen Diamantschmuck in unterschiedlichsten Designs.</desc>
-    <category lang="de">Consumer</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204160000 +0000" stop="20261204170000 +0000"><title lang="de">Vitaform Schuhkollektion</title>
-    <sub-title lang="de">Sohlen zum Erholen</sub-title>
-    <desc lang="de">Schuhkomfort aus Tradition: Das schwäbische Traditionsunternehmen VITAFORM hat seit über 40 Jahren Erfahrung in der Herstellung von Bequemschuhen und genießt über deutsche Grenzen hinaus das beste Renommee als Spezialist auf diesem Gebiet.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204170000 +0000" stop="20261204180000 +0000"><title lang="de">Elizabeth Grant Anti Aging Kosmetik</title>
-    <sub-title lang="de">Anti-Aging mit Torricelumn</sub-title>
-    <desc lang="de">Seit 1958 produziert die Kanadierin Elizabeth Grant erstklassige Pflege für jeden Hauttyp: Problemlöser bei Alltagserscheinungen und Anti-Aging-Produkte für die Reduzierung von Fältchen. Elizabeth Grants Geheimrezept: der Inhaltsstoff Torricelumn.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204180000 +0000" stop="20261204190000 +0000"><title lang="de">Elizabeth Grant Anti Aging Kosmetik</title>
-    <sub-title lang="de">Anti-Aging mit Torricelumn</sub-title>
-    <desc lang="de">Seit 1958 produziert die Kanadierin Elizabeth Grant erstklassige Pflege für jeden Hauttyp: Problemlöser bei Alltagserscheinungen und Anti-Aging-Produkte für die Reduzierung von Fältchen. Elizabeth Grants Geheimrezept: der Inhaltsstoff Torricelumn.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204190000 +0000" stop="20261204200000 +0000"><title lang="de">Fashion Night</title>
-    <sub-title lang="de">Aktuelle Modetrends</sub-title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204200000 +0000" stop="20261204210000 +0000"><title lang="de">Fashion Night</title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204210000 +0000" stop="20261204220000 +0000"><title lang="de">Fashion Night</title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204220000 +0000" stop="20261204230000 +0000"><title lang="de">Fashion Night</title>
-    <desc lang="de">QVC lädt ein zur Fashion Night! Im Mittelpunkt unseres Abendprogramms stehen die Kollektionen von bekannten Modemarken aus dem QVC-Programm. Wir zeigen aktuelle Trends und modische Basics, mit denen Outfits ganz einfach aufgepeppt oder ganz neu zusammengestellt werden können. Da ist für jede Gelegenheit etwas dabei.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261204230000 +0000" stop="20261205000000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205000000 +0000" stop="20261205010000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205010000 +0000" stop="20261205020000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205020000 +0000" stop="20261205030000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205030000 +0000" stop="20261205040000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205040000 +0000" stop="20261205050000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205050000 +0000" stop="20261205060000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205060000 +0000" stop="20261205070000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205070000 +0000" stop="20261205080000 +0000"><title lang="de">LINDT Pralinen-Welt</title>
-    <desc lang="de">Schon allein der Anblick dieser Köstlichkeiten ist Grund genug, diese Sendung zu schauen: LINDT Pralinen und Schokolade, die zum Teil exklusiv bei QVC erhältlich sind.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205080000 +0000" stop="20261205090000 +0000"><title lang="de">EASIYO - Joghurt selbst gemacht</title>
-    <desc lang="de">EASIYO bietet eine einfache Möglichkeit, in wenigen Schritten schmackhaften Joghurt selbst herzustellen. Man benötigt lediglich den Joghurtbereiter und Joghurt in Pulverform von EASIYO.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205090000 +0000" stop="20261205100000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205100000 +0000" stop="20261205110000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205110000 +0000" stop="20261205120000 +0000"><title lang="de">DER KEKSBÄCKER Traditionsbäckerei</title>
-    <desc lang="de">Hier freut sich der Gaumen! Über ein exklusiv zusammengestelltes Sortiment an Gebäck des deutschen Traditionsunternehmens Der Keksbäcker.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205120000 +0000" stop="20261205130000 +0000"><title lang="de">HOFKÜCHERL authentischer Genuss</title>
-    <desc lang="de">Erlesene Delikatessen mit Charakter, Geschichte und Geschmack! Die HOFKÜCHERL präsentiert alpine und regionale Spezialitäten aus kleinen handwerklichen Betrieben und sorgt dabei für süße und herzhafte Genussmomente aus traditioneller Herstellung.</desc>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205130000 +0000" stop="20261205140000 +0000"><title lang="de">LINDT Pralinen-Welt</title>
-    <desc lang="de">Schon allein der Anblick dieser Köstlichkeiten ist Grund genug, diese Sendung zu schauen: LINDT Pralinen und Schokolade, die zum Teil exklusiv bei QVC erhältlich sind.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205140000 +0000" stop="20261205150000 +0000"><title lang="de">WICKLEIN Traditionsgebäck</title>
-    <desc lang="de">Angeboten werden original Nürnberger Lebkuchen und Gebäckspezialitäten des deutschen Traditionsunternehmens "Wicklein". Hochwertige Zutaten, sorgfältige und schonende Verarbeitung und Original-Familienrezepturen garantieren höchsten Genuss.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205150000 +0000" stop="20261205160000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205160000 +0000" stop="20261205170000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205170000 +0000" stop="20261205180000 +0000"><title lang="de">EASIYO - Joghurt selbst gemacht</title>
-    <desc lang="de">EASIYO bietet eine einfache Möglichkeit, in wenigen Schritten schmackhaften Joghurt selbst herzustellen. Man benötigt lediglich den Joghurtbereiter und Joghurt in Pulverform von EASIYO.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205180000 +0000" stop="20261205190000 +0000"><title lang="de">HOFKÜCHERL authentischer Genuss</title>
-    <desc lang="de">Erlesene Delikatessen mit Charakter, Geschichte und Geschmack! Die HOFKÜCHERL präsentiert alpine und regionale Spezialitäten aus kleinen handwerklichen Betrieben und sorgt dabei für süße und herzhafte Genussmomente aus traditioneller Herstellung.</desc>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205190000 +0000" stop="20261205200000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205200000 +0000" stop="20261205210000 +0000"><title lang="de">Genussmomente</title>
-    <desc lang="de">Jede Woche am Dienstagnachmittag bieten wir einen festen Termin für anspruchsvolle Genussmenschen, die hier ihrer Freude an bester Kulinarik frönen können. Gezeigt wird eine große Vielfalt an exklusiven Lebensmitteln von herzhaft bis süß.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205210000 +0000" stop="20261205220000 +0000"><title lang="de">SCHWARZWALD-MANUFAKTUR TANNENGLÜCK Fleisch- &amp; Wurstwaren</title>
-    <desc lang="de">Genussküche.</desc>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205220000 +0000" stop="20261205230000 +0000"><title lang="de">Affentaler Wein</title>
-    <desc lang="de">Badischer Wein, an sich schon eine Köstlichkeit, kommt hier in ausgefallenen Sammlerflaschen! Die AFFENTALER Wein-Genossenschaft versorgt dich mit ausgezeichneten Weiß-, Rot- und Roséweinen.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261205230000 +0000" stop="20261206000000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206000000 +0000" stop="20261206010000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206010000 +0000" stop="20261206020000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206020000 +0000" stop="20261206030000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206030000 +0000" stop="20261206040000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206040000 +0000" stop="20261206050000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206050000 +0000" stop="20261206060000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206060000 +0000" stop="20261206070000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206070000 +0000" stop="20261206080000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206080000 +0000" stop="20261206090000 +0000"><title lang="de">Kipling Taschen</title>
-    <sub-title lang="de">So kommt Stil zum Tragen</sub-title>
-    <desc lang="de">Die belgische Marke KIPLING® bietet ein umfangreiches Sortiment an Casual-Taschen aus Nylon und passende Accessoires. Die Firma ist weltweit Marktführer im Bereich Nylontaschen und überzeugt durch verspielte und kreative Designs.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206090000 +0000" stop="20261206100000 +0000"><title lang="de">Adventsfrühstück</title>
-    <desc lang="de">Was ist schöner als ein gemütliches Frühstück an einem Sonntag? Richtig: Ein gemütliches Frühstück an einem Adventssonntag! Valeska Spickenbom und Carsten Bänsch laden dich deshalb ein, ganz entspannt Inspirationen für Weihnachtsdeko zu entdecken.</desc>
-    <category lang="de">Consumer</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206100000 +0000" stop="20261206110000 +0000"><title lang="de">Adventsfrühstück</title>
-    <desc lang="de">Was ist schöner als ein gemütliches Frühstück an einem Sonntag? Richtig: Ein gemütliches Frühstück an einem Adventssonntag! Valeska Spickenbom und Carsten Bänsch laden dich deshalb ein, ganz entspannt Inspirationen für Weihnachtsdeko zu entdecken.</desc>
-    <category lang="de">Consumer</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206110000 +0000" stop="20261206120000 +0000"><title lang="de">Hensslers Schnelle Nummer: Qualität Für Genuss</title>
-    <desc lang="de">In der Sendung werden verschiedene Artikel von Steffen Henssler zum Kochen präsentiert.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206120000 +0000" stop="20261206130000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206130000 +0000" stop="20261206140000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206140000 +0000" stop="20261206150000 +0000"><title lang="de">Mont Chalet: Heimtextilien im Felldesign</title>
-    <sub-title lang="de">Kuscheliges in Luxusqualität</sub-title>
-    <desc lang="de">MONT CHALET bietet luxuriöse Heimtextilien aus kuscheligem Fellimitat in begeisternder Vielfalt. Im Mittelpunkt stehen hochwertige - oftmals aufeinander abgestimmte - Heimdecken, Plaids, gefüllten Kissen u. Kissenhüllen, Heizdecken, Fuß-, Nieren.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206150000 +0000" stop="20261206160000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206160000 +0000" stop="20261206170000 +0000"><title lang="de">Wow: 30 Jahre QVC</title>
-    <sub-title lang="de">Jubiläumsshow</sub-title>
-    <desc lang="de">Die Jubiläumsshow läuft im Rahmen der Feierlichkeiten zum 30-jährigen Bestehen von QVC Deutschland.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206170000 +0000" stop="20261206180000 +0000"><title lang="de">ahuhu Haarpflege &amp; Haarstyling</title>
-    <desc lang="de">Ahuhu - das klingt nach Hawaii, langen Stränden, tropischen Früchten und Surfern im Meer. Und tatsächlich: In den hochwertigen und natürlichen ahuhu organic hair care Haarpflegeprodukten ist die hawaiianische Ahuhu-Pflanze enthalten.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206180000 +0000" stop="20261206190000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206190000 +0000" stop="20261206200000 +0000"><title lang="de">Kipling Taschen</title>
-    <sub-title lang="de">So kommt Stil zum Tragen</sub-title>
-    <desc lang="de">Die belgische Marke KIPLING® bietet ein umfangreiches Sortiment an Casual-Taschen aus Nylon und passende Accessoires. Die Firma ist weltweit Marktführer im Bereich Nylontaschen und überzeugt durch verspielte und kreative Designs.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206200000 +0000" stop="20261206210000 +0000"><title lang="de">PLATINITY Schmuckkollektion</title>
-    <sub-title lang="de">Das kostbarste Edelmetall der Welt</sub-title>
-    <desc lang="de">Schmuck aus 950er oder 999er Platin, dem kostbarsten Edelmetall der Welt. Gezeigt werden sowohl reiner Platinschmuck als auch Schmuckstücke mit hochwertigen Diamanten und farbigen Edelsteinen. Luxus, der verführt!</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206210000 +0000" stop="20261206220000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206220000 +0000" stop="20261206230000 +0000"><title lang="de">M.asam - Schönheit ist unsere Tradition</title>
-    <desc lang="de">M. ASAM®, der Name steht für Schönheit Made in Germany. Hochwertige und innovative Pflege-Produkte verwöhnen die Haut mit gezielter Wirkung durch Kombination von Natur und Wissenschaft. Seit über 60 Jahren bietet die Traditionsmarke.</desc>
-    <category lang="de">Shopping</category>
-  </programme><programme channel="QVCUHD.de (m3u4u)" start="20261206230000 +0000" stop="20261207000000 +0000"><title lang="de">BÄRBEL DREXEL Natürlich Natur</title>
-    <sub-title lang="de">Rein natürliche Nahrungsergänzung</sub-title>
-    <desc lang="de">Seit 1996 steht BÄRBEL DREXEL für naturreine Premiumqualität und pflanzliche Rezepturen aus dem eigenen Naturlabor. Jedes Produkt wird sorgfältig vom erfahrenen Heilpraktiker-Team entwickelt - aus Liebe zur Natur und mit dem Anspruch.</desc>
-    <category lang="de">Shopping</category>
   </programme><programme channel="RADBRHD.de (m3u4u)" start="20261203234500 +0000" stop="20261204001000 +0000"><title lang="de">Ein kurzes Leben lang</title>
     <sub-title lang="de">Der Anfang vom Anfang</sub-title>
     <desc lang="de">Günther und Bettina sind verheiratet, leben aber schon lange getrennt. Hilde will die beiden wieder zusammenführen. Trickreich fädelt sie ein Rendezvous ein, das nach Bettinas anfänglichem Widerstand tatsächlich zur Versöhnung führt.</desc>
@@ -196979,132 +196474,6 @@ Tiger Woods.</desc>
   </programme><programme channel="ZiggoSport5.nl" start="20261207235500 +0000" stop="20261208002000 +0000"><title lang="nl">The Rising - Muhammad Ali en Magic Johnson</title>
     <sub-title lang="nl">S1E5 ║ Multisportevenement ║ AL</sub-title>
     <desc lang="nl">In deze aflevering o.a. bokslegende Muhammad Ali en basketballer Magic Johnson.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261203213000 +0000" stop="20261204003000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 1</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de eerste dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204003000 +0000" stop="20261204010000 +0000"><title lang="nl">On The Bubble: Fighting for their Future</title>
-    <sub-title lang="nl">Special, Golf ║ AL</sub-title>
-    <desc lang="nl">Op het Genesis Championship in Korea - het laatste DP World Tour-evenement vóór de play-offs - strijden vier spelers die op het randje van de afgrond staan om hun seizoen levende te houden. Met carrières en toekomst op het spel is dit golf op zijn puurst. Voor degenen die zich nog niet hebben gekwalificeerd, zal de week beslissen of ze hun DP World Tour-kaart behouden of hun speelrechten volledig verliezen.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204010000 +0000" stop="20261204060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 2</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204023000 +0000" stop="20261204060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 2</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204060000 +0000" stop="20261204090000 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 1</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de eerste dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204090000 +0000" stop="20261204143000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 2</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204143000 +0000" stop="20261204150000 +0000"><title lang="nl">On The Bubble: Fighting for their Future</title>
-    <sub-title lang="nl">Special, Golf ║ AL</sub-title>
-    <desc lang="nl">Op het Genesis Championship in Korea - het laatste DP World Tour-evenement vóór de play-offs - strijden vier spelers die op het randje van de afgrond staan om hun seizoen levende te houden. Met carrières en toekomst op het spel is dit golf op zijn puurst. Voor degenen die zich nog niet hebben gekwalificeerd, zal de week beslissen of ze hun DP World Tour-kaart behouden of hun speelrechten volledig verliezen.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204150000 +0000" stop="20261204160000 +0000"><title lang="nl">Presidents Cup 2026 Official Film</title>
-    <sub-title lang="nl">Special, Golf ║ AL</sub-title>
-    <desc lang="nl">Alle hoogtepunten van de Presidents Cup 2026, gespeeld op de Medinah Country Club in Chicago, Illinois.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204160000 +0000" stop="20261204173000 +0000"><title lang="nl">LPGA Tour Hoogtepunten - CME Group Tour Championship</title>
-    <sub-title lang="nl">S2026E163 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Hoogtepunten van de CME Group Tour Championship, gespeeld op de Ritz Carlton Golf Resort en Tiburón Golf Club in Naples, Florida.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204173000 +0000" stop="20261204213000 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 2</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261204213000 +0000" stop="20261205003000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 2</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205003000 +0000" stop="20261205010000 +0000"><title lang="nl">Chase the ACE</title>
-    <sub-title lang="nl">Special, Golf ║ AL</sub-title>
-    <desc lang="nl">We dagen drievoudig Major-winnaar Pádraig Harrington uit voor een van de meest iconische en geliefde series van de DP World Tour: Chase the Ace. Met één dag, 500 golfballen en een kans van 1 op 2.500 op succes, gaat Pádraig de uitdaging aan om tegen de verwachtingen in een hole-in-one te slaan.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205010000 +0000" stop="20261205060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 3</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205023000 +0000" stop="20261205060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 3</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205060000 +0000" stop="20261205090000 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 2</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de tweede dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205090000 +0000" stop="20261205143000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 3</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205143000 +0000" stop="20261205150000 +0000"><title lang="nl">PGA European Tour Hoogtepunten - BMW Australian PGA Championship</title>
-    <sub-title lang="nl">S2026E367 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Hoogtepunten van de BMW Australian PGA Championship, gespeeld op de Royal Queensland GC in Brisbane, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205150000 +0000" stop="20261205170000 +0000"><title lang="nl">LIVE: LPGA European Tour - Andalucia Costa del Sol Open de España: Dag 4</title>
-    <sub-title lang="nl">LPGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Andalucia Costa del Sol Open de España, gespeeld in Spanje.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205170000 +0000" stop="20261205220000 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 3</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261205220000 +0000" stop="20261206010100 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 3</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206010100 +0000" stop="20261206060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206023000 +0000" stop="20261206060000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206060000 +0000" stop="20261206090000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 3</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de derde dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206090000 +0000" stop="20261206143000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206143000 +0000" stop="20261206163000 +0000"><title lang="nl">LIVE: New York Golf Club - Motor City Golf Club</title>
-    <sub-title lang="nl">WTGL Golf League, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in de WTGL Golf League.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206163000 +0000" stop="20261206213500 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 4</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206213000 +0000" stop="20261207003000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261206213500 +0000" stop="20261207004000 +0000"><title lang="nl">LIVE: PGA European Tour - Nedbank Golf Challenge: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Nedbank Golf Challenge, gespeeld in Sun City, Zuid-Afrika.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207004000 +0000" stop="20261207013000 +0000"><title lang="nl">EPGA Legends Tour Hoogtepunten - Champions UK European Senior Masters</title>
-    <sub-title lang="nl">S2026E60 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Hoogtepunten van de Champions UK European Senior Masters, gespeeld in de European Legend Tour 2026.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207013000 +0000" stop="20261207033500 +0000"><title lang="nl">LIVE: Atlanta Drive GC - Los Angeles Golf Club</title>
-    <sub-title lang="nl">WTGL Golf League, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de wedstrijd Atlanta Drive GC - Los Angeles Golf Club, gespeeld in de WTGL Golf League.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207033500 +0000" stop="20261207040000 +0000"><title lang="nl">PGA European Tour Hoogtepunten - BMW Australian PGA Championship</title>
-    <sub-title lang="nl">S2026E367 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Hoogtepunten van de BMW Australian PGA Championship, gespeeld op de Royal Queensland GC in Brisbane, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207040000 +0000" stop="20261207060000 +0000"><title lang="nl">LIVE: LPGA European Tour - Andalucia Costa del Sol Open de España: Dag 4</title>
-    <sub-title lang="nl">LPGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Andalucia Costa del Sol Open de España, gespeeld in Spanje.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207060000 +0000" stop="20261207090000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207090000 +0000" stop="20261207120000 +0000"><title lang="nl">LIVE: PGA Tour - Hero World Challenge: Dag 4</title>
-    <sub-title lang="nl">PGA Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Hero World Challenge, gespeeld in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207120000 +0000" stop="20261207140000 +0000"><title lang="nl">LIVE: Atlanta Drive GC - Los Angeles Golf Club</title>
-    <sub-title lang="nl">WTGL Golf League, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de wedstrijd Atlanta Drive GC - Los Angeles Golf Club, gespeeld in de WTGL Golf League.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207140000 +0000" stop="20261207150000 +0000"><title lang="nl">Presidents Cup 2026 Official Film</title>
-    <sub-title lang="nl">Special, Golf ║ AL</sub-title>
-    <desc lang="nl">Alle hoogtepunten van de Presidents Cup 2026, gespeeld op de Medinah Country Club in Chicago, Illinois.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207150000 +0000" stop="20261207170000 +0000"><title lang="nl">Capital.com Australian Open: Dag 4 (Samenvatting) - Capital.com Australian Open:</title>
-    <sub-title lang="nl">S2026E368 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Samenvatting van de vierde en laatste dag van de Capital.com Australian Open, gespeeld op de Kingston Heath Golf Club in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207170000 +0000" stop="20261207190000 +0000"><title lang="nl">Hero World Challenge: Dag 4 (Samenvatting) - Hero World Challenge: Dag 4</title>
-    <sub-title lang="nl">S2026E124 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Samenvatting van de vierde en laatste dag van de Hero World Challenge, gespeeld op de Albany Golf Club in de Bahamas.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207190000 +0000" stop="20261207210000 +0000"><title lang="nl">Capital.com Australian Open: Dag 4 (Samenvatting) - Capital.com Australian Open:</title>
-    <sub-title lang="nl">S2026E368 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Samenvatting van de vierde en laatste dag van de Capital.com Australian Open, gespeeld op de Kingston Heath Golf Club in Melbourne, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207210000 +0000" stop="20261207230000 +0000"><title lang="nl">LIVE: Atlanta Drive GC - Los Angeles Golf Club</title>
-    <sub-title lang="nl">WTGL Golf League, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de wedstrijd Atlanta Drive GC - Los Angeles Golf Club, gespeeld in de WTGL Golf League.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207230000 +0000" stop="20261207233000 +0000"><title lang="nl">PGA European Tour Hoogtepunten - BMW Australian PGA Championship</title>
-    <sub-title lang="nl">S2026E367 ║ Golf ║ AL</sub-title>
-    <desc lang="nl">Hoogtepunten van de BMW Australian PGA Championship, gespeeld op de Royal Queensland GC in Brisbane, Australië.</desc>
-  </programme><programme channel="ZiggoSport6.nl" start="20261207233000 +0000" stop="20261208023000 +0000"><title lang="nl">LIVE: PGA European Tour - Capital.com Australian Open: Dag 4</title>
-    <sub-title lang="nl">PGA European Tour, Golf ║ AL</sub-title>
-    <desc lang="nl">Verslag van de vierde en laatste dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.</desc>
   </programme><programme channel="eurosport1.de" start="20261203233000 +0000" stop="20261204003000 +0000"><title lang="de">Ski alpin: Weltcup Beaver Creek</title>
     <sub-title lang="de">Sport</sub-title>
   </programme><programme channel="eurosport1.de" start="20261204003000 +0000" stop="20261204073000 +0000"><title lang="de">Sendepause</title>
