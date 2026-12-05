@@ -88776,7 +88776,12 @@ Wechselhafte Gezeiten - S01E06</desc>
     <desc>NFL REPLAY INFO HD</desc>
   </programme><programme channel="NFLREPLAYINFOHD.d120" start="20261206160000 +0000" stop="20261206180000 +0000"><title>NFL REPLAY INFO HD</title>
     <desc>NFL REPLAY INFO HD</desc>
-  </programme><channel id="RTLGER.at (m3u4u)"><display-name>PLAY+: RTL AUSTRIA ᴿᴬᵂ</display-name>
+  </programme><channel id="ORF3HD.at (m3u4u)"><display-name>PLAY+: ORF III ᴿᴬᵂ</display-name>
+    <display-name>AT: ORF 3 HD</display-name>
+    <display-name>AT: ORF 3 HD (2)</display-name>
+    <display-name>JOYN: ORF III ᴿᴬᵂ</display-name>
+    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s99318_gray_360w_270h.png?v=4e38200a6eb7653fac13" />
+  </channel><channel id="RTLGER.at (m3u4u)"><display-name>PLAY+: RTL AUSTRIA ᴿᴬᵂ</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s52564_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="RTL2OHD.at (m3u4u)"><display-name>PLAY+: RTLZWEI AUSTRIA ᴿᴬᵂ</display-name>
     <display-name>AT: RTL 2 HD</display-name>
@@ -89679,6 +89684,9 @@ Wechselhafte Gezeiten - S01E06</desc>
     <display-name>AT: SKY SPORT AUSTRIA 7 ᴿᴬᵂ</display-name>
     <display-name>SKYGO: SKY SPORT AUSTRIA 7 4K</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG003FCQ9M.png_white_360w_270h.png?v=4e38200a6eb7653fac13" />
+  </channel><channel id="HRHF.de (m3u4u)"><display-name>AT: HR-FERNSEHEN ᴿᴬᵂ</display-name>
+    <display-name>HR-FERNSEHEN ᴴᴰ ⁵⁰ᶠᵖˢ</display-name>
+    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s83594_gray_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="SKYSPA2.at (m3u4u)"><display-name>AT: SKY SPORT AUSTRIA 2 ᴿᴬᵂ</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s111209_dark_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="SKYSPA3.at (m3u4u)"><display-name>AT: SKY SPORT AUSTRIA 3 ᴿᴬᵂ</display-name>
@@ -185864,6 +185872,392 @@ Wechselhafte Gezeiten - S01E06</desc>
     <category>Drama</category>
   </programme><programme channel="ORF2STH.at (m3u4u)" start="20261206233000 +0000" stop="20261207003000 +0000"><title>Rezeptfrei!</title>
     <category>Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261203225000 +0000" stop="20261204001000 +0000"><title lang="de">Kleinkunst aus dem Orpheum Graz</title>
+    <sub-title lang="de">Maria Bill singt Édith Piaf</sub-title>
+    <desc lang="de">Verschiedene Kleinkünstler aus Österreich treten mit ihrer Show im Orpheum in Graz auf.</desc>
+    <category lang="de">Comedy</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261203225100 +0000" stop="20261204000600 +0000"><title lang="de">Kleinkunst aus dem Orpheum Graz</title>
+    <sub-title lang="de">Maria Bill singt Édith Piaf</sub-title>
+    <desc lang="de">Maria Bill verkörpert seit über 30 Jahren leidenschaftlich Édith Piaf. Nun ist sie erstmals im Fernsehen zu sehen: Sie singt bekannte Chansons wie "La Vie En Rose" oder "Milord" und erzählt berührende Anekdoten aus dem Leben der großen Künstlerin.</desc>
+    <category lang="de">Comedy</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204000600 +0000" stop="20261204004200 +0000"><title lang="de">Soundcheck Österreich</title>
+    <sub-title lang="de">SAEDI</sub-title>
+    <desc lang="de">Die Sendung bietet der Musikszene eine Bühne und fördert österreichische Musikerinnen und Musiker.</desc>
+    <category lang="de">Music</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204001000 +0000" stop="20261204004000 +0000"><title lang="de">Soundcheck Österreich</title>
+    <sub-title lang="de">SAEDI</sub-title>
+    <desc lang="de">Die Sendung bietet der Musikszene eine Bühne und fördert österreichische Musikerinnen und Musiker.</desc>
+    <category lang="de">Music</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204004000 +0000" stop="20261204012500 +0000"><title lang="de">Fernsehen wie damals - 16mm - Schätze aus dem Fernseharchiv</title>
+    <desc lang="de">Die Sendung zeigt Highlights aus 50 Jahren Fernsehgeschichte und dokumentiert so den gesellschaftlichen und sozialen Wandel der vergangenen Jahrzehnte. Ein spezieller Blick wird dabei auf den Alltag und die Kultur vergangener Zeiten geworfen.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204004200 +0000" stop="20261204012900 +0000"><title lang="de">Fernsehen wie damals - 16mm - Schätze aus dem Fernseharchiv</title>
+    <desc lang="de">Die Sendung zeigt Highlights aus 50 Jahren Fernsehgeschichte und dokumentiert so den gesellschaftlichen und sozialen Wandel der vergangenen Jahrzehnte. Ein spezieller Blick wird dabei auf den Alltag und die Kultur vergangener Zeiten geworfen.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204012500 +0000" stop="20261204021500 +0000"><title lang="de">Erbe Österreich</title>
+    <sub-title lang="de">Österreich Damals: Unsere Kleidung</sub-title>
+    <desc lang="de">Der hohe Stöckel war einst Kennzeichen der feinen Herren. Er entstand als Weiterentwicklung des Reiterstiefels. Frauen trugen damals noch keine hochhackigen Schuhe, aber dafür andere Kleidungsstücke, die unpraktisch und umständlich anzuziehen waren.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204012900 +0000" stop="20261204021500 +0000"><title lang="de">Erbe Österreich</title>
+    <sub-title lang="de">Österreich Damals: Unsere Kleidung</sub-title>
+    <desc lang="de">Der hohe Stöckel war einst Kennzeichen der feinen Herren. Er entstand als Weiterentwicklung des Reiterstiefels. Frauen trugen damals noch keine hochhackigen Schuhe, aber dafür andere Kleidungsstücke, die unpraktisch und umständlich anzuziehen waren.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204021500 +0000" stop="20261204030100 +0000"><title lang="de">Erbe Österreich</title>
+    <sub-title lang="de">Wiener Kaffeehausgeschichten</sub-title>
+    <desc lang="de">Es ist in Wien eine beinahe schon mythische Institution: das Kaffeehaus. Es gilt als Schauplatz des Fin de Siècle, wo Weltliteratur entstand und Politik gemacht wurde. Und es hat sich als Gemeinplatz der Wiener Gemütlichkeit etabliert, dort darf man noch sitzen bleiben, solange es einem beliebt.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204030100 +0000" stop="20261204034100 +0000"><title>SCHAU-FENSTER</title>
+    <sub-title>Rollrasen</sub-title>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204030500 +0000" stop="20261204034500 +0000"><title>SCHAU-FENSTER</title>
+    <sub-title>Rollrasen</sub-title>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204034100 +0000" stop="20261204042300 +0000"><title>SCHAU-FENSTER</title>
+    <sub-title>Haibecken</sub-title>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204034500 +0000" stop="20261204043000 +0000"><title>SCHAU-FENSTER</title>
+    <sub-title>Haibecken</sub-title>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204042300 +0000" stop="20261204053000 +0000"><title lang="de">Fernsehen wie damals - 16mm - Schätze aus dem Fernseharchiv</title>
+    <desc lang="de">Die Sendung zeigt Highlights aus 50 Jahren Fernsehgeschichte und dokumentiert so den gesellschaftlichen und sozialen Wandel der vergangenen Jahrzehnte. Ein spezieller Blick wird dabei auf den Alltag und die Kultur vergangener Zeiten geworfen.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204043000 +0000" stop="20261204053000 +0000"><title lang="de">Fernsehen wie damals - 16mm - Schätze aus dem Fernseharchiv</title>
+    <desc lang="de">Die Sendung zeigt Highlights aus 50 Jahren Fernsehgeschichte und dokumentiert so den gesellschaftlichen und sozialen Wandel der vergangenen Jahrzehnte. Ein spezieller Blick wird dabei auf den Alltag und die Kultur vergangener Zeiten geworfen.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204053000 +0000" stop="20261204060000 +0000"><title lang="de">KulturHeute</title>
+    <desc lang="de">Neben Beiträgen und Portraits nationaler Kunst- und Kulturprojekte stehen immer wieder die wichtigsten Kulturereignisse in den Bundesländern im Mittelpunkt. Mehrmals in der Woche bittet das Team einen Live-Gast ins Studio.</desc>
+    <category lang="de">Art</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204060000 +0000" stop="20261204074000 +0000"><title lang="de">WETTER / INFO</title>
+    <desc lang="de">Das Wetter und aktuelle Informationen auf ORF 3.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204074000 +0000" stop="20261204083000 +0000"><title lang="de">Erbe Österreich</title>
+    <sub-title lang="de">Dandy, Grazie und Korsett - der Wandel der Schönheitsideale</sub-title>
+    <desc lang="de">Schönheit ist ein Kind der Zeit, das merkt man rasch, wenn man sich die Ideale verschiedener Epochen ansieht. Ob Mann oder Frau, der Habitus scheint über die Jahrzehnte von einem Extrem ins andere zu pendeln. Körperform und Frisur, auch Mode ziehen hier jeweils mit. Alexander Frohner hat sich mit den wandelnden Schönheitsidealen der österreichischen Geschichte auseinandergesetzt. Mit dem Aufstieg der Kaufhäuser wurde Kleidung erstmals in standardisierten Maßen produziert.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204083000 +0000" stop="20261204120000 +0000"><title lang="de">ORF III aktuell</title>
+    <desc lang="de">Diese Sendung präsentiert Beiträge und Reden zu aktuellen Themen in Österreich und Europa.</desc>
+    <category lang="de">Talk</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204120000 +0000" stop="20261204125000 +0000"><title lang="de">Landleben</title>
+    <sub-title lang="de">Rund um den Hochanger</sub-title>
+    <desc lang="de">Der Hochanger bei Bruck an der Mur ist einer der beliebten Hausberge der Brucker. Am Fuß dieses 1.300 Meter hohen Gipfels in den Mürzsteger Alpen befindet sich eine Auffangstation für verunfallte und geschützte Wildtiere.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204125000 +0000" stop="20261204133500 +0000"><title lang="de">Land der Berge</title>
+    <sub-title lang="de">Zwischen Himmel und Tal - Brauchtum in den Bergen: Bad Mitterndorf</sub-title>
+    <desc lang="de">Das Bad Mitterndorfer Nikolospiel zählt zum immateriellen Kulturerbe Österreichs. Krampusse und himmlische Gestalten treffen in einem Schauspiel aufeinander, in dem Gut und Böse und der Kampf zwischen Licht und Finsternis lebendig werden.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204133500 +0000" stop="20261204143000 +0000"><title lang="de">Unser Österreich</title>
+    <sub-title lang="de">Im winterlichen Graz</sub-title>
+    <desc lang="de">Das winterliche Graz ist kein Zuckerguss, der zum Klebenbleiben verleiten könnte. Es ist eine vitale Mischung von alt und neu, schön und hässlich, von sparsam und großzügig, die anzieht. Licht und Schatten der Gassen locken zu versteckten Plätzen.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204134000 +0000" stop="20261204143000 +0000"><title lang="de">Land der Berge</title>
+    <sub-title lang="de">Winterreise durchs Alpbachtal</sub-title>
+    <desc lang="de">Die Sendung zeigt das Alpbachtal und taucht ein in die winterliche Stimmung der Tiroler Bergidylle. Nicht nur die Landschaft ist durch besondere Bilder festgehalten, auch die einzigartigen Persönlichkeiten erzählen von ihren Passionen.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204143000 +0000" stop="20261204150000 +0000"><title lang="de">Magische Weihnachten</title>
+    <sub-title lang="de">Im Thayaland</sub-title>
+    <desc lang="de">Dobersberg, Waldkirch und Kautzen auf der einen und Slavonice auf der anderen Seite des Thayalands. Die Bäuerinnen wissen schon ein bisschen mehr voneinander, denn sie haben inzwischen einen Arbeitskreis gebildet und kochen auch oft gemeinsam.</desc>
+    <category lang="de">Variety</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204150000 +0000" stop="20261204151500 +0000"><title lang="de">ORF III Aktuell am Nachmittag</title>
+    <desc lang="de">Im Fokus stehen Nachrichten und Analysen zu aktuellen Themen aus Österreich und der Welt.</desc>
+    <category lang="de">News</category>
+    <episode-num system="onscreen">S2026E62</episode-num>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204151500 +0000" stop="20261204154500 +0000"><title lang="de">Adventzeit mit Harry Prünster</title>
+    <sub-title lang="de">Bergadvent im Großarltal</sub-title>
+    <desc lang="de">Harry Prünster ist in Österreich unterwegs, um alten Bräuchen nachzuspüren und auf Adventsmärkten die vorweihnachtliche Stimmung aufzunehmen.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204154500 +0000" stop="20261204163500 +0000"><title lang="de">Expeditionen</title>
+    <sub-title lang="de">Nikolo und Krampus - auf den Spuren eines Brauches</sub-title>
+    <desc lang="de">Die Sendung zeigt, wie die Menschen in Kärnten den Brauch "Nikolo und Krampus" feiern. Nikolo und Krampus ziehen durch das Land, der eine teilt Geschenke aus, der andere Hiebe. Gerade auf dem Land ist diese Tradition ungebrochen.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204163500 +0000" stop="20261204172500 +0000"><title lang="de">Expeditionen</title>
+    <sub-title lang="de">Leise rieselt der Schnee</sub-title>
+    <desc lang="de">"Schnee" ist ein Wort, das bei allen Menschen, die ihn je erlebt haben, eine Vielzahl an Assoziationen auslöst. Diese reichen von weich, warm, Geborgenheit am offenen Kamin, über Weihnachten, Ferien, Skifahren, bis zu Furcht erregend, kalt, tödlich. Aber was ist Schnee? Wie entsteht er? Jede Schneeflocke ist ein Unikat, keines der sechsstrahligen Gebilde gleicht dem anderen.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204172500 +0000" stop="20261204181800 +0000"><title lang="de">Expeditionen</title>
+    <sub-title lang="de">Die wunderbare Welt der Zitrusfrüchte (4/6) - Frankreichs Neroli</sub-title>
+    <desc lang="de">Die Serie zeigt verschiedene Dokumentationen aus der beeindruckenden Welt der Natur.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204181800 +0000" stop="20261204182500 +0000"><title lang="de">ORF III Aktuell am Abend</title>
+    <desc lang="de">Im Fokus stehen Nachrichten und Analysen zu aktuellen Themen aus Österreich und der Welt.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204182500 +0000" stop="20261204184000 +0000"><title lang="de">Nachrichten in einfacher Sprache</title>
+    <desc lang="de">Tagesaktuelle Meldungen werden leicht verständlich und auf mehr Zeilen aufgeteilt angeboten. Die Nachrichten sind dabei in kurzen Sätzen verfasst. Auf schwierige Wörter wird nach Möglichkeit verzichtet oder diese werden in einer Ergänzung erklärt.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204184000 +0000" stop="20261204191500 +0000"><title lang="de">KulturHeute</title>
+    <desc lang="de">Neben Beiträgen und Portraits nationaler Kunst- und Kulturprojekte stehen immer wieder die wichtigsten Kulturereignisse in den Bundesländern im Mittelpunkt. Mehrmals in der Woche bittet das Team einen Live-Gast ins Studio.</desc>
+    <category lang="de">Art</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204191500 +0000" stop="20261204205000 +0000"><title lang="de">Die Stille danach</title>
+    <desc lang="de">Die gut situierte Familie Rom aus Graz ist das, was man eine Vorzeigefamilie nennt - bis Sohn Felix eines Tages an seiner Schule Amok läuft, ein Blutbad anrichtet, Mitschüler und später sich selbst äußerst brutal erschießt. Die Eltern erwischt die Hetzjagd, die nach dem Amoklauf auf die Familie beginnt, eiskalt und ohne Vorwarnung. Gemeinsam mit Felix' Kunstlehrer begibt sich die Familie auf die Suche nach einem Motiv.</desc>
+    <category lang="de">Drama</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204205000 +0000" stop="20261204222500 +0000"><title lang="de">Die Mutprobe</title>
+    <desc lang="de">Die Familienrichterin Sabine kehrt anlässlich eines Klassentreffens in ihr Heimatdorf zurück. Sie will eigentlich noch am selben Abend wieder zurück nach Wien, da verschwindet die Tochter ihrer Jugendliebe Leonhardt spurlos. Während nach dem Kind gesucht wird, keimt in Sabine ein furchtbarer Verdacht: Das Mädchen bekommt Nachhilfeunterricht vom pensionierten Oberstudienrat Körbler. Der konnte schon damals seine Finger nicht bei sich behalten. Und er war der Letzte, der das Kind gesehen hat.</desc>
+    <category lang="de">Drama</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204222500 +0000" stop="20261204235500 +0000"><title lang="de">Tango im Schnee</title>
+    <desc lang="de">Ella führt als Gattin des Bürgermeisters einer Kleinstadtidylle ein etabliertes, gutbürgerliches Leben. Sie hat sich und ihren Alltag ganz auf ihren Mann Manfred, ihre Töchter und ganz besonders auf ihre gehbehinderte Enkelin Lili eingerichtet. Zu Ellas sechzigstem Geburtstag hat sich Lili eine besondere Überraschung einfallen lassen. Sie hat in der Vergangenheit ihrer Großmutter gegraben und herausgefunden, dass ihre Oma in jungen Jahren eine leidenschaftliche Tangotänzerin war.</desc>
+    <category lang="de">Romance</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261204235500 +0000" stop="20261205004500 +0000"><title lang="de">Fernsehen wie damals - 16mm - Schätze aus dem Fernseharchiv</title>
+    <desc lang="de">Die Sendung zeigt Highlights aus 50 Jahren Fernsehgeschichte und dokumentiert so den gesellschaftlichen und sozialen Wandel der vergangenen Jahrzehnte. Ein spezieller Blick wird dabei auf den Alltag und die Kultur vergangener Zeiten geworfen.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205004500 +0000" stop="20261205011500 +0000"><title lang="de">Soundcheck Österreich</title>
+    <sub-title lang="de">SAEDI</sub-title>
+    <desc lang="de">Die Sendung bietet der Musikszene eine Bühne und fördert österreichische Musikerinnen und Musiker.</desc>
+    <category lang="de">Music</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205011500 +0000" stop="20261205020000 +0000"><title lang="de">Expeditionen</title>
+    <sub-title lang="de">Nikolo und Krampus - auf den Spuren eines Brauches</sub-title>
+    <desc lang="de">Die Sendung zeigt, wie die Menschen in Kärnten den Brauch "Nikolo und Krampus" feiern. Nikolo und Krampus ziehen durch das Land, der eine teilt Geschenke aus, der andere Hiebe. Gerade auf dem Land ist diese Tradition ungebrochen.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205020000 +0000" stop="20261205025000 +0000"><title lang="de">Heimat Österreich</title>
+    <sub-title lang="de">Im Lechquellengebirge</sub-title>
+    <desc lang="de">Das Leben auf der Alp verbindet harte Arbeit mit Tradition. Im Lechquellengebirge pflegen Älpler Weiden, während in Wald am Arlberg Holzschindeln handgefertigt und zu Heidi Mitterlehners Hütte geflogen werden. Das Alpfest feiert die Gemeinschaft.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205025000 +0000" stop="20261205032500 +0000"><title lang="de">Landleben</title>
+    <sub-title lang="de">Winter in Wagrain und Kleinarl</sub-title>
+    <desc lang="de">Der Pongauer Winter ist für viele Menschen der Inbegriff von weißer Pracht. Die Region ist für die Menschen ein Bezugspunkt oft schon seit Generationen. Zwischen Wagrain und Kleinarl hat sich eine bergbäuerliche Lebenskultur erhalten.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205032500 +0000" stop="20261205043500 +0000"><title>Im Gespräch mit Birgit Dalheimer und Schriftsteller Karl-Markus Gauß</title>
+    <category>Special</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205043500 +0000" stop="20261205053000 +0000"><title lang="de">Fernsehen wie damals - 16mm - Schätze aus dem Fernseharchiv</title>
+    <desc lang="de">Die Sendung zeigt Highlights aus 50 Jahren Fernsehgeschichte und dokumentiert so den gesellschaftlichen und sozialen Wandel der vergangenen Jahrzehnte. Ein spezieller Blick wird dabei auf den Alltag und die Kultur vergangener Zeiten geworfen.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205053000 +0000" stop="20261205060000 +0000"><title lang="de">KulturHeute</title>
+    <desc lang="de">Neben Beiträgen und Portraits nationaler Kunst- und Kulturprojekte stehen immer wieder die wichtigsten Kulturereignisse in den Bundesländern im Mittelpunkt. Mehrmals in der Woche bittet das Team einen Live-Gast ins Studio.</desc>
+    <category lang="de">Art</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205060000 +0000" stop="20261205071000 +0000"><title lang="de">WETTER / INFO</title>
+    <desc lang="de">Das Wetter und aktuelle Informationen auf ORF 3.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205071000 +0000" stop="20261205084000 +0000"><title lang="de">Erlebnis Bühne Matinee</title>
+    <sub-title lang="de">RISE! SEE THE SIGNS</sub-title>
+    <desc lang="de">Die Sendung berichtet über bekannte österreichische Künstler aus dem Musikbereich.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205084000 +0000" stop="20261205093000 +0000"><title lang="de">Land der Berge</title>
+    <sub-title lang="de">Bergsteigerdörfer in Oberösterreich - Vom Leben in Steinbach am Attersee und Grünau im Almtal</sub-title>
+    <desc lang="de">Tief verwurzelte Einheimische und ihre Heimatliebe finden sich in Steinbach und Grünau. Von traditioneller Waldarbeit über historische Gastlichkeit bis hin zu märchenhaften Geschichten zeigt sich die Region von ihrer facettenreichsten Seite.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205093000 +0000" stop="20261205101500 +0000"><title lang="de">Land der Berge</title>
+    <sub-title lang="de">Rund um den Glockner - Von Fusch nach Heiligenblut</sub-title>
+    <desc lang="de">Die Sendung erkundet die Gegend rund um den höchsten aller Österreicher, den Großglockner. Der Gigant, wie er auch oft genannt wird, schmückt sich seit dem 3. August 1935 mit der Glockner Hochalpenstraße, einer der bekanntesten Panoramawege Europas.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205101500 +0000" stop="20261205110500 +0000"><title lang="de">Unser Österreich</title>
+    <sub-title lang="de">Weihnachtsklang in den Alpen</sub-title>
+    <desc lang="de">Die Sendung ist eine musikalische Reise entlang des winterlich bezaubernden Tiroler Pitztals. Mit traditioneller Volksmusik wird die stille Zeit im Jahr begrüßt. Bei den Schneemengen im Pitztal kann das ein richtiges Abenteuer sein.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205110500 +0000" stop="20261205115500 +0000"><title lang="de">Land der Berge</title>
+    <sub-title lang="de">Heimatklang zur Weihnachtszeit</sub-title>
+    <desc lang="de">Die Sendung zeigt atemberaubende Bilder winterlicher Berggipfel mit herzerwärmender Volksmusik.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205115500 +0000" stop="20261205125000 +0000"><title lang="de">Unser Österreich</title>
+    <sub-title lang="de">Süße Weihnachten in Wien</sub-title>
+    <desc lang="de">In der Sendung geht es um die Tradition des Weihnachtsgebäcks, die gar nicht so alt ist. Der Genuss von süßem Kleingebäck war nur für die oberste Gesellschaftsschicht, für die meisten Menschen beschränkte sich das kulinarische Erlebnis auf Feiertage.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205125000 +0000" stop="20261205134000 +0000"><title lang="de">Unser Österreich</title>
+    <sub-title lang="de">Der Wiener Würstelstand</sub-title>
+    <desc lang="de">Für Gregor Seberg geht es diesmal um die Wurst. Von den Frankfurtern über die Burenwurst bis zur Waldviertler: als charmanter Würstelmann serviert er Geschichten von der Wurst. Als Beilage bietet er legendäre Leckerbissen aus dem ORF-Archiv.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205134000 +0000" stop="20261205143000 +0000"><title lang="de">Die Detektive</title>
+    <sub-title lang="de">Der Selbstmordjob</sub-title>
+    <desc lang="de">Taxiunternehmer Bogdan Markovics leidet an Lungenkrebs und würde seinem Leben gerne ein Ende bereiten. Allerdings fehlt ihm jegliches Talent zum Selbstmord. Nach etlichen gescheiterten Versuchen bietet er Ronnie und Felix 150.000 Euro, um ihn umzubringen. Obwohl die Brüder sein Angebot ausschlagen, wird Bogdan am nächsten Tag tot aufgefunden - und von Ronnie fehlt jede Spur.</desc>
+    <category lang="de">Crime</category>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205143000 +0000" stop="20261205152000 +0000"><title lang="de">Die Detektive</title>
+    <sub-title lang="de">Skydiver</sub-title>
+    <desc lang="de">Eher unfreiwillig nehmen Ronnie und Felix den Fall von Wassili Stepakoff, Pate der Russenmafia, an. Sie sollen seine Freundin und die Liebe seines Lebens, Nadja, bei einem Fallschirmsprungkurs begleiten und sichergehen, dass ihr nichts passiert. Vor allem für Felix, der an Höhenangst leidet, ist diese Aufgabe quasi Selbst-Aufgabe.</desc>
+    <category lang="de">Crime</category>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205152000 +0000" stop="20261205161000 +0000"><title lang="de">Die Detektive</title>
+    <sub-title lang="de">Oh, Baby</sub-title>
+    <desc lang="de">Zu Ronnies großer Überraschung findet er eines Morgens ein Baby vor seiner Wohnwagentür. Für Ronnie besteht kein Zweifel daran, dass er der Vater sein muss. Aber wer ist die Mutter? Auch Susi hat gerade Probleme mit ihrem Kind. Lilli schottet sich immer mehr ab und scheint etwas vor ihrer Mutter zu verheimlichen.</desc>
+    <category lang="de">Crime</category>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205161000 +0000" stop="20261205174500 +0000"><title lang="de">Dennstein &amp; Schwarz - Sterben macht Erben</title>
+    <desc lang="de">Als Graf Florentin Dennstein stirbt, platzt bei der Testamentsverlesung eine Bombe: Mitbegünstigter ist Biobauer Fritz Lanner, ein unehelicher Sohn des Adeligen. Entsetzt beschließen die Dennsteins den Gang vor Gericht. Juristin Paula Dennstein soll das Testament im Namen der Familie anfechten. Derweil ruft Fritz seine Jugendliebe, die mit allen Wassern gewaschene Junganwältin Therese Schwarz, für den Prozess zu Hilfe.</desc>
+    <category lang="de">Comedy</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205174500 +0000" stop="20261205191500 +0000"><title lang="de">Dennstein &amp; Schwarz - Pro bono, was sonst?</title>
+    <desc lang="de">Die Anwältinnen Paula Dennstein und Therese Schwarz eröffnen gemeinsam eine Kanzlei. Doch schon ihr erster Fall hat es in sich. Es gilt, einen alleinerziehenden Witwer vor den betrügerischen Machenschaften einer Fertigteilhausfirma zu schützen. Aber auch privat geht es drunter und drüber bei den beiden. Während Paulas Ehe endgültig zu scheitern droht, lernt Therese Thomas kennen und ist völlig hingerissen von ihm.</desc>
+    <category lang="de">Comedy</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205191500 +0000" stop="20261205201500 +0000"><title lang="de">zeit.geschichte</title>
+    <sub-title lang="de">Operation Barbarossa - Der Sommer der Illusion (1/2)</sub-title>
+    <desc lang="de">Im Rahmen einer lange geplanten Geheimaktion überfällt Nazi-Deutschland am 22. Juni 1941 die Sowjetunion und bricht den drei Jahre zuvor unterzeichneten Nichtangriffspakt. Der Überfall geht als Operation Barbarossa in die Geschichte ein.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205201500 +0000" stop="20261205211500 +0000"><title lang="de">zeit.geschichte</title>
+    <sub-title lang="de">Operation Barbarossa - Der Winter des Scheiterns (2/2)</sub-title>
+    <desc lang="de">Drei Monate sind vergangen seit dem Überfall auf die Sowjetunion. Der Angriff verzeichnet schnell hohe Opferzahlen auf beiden Seiten, ein Ende ist nicht in Sicht. Kurz vor Moskau scheint es für die Wehrmacht kein Weiterkommen mehr zu geben.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205211500 +0000" stop="20261205221000 +0000"><title lang="de">zeit.geschichte</title>
+    <sub-title lang="de">Weihnachten an der Front</sub-title>
+    <desc lang="de">Das Weihnachtsfest ist traditionell die Stille Zeit im Jahr, die Zeit, die man im Kreis der Familie verbringt. Die Sendung erzählt in der Dokumentation Weihnachten an der Front von der Vereinnahmung des Weihnachtsfestes durch die Nationalsozialisten.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205221000 +0000" stop="20261205230000 +0000"><title lang="de">zeit.geschichte</title>
+    <sub-title lang="de">Zeichen des Bösen - Hitlergruß und Hakenkreuz</sub-title>
+    <desc lang="de">Gezeigt werden Dokumentationen zu zeitgeschichtlichen Jubiläen, der Geschichte der Zweiten Republik, zu Personen der jüngeren österreichischen und europäischen Zeitgeschichte sowie zu den wechselvollen und dunklen Jahren von 1918 bis 1945.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205230000 +0000" stop="20261205234500 +0000"><title lang="de">zeit.geschichte</title>
+    <sub-title lang="de">Der Nazi-Clan - Hitlers Hofstaat: Albert Speer (4/6)</sub-title>
+    <desc lang="de">Gezeigt werden Dokumentationen zu zeitgeschichtlichen Jubiläen, der Geschichte der Zweiten Republik, zu Personen der jüngeren österreichischen und europäischen Zeitgeschichte sowie zu den wechselvollen und dunklen Jahren von 1918 bis 1945.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261205234500 +0000" stop="20261206003500 +0000"><title lang="de">zeit.geschichte</title>
+    <sub-title lang="de">Der Nazi-Clan - Hitlers Hofstaat: Hermann Göring (2/6)</sub-title>
+    <desc lang="de">Gezeigt werden Dokumentationen zu zeitgeschichtlichen Jubiläen, der Geschichte der Zweiten Republik, zu Personen der jüngeren österreichischen und europäischen Zeitgeschichte sowie zu den wechselvollen und dunklen Jahren von 1918 bis 1945.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206003500 +0000" stop="20261206012000 +0000"><title lang="de">zeit.geschichte</title>
+    <sub-title lang="de">Der Nazi-Clan - Hitlers Hofstaat: Joseph Goebbels (1/6)</sub-title>
+    <desc lang="de">Gezeigt werden Dokumentationen zu zeitgeschichtlichen Jubiläen, der Geschichte der Zweiten Republik, zu Personen der jüngeren österreichischen und europäischen Zeitgeschichte sowie zu den wechselvollen und dunklen Jahren von 1918 bis 1945.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206012000 +0000" stop="20261206021000 +0000"><title lang="de">zeit.geschichte</title>
+    <sub-title lang="de">Der Nazi-Clan - Hitlers Hofstaat: Eva Braun (6/6)</sub-title>
+    <desc lang="de">Gezeigt werden Dokumentationen zu zeitgeschichtlichen Jubiläen, der Geschichte der Zweiten Republik, zu Personen der jüngeren österreichischen und europäischen Zeitgeschichte sowie zu den wechselvollen und dunklen Jahren von 1918 bis 1945.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206021000 +0000" stop="20261206025500 +0000"><title lang="de">kult.reloaded</title>
+    <sub-title lang="de">Die kranken Schwestern (6/36)</sub-title>
+    <desc lang="de">In der Sendung werden Archivschätze aus dem ORF-Programm vergangener Jahrzehnte gezeigt.</desc>
+    <category lang="de">Entertainment</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206025500 +0000" stop="20261206034500 +0000"><title lang="de">Land der Berge</title>
+    <sub-title lang="de">Bergsteigerdörfer in Oberösterreich - Vom Leben in Steinbach am Attersee und Grünau im Almtal</sub-title>
+    <desc lang="de">Tief verwurzelte Einheimische und ihre Heimatliebe finden sich in Steinbach und Grünau. Von traditioneller Waldarbeit über historische Gastlichkeit bis hin zu märchenhaften Geschichten zeigt sich die Region von ihrer facettenreichsten Seite.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206034500 +0000" stop="20261206043000 +0000"><title lang="de">Unser Österreich</title>
+    <sub-title lang="de">Schladminger Bergwelten - Von Gipfeln und Gämsen ()</sub-title>
+    <desc lang="de">Die Sendung gibt einen fantastischen Einblick in die vielfältige Tierwelt zwischen Dachstein und Niederen Tauern: Am Rande der Skipisten finden aber nicht nur die Gämsen, sondern auch Auerhähne.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206043000 +0000" stop="20261206053000 +0000"><title lang="de">Unser Österreich</title>
+    <sub-title lang="de">Schladminger Bergwelten - Zwischen Jahrhunderten und Hundertstelsekunden ()</sub-title>
+    <desc lang="de">Die Dokumentation zeigt, wie der Mensch aus der großartigen Naturlandschaft dieser Region auch eine Kulturlandschaft gemacht hat - und zwar eine Kulturlandschaft, die mit und von der wilden Natur lebt.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206053000 +0000" stop="20261206060000 +0000"><title lang="de">KulturHeute</title>
+    <desc lang="de">Neben Beiträgen und Portraits nationaler Kunst- und Kulturprojekte stehen immer wieder die wichtigsten Kulturereignisse in den Bundesländern im Mittelpunkt. Mehrmals in der Woche bittet das Team einen Live-Gast ins Studio.</desc>
+    <category lang="de">Art</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206060000 +0000" stop="20261206073000 +0000"><title lang="de">WETTER / INFO</title>
+    <desc lang="de">Das Wetter und aktuelle Informationen auf ORF 3.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206073000 +0000" stop="20261206075000 +0000"><title lang="de">Pixel, Bytes &amp; Film - Artist in Residence</title>
+    <sub-title lang="de">Ingrid Mayrhofer-Hufnagl: Memory of Water</sub-title>
+    <desc lang="de">Die Sendereihe zeigt Fernsehkunst von zeitgenössischen Kunstschaffenden in Österreich.</desc>
+    <category lang="de">Art</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206075000 +0000" stop="20261206084000 +0000"><title lang="de">Was schätzen Sie...?</title>
+    <sub-title lang="de">Best of</sub-title>
+    <desc lang="de">Sein oder Schein? Bei Karl Hohenlohe dreht sich heute alles um die Welt des Theaters und des Films: Direktor Michael Schottenberg spricht über seine letzte Spielzeit am Wiener Volkstheater und warum er noch nicht in der hauseigenen Gemäldegalerie verewigt wurde. Schauspielgröße Peter Simonischek sinniert über liebende Großmütter und das Praktische an Schauspieler-Schenkungen. Nachwuchstalent Julia Jelinek mutmaßt über sieben Leben und mysteriöse Prägungen.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206084000 +0000" stop="20261206091500 +0000"><title lang="de">LICHTblicke &amp; WEGweiser</title>
+    <sub-title lang="de">Thomas Volgger und Andreas Onea im Gespräch</sub-title>
+    <desc lang="de">Die Moderatorin Marianne Hengl trifft in der Gesprächsreihe auf die verschiedensten Menschen.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206091500 +0000" stop="20261206102000 +0000"><title lang="de">ORF III Live</title>
+    <sub-title lang="de">Katholischer Gottesdienst zum zweiten Adventsonntag aus dem Wiener Stephansdom</sub-title>
+    <desc lang="de">Die Gemeinde feiert mit Dompropst Ernst Pucher die heilige Messe. Die musikalische Gestaltung des Gottesdiensts erfolgt durch das Vokalensemble St. Stephan und Domorganist Ernst Wally zur Musik von Josef Gabriel Rheinberger.</desc>
+    <category lang="de">Music</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206102000 +0000" stop="20261206111000 +0000"><title lang="de">Programm nach Ansage</title>
+    <desc lang="de">Das Programm wird noch bekannt gegeben.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>B</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206111000 +0000" stop="20261206125500 +0000"><title lang="de">Die kleine Lady</title>
+    <desc lang="de">New York im 19. Jahrhundert: Emily ist ein aufgewecktes Mädchen und lebt mit ihrer jung verwitweten Mutter in ärmlichen Verhältnissen. Eines Tages stellt sich heraus, dass Emily die einzige Erbin der Gräfin von Liebenfels ist, die ihrem Sohn nie verzeihen konnte, dass er nicht standesgemäß geheiratet hat. Doch nun, da sie älter wird, will sie ihre Enkelin in Österreich zur würdigen Aristokratin erziehen. Mit ihrer aufgeweckten und lebhaften Art bringt Emily bald neues Leben in die alten Gemäuer.</desc>
+    <category lang="de">Drama</category>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206125500 +0000" stop="20261206143000 +0000"><title lang="de">Der Österreichische Film</title>
+    <sub-title lang="de">Mein Vater, meine Frau und meine Geliebte</sub-title>
+    <desc lang="de">Es werden in Österreich produzierte Filme gezeigt, Klassiker sowie auch aktuelle Filme.</desc>
+    <category lang="de">Filmreihe</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206143000 +0000" stop="20261206160500 +0000"><title lang="de">Wenn der Vater mit dem Sohne</title>
+    <desc lang="de">Gemeinsam mit seinem Pflegesohn Rico lebt der Musiker Paul zurückgezogen in seinem Stadthaus in Krems. Seit dem Tod seiner Frau Anna wagt sich der berühmte Konzertpianist nicht mehr ans Klavier. Erst die Bekanntschaft mit der warmherzigen Italienerin Luisa vermag den Bann zu brechen. Doch Luisa ist nicht der Liebe wegen nach Krems gekommen. Der Heimholung ihres Sohnes Rico, den sie vor Jahren zur Adoption freigab, gilt ihr vorrangiges Interesse.</desc>
+    <category lang="de">Comedy drama</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206160500 +0000" stop="20261206174000 +0000"><title lang="de">Die Mutprobe</title>
+    <desc lang="de">Die Familienrichterin Sabine kehrt anlässlich eines Klassentreffens in ihr Heimatdorf zurück. Sie will eigentlich noch am selben Abend wieder zurück nach Wien, da verschwindet die Tochter ihrer Jugendliebe Leonhardt spurlos. Während nach dem Kind gesucht wird, keimt in Sabine ein furchtbarer Verdacht: Das Mädchen bekommt Nachhilfeunterricht vom pensionierten Oberstudienrat Körbler. Der konnte schon damals seine Finger nicht bei sich behalten. Und er war der Letzte, der das Kind gesehen hat.</desc>
+    <category lang="de">Drama</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206174000 +0000" stop="20261206191500 +0000"><title lang="de">Die Stille danach</title>
+    <desc lang="de">Die gut situierte Familie Rom aus Graz ist das, was man eine Vorzeigefamilie nennt - bis Sohn Felix eines Tages an seiner Schule Amok läuft, ein Blutbad anrichtet, Mitschüler und später sich selbst äußerst brutal erschießt. Die Eltern erwischt die Hetzjagd, die nach dem Amoklauf auf die Familie beginnt, eiskalt und ohne Vorwarnung. Gemeinsam mit Felix' Kunstlehrer begibt sich die Familie auf die Suche nach einem Motiv.</desc>
+    <category lang="de">Drama</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206191500 +0000" stop="20261206204000 +0000"><title lang="de">Erlebnis Bühne</title>
+    <sub-title lang="de">Rudolf Buchbinder - von A bis Z - Ein Geburtstagsgruß in 26 Buchstaben</sub-title>
+    <desc lang="de">Opern, Theater und Konzerte stehen im Mittelpunkt, neben Künstlerportraits der Opernstars.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206204000 +0000" stop="20261206220000 +0000"><title lang="de">Erlebnis Bühne</title>
+    <sub-title lang="de">Philharmonisches Konzert mit Rudolf Buchbinder und Alain Altinoglu</sub-title>
+    <desc lang="de">Opern, Theater und Konzerte stehen im Mittelpunkt, neben Künstlerportraits der Opernstars.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206220000 +0000" stop="20261206234500 +0000"><title lang="de">Die kleine Lady</title>
+    <desc lang="de">New York im 19. Jahrhundert: Emily ist ein aufgewecktes Mädchen und lebt mit ihrer jung verwitweten Mutter in ärmlichen Verhältnissen. Eines Tages stellt sich heraus, dass Emily die einzige Erbin der Gräfin von Liebenfels ist, die ihrem Sohn nie verzeihen konnte, dass er nicht standesgemäß geheiratet hat. Doch nun, da sie älter wird, will sie ihre Enkelin in Österreich zur würdigen Aristokratin erziehen. Mit ihrer aufgeweckten und lebhaften Art bringt Emily bald neues Leben in die alten Gemäuer.</desc>
+    <category lang="de">Drama</category>
+    <rating>
+      <value>10</value>
+    </rating>
+  </programme><programme channel="ORF3HD.at (m3u4u)" start="20261206234500 +0000" stop="20261207003000 +0000"><title lang="de">Land der Berge</title>
+    <sub-title lang="de">Bergsteigerdörfer in Oberösterreich - Vom Leben in Steinbach am Attersee und Grünau im Almtal</sub-title>
+    <desc lang="de">Tief verwurzelte Einheimische und ihre Heimatliebe finden sich in Steinbach und Grünau. Von traditioneller Waldarbeit über historische Gastlichkeit bis hin zu märchenhaften Geschichten zeigt sich die Region von ihrer facettenreichsten Seite.</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>0</value>
+    </rating>
   </programme><programme channel="ORFSPLH.at (m3u4u)" start="20261203223000 +0000" stop="20261204003000 +0000"><title lang="de">Schwimmen Highlights</title>
     <sub-title lang="de">Kurzbahn-WM Peking 2026</sub-title>
     <desc lang="de">Highlights von Tag 2.</desc>
@@ -205539,6 +205933,604 @@ Conchata Ferrell - Berta.</desc>
     <category lang="de">Special</category>
     <rating>
       <value>G</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261203231500 +0000" stop="20261204004500 +0000"><title lang="de">Wir sind die Rosinskis</title>
+    <desc lang="de">Peggy Rosinski arbeitet für wenig Geld in einer Großreinigung. Weil ihr Mann Torben seit Monaten ohne Job ist, reicht es vorne und hinten nicht. Lauter unbezahlte Rechnungen, sogar die Zwangsräumung droht. Klein beigeben kommt für Peggy aber nicht infrage, genauso wenig wie ein krummes Ding, das ihre Mutter Angelika mit Torben drehen möchte. Aber Angelika lockt die ganze Familie mit der verheißungsvollen Aussicht auf ein bequemeres Leben.</desc>
+    <category lang="de">Comedy</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204004500 +0000" stop="20261204010000 +0000"><title lang="de">alle wetter!</title>
+    <desc lang="de">Gezeigt werden aktuelle Informationen zu Wetter und Klima in Hessen und der Welt.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204010000 +0000" stop="20261204014500 +0000"><title lang="de">Quarks</title>
+    <sub-title lang="de">Gesund durch den Winter - was Ihr Immunsystem wirklich schützt</sub-title>
+    <desc lang="de">Warum werden manche ständig krank, während andere jedem Infekt trotzen? Wir zeigen auf Basis aktueller Forschung, was unsere Abwehr tatsächlich stärkt, welche Maßnahmen wenig bringen - und wie wir das Immunsystem im Alltag unterstützen können.</desc>
+    <category lang="de">Science</category>
+    <rating>
+      <value>L</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204014500 +0000" stop="20261204023500 +0000"><title lang="de">Firma Hesselbachs</title>
+    <sub-title lang="de">Die Gehaltserhöhung</sub-title>
+    <desc lang="de">Hesselbachs Buchhalter Münzenberger und Lindner konkurrieren um eine Gehaltserhöhung.</desc>
+    <category lang="de">Comedy</category>
+    <episode-num system="onscreen">S01E10</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204023500 +0000" stop="20261204030000 +0000"><title lang="de">Kommissar Freytag</title>
+    <sub-title lang="de">Nachtleerung 0 Uhr 30</sub-title>
+    <desc lang="de">Aussteigen während der Fahrt ist mit Lebensgefahr verbunden. Das gilt auch für den Tankwart Kurt Keffel, der auf Wunsch seiner Braut einen Strich unter seine kriminelle Vergangenheit ziehen will. Seine Kumpane lassen ihn nicht los. Seit Jahr und Tag ist Kommissar Freytag hinter dieser Bande von Automaten-Knackern her - bislang ohne Erfolg. Nun liefert ihm die interne Krise endlich die nötigen Ansatzpunkte.</desc>
+    <category lang="de">Crime</category>
+    <episode-num system="onscreen">S01E25</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204030000 +0000" stop="20261204031500 +0000"><title lang="de">Bilder aus Hessen</title>
+    <desc lang="de">Füllprogramm mit hessischen Landschaftsbildern.</desc>
+    <category lang="de">Entertainment</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204031500 +0000" stop="20261204040000 +0000"><title lang="de">Der Camping-Check</title>
+    <sub-title lang="de">Caravan Salon Highlights</sub-title>
+    <desc lang="de">Wenn Wohnmobile eine Garage an Bord haben, Caravans selbst gebaut werden oder Menschen günstigen Urlaub machen wollen, dann ist der Camping-Checker mit seinem Wohnmobil unterwegs. Er gibt Tipps für Camping-Fans und alle, die es werden wollen.</desc>
+    <category lang="de">Consumer</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204040000 +0000" stop="20261204042500 +0000"><title lang="de">Tinka und die Königsspiele</title>
+    <sub-title lang="de">Tag 15 - Zurück in der Internatsschule</sub-title>
+    <desc lang="de">Tinka und Lasse machen sich auf den Weg zur Internatsschule, um König Bokils Schwert zu suchen.</desc>
+    <category lang="de">Children</category>
+    <episode-num system="onscreen">S01E15</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204042500 +0000" stop="20261204045000 +0000"><title lang="de">Tinka und die Königsspiele</title>
+    <sub-title lang="de">Tag 16 - Das Schwert und die Feder</sub-title>
+    <desc lang="de">In der Internatsschule werden Tinka und Falke eingeladen, am Unterricht teilzunehmen.</desc>
+    <category lang="de">Children</category>
+    <episode-num system="onscreen">S01E16</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204045000 +0000" stop="20261204054000 +0000"><title lang="de">Giraffe, Erdmännchen &amp; Co.</title>
+    <sub-title lang="de">Überall Verwirrung</sub-title>
+    <desc lang="de">Das uralte Flusspferd Tana ist immer noch verschnupft. Aber auch die Waschbären geben Grund zur Sorge: Das Trio ist ganz eindeutig zu dick und wird auf Diät gesetzt. Dafür übt Pflegerin Anne Behrens, dass sich die Tiere auf eine Waage stellen. Im Nachbargehege hängt der Haussegen schief: Elch-Weibchen Franzi zeigt sich zickig und will von ihrem Bullen Ole nichts mehr wissen. Liebevoller geht es bei den Frankfurter Kamelen zu: Pfleger Hans-Jürgen muss mit ihnen schmusen, ob er will oder nicht.</desc>
+    <category lang="de">Animals</category>
+    <episode-num system="onscreen">S02E05</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204054000 +0000" stop="20261204061000 +0000"><title lang="de">Mission Terra - Expedition zum blauen Planeten</title>
+    <sub-title lang="de">Kaltes Feuer</sub-title>
+    <desc lang="de">Zwei Außerirdische landen mit ihrem Raumschiff "Metamor 5" auf der Erde und erkunden die Welt.</desc>
+    <category lang="de">Children</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204061000 +0000" stop="20261204062500 +0000"><title lang="de">alle wetter!</title>
+    <desc lang="de">Gezeigt werden aktuelle Informationen zu Wetter und Klima in Hessen und der Welt.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204062500 +0000" stop="20261204065000 +0000"><title lang="de">maintower</title>
+    <desc lang="de">In dem täglichen Boulevard-Magazin wird über aktuelle Themen aus Hessen berichtet.</desc>
+    <category lang="de">Newsmagazine</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204065000 +0000" stop="20261204071800 +0000"><title lang="de">hessenschau</title>
+    <desc lang="de">Das Regionalmagazin des Hessischen Rundfunks ist die erfolgreichste und beliebteste Sendung im hessischen Fernsehen. Sie berichtet täglich über aktuelle Themen aus Politik, Kultur und Wirtschaft. Auch die Unterhaltung kommt nicht zu kurz.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204071800 +0000" stop="20261204072000 +0000"><title lang="de">hessenschauwetter</title>
+    <desc lang="de">Die Sendung zeigt eine Wettervorhersage mit Wetterkarte und -bericht für die kommenden drei Tage.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204072000 +0000" stop="20261204075000 +0000"><title lang="de">Die Ratgeber</title>
+    <desc lang="de">Es werden Themen rund um Verbraucher, Gesundheit, Ernährung, Reise, Haus und Garten beleuchtet. Die Sendung gibt Ausflugs- sowie Freizeittipps und geht unter anderem der Frage nach, welche Produkte und Dienstleistungen etwas taugen.</desc>
+    <category lang="de">Consumer</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204075000 +0000" stop="20261204084000 +0000"><title lang="de">Eisbär, Affe &amp; Co.</title>
+    <sub-title lang="de">Nicht doch! Auch das passiert im Zoo</sub-title>
+    <desc lang="de">Ein Star feiert Geburtstag - und auch noch seinen ersten. Wie es sich für einen Star gehört, drängen sich die ersten Fans auch schon ganz früh vor der Wilhelma, um dem nicht mehr so ganz kleinen Eisbären wenigstens aus der Ferne zu gratulieren.</desc>
+    <category lang="de">Dokusoap</category>
+    <episode-num system="onscreen">S03E27</episode-num>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204084000 +0000" stop="20261204093000 +0000"><title lang="de">Quizduell - Olymp</title>
+    <sub-title lang="de">Gäste: Frauke Ludowig und Nele Ludowig</sub-title>
+    <desc lang="de">Frauke Ludowig und Nele Ludowig treten diesmal zu einem außergewöhnlichen Duell an. Um zu gewinnen, müssen die Stars die superschlauen Quizduell-Profis schlagen. Es geht um Wissen und Nervenstärke, aber auch um die Einschätzung der Gegner.</desc>
+    <category lang="de">Game show</category>
+    <episode-num system="onscreen">S08E149</episode-num>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204093000 +0000" stop="20261204102000 +0000"><title lang="de">Rote Rosen</title>
+    <sub-title lang="de">Folge 4433</sub-title>
+    <desc lang="de">Starke Frauen stehen vor den Trümmern ihres Lebens und wollen sich beruflich sowie privat selbst verwirklichen. Dabei zentrieren sich Geschichten um Liebe und Familienchaos, um das Hotel "Drei Könige" in Lüneburg sowie das Rosenhaus.</desc>
+    <category lang="de">Soap</category>
+    <episode-num system="onscreen">S24E199</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204102000 +0000" stop="20261204111000 +0000"><title lang="de">Sturm der Liebe</title>
+    <sub-title lang="de">Folge 4686</sub-title>
+    <desc lang="de">Ihre Eifersucht auf Emilia hat Olivia in Adams Arme getrieben. Doch schon am nächsten Morgen plagt Olivia das schlechte Gewissen und sie bittet ihren Ex-Freund, das Geschehene für sich zu behalten. Zwischen Christoph und Mariana verhärten sich zusehends die Fronten. Stur hält Christoph an einer Klage gegen Mariana fest. Trotz Hausverbots lotst Katja die junge Frau heimlich ins Hotel, damit sie von ihrem Sohn Abschied nehmen kann. Als Christoph heimkommt, erwartet ihn eine böse Überraschung.</desc>
+    <category lang="de">Soap</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204111000 +0000" stop="20261204124000 +0000"><title lang="de">Alles Chefsache</title>
+    <desc lang="de">Seit dem Tod seiner Frau lebt Theo Hansen nur noch für seine Tütensuppenfabrik, doch droht der Firma nun die Insolvenz. Den überlebensnotwendigen Kredit verlängert die Bank nur zu einer Bedingung: Theo muss den Chefsessel räumen, damit sein Sohn Markus die Fabrik runderneuert. Nach diesem Hochverrat kehrt der alte Unternehmer seinem Betrieb verbittert den Rücken und trifft, von düsteren Gedanken geplagt, auf die lebenslustige Carla.</desc>
+    <category lang="de">Comedy</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204124000 +0000" stop="20261204132500 +0000"><title lang="de">Rentnercops</title>
+    <sub-title lang="de">Echte Freunde</sub-title>
+    <desc lang="de">Ein Stammtischbruder fällt in einem Brauhaus erstochen vom Hocker. Von den anwesenden Stammtischbrüdern will zunächst niemand etwas davon mitbekommen haben, aber am nächsten Morgen tauchen sie alle nacheinander bei Edwin, Günter, Vicky und Hui in der Wache auf, jeweils mit ihrem Steakmesser in der Hand und jeder einzelne behauptet, der Täter gewesen zu sein. Dem Team schwant, dass das schwierige Ermittlungen werden.</desc>
+    <category lang="de">Crime drama</category>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204132500 +0000" stop="20261204141500 +0000"><title lang="de">Watzmann ermittelt</title>
+    <sub-title lang="de">Fluch am Eckstein</sub-title>
+    <desc lang="de">Der Betreiber eines beliebten Sessellifts wird erstochen aufgefunden. Schnell rückt sein Geschäftspartner in den Fokus der Ermittlung. Doch auch der Chef einer Bürgerinitiative, die gegen die Modernisierung des Lifts protestiert, ist verdächtig.</desc>
+    <category lang="de">Crime drama</category>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204141500 +0000" stop="20261204150000 +0000"><title lang="de">Quarks</title>
+    <sub-title lang="de">Gesund durch den Winter - was Ihr Immunsystem wirklich schützt</sub-title>
+    <desc lang="de">Warum werden manche ständig krank, während andere jedem Infekt trotzen? Wir zeigen auf Basis aktueller Forschung, was unsere Abwehr tatsächlich stärkt, welche Maßnahmen wenig bringen - und wie wir das Immunsystem im Alltag unterstützen können.</desc>
+    <category lang="de">Science</category>
+    <rating>
+      <value>L</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204150000 +0000" stop="20261204154500 +0000"><title lang="de">hallo hessen</title>
+    <sub-title lang="de">Teil 1</sub-title>
+    <desc lang="de">Der Nachmittag im hr-fernsehen: hallo hessen zeigt Hessen in seiner ganzen Vielfalt, spricht über Themen, die die Menschen in Hessen bewegen und beschäftigen.</desc>
+    <category lang="de">Community</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204154500 +0000" stop="20261204160000 +0000"><title lang="de">hessenschau</title>
+    <desc lang="de">Das Regionalmagazin des Hessischen Rundfunks ist die erfolgreichste und beliebteste Sendung im hessischen Fernsehen. Sie berichtet täglich über aktuelle Themen aus Politik, Kultur und Wirtschaft. Auch die Unterhaltung kommt nicht zu kurz.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204160000 +0000" stop="20261204164500 +0000"><title lang="de">hallo hessen</title>
+    <sub-title lang="de">Teil 2 vom 04.12.2026</sub-title>
+    <desc lang="de">Die Sendung bietet Service im Plauderton, kombiniert mit etwas Klatsch und Tratsch. Bei einer Tasse Kaffee oder Tee plaudern wir mit interessanten Menschen aus Hessen, die etwas Besonderes können, tun oder haben.</desc>
+    <category lang="de">Community</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204164500 +0000" stop="20261204165500 +0000"><title lang="de">hessenschau</title>
+    <desc lang="de">Das Regionalmagazin des Hessischen Rundfunks ist die erfolgreichste und beliebteste Sendung im hessischen Fernsehen. Sie berichtet täglich über aktuelle Themen aus Politik, Kultur und Wirtschaft. Auch die Unterhaltung kommt nicht zu kurz.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204165500 +0000" stop="20261204170000 +0000"><title lang="de">hessenschau Sport</title>
+    <desc lang="de">Diese Sendung liefert Informationen und Analysen zum Sportgeschehen im Großraum Hessen.</desc>
+    <category lang="de">Sports talk</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204170000 +0000" stop="20261204172500 +0000"><title lang="de">maintower</title>
+    <desc lang="de">In dem täglichen Boulevard-Magazin wird über aktuelle Themen aus Hessen berichtet.</desc>
+    <category lang="de">Newsmagazine</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204172500 +0000" stop="20261204174500 +0000"><title lang="de">Brisant</title>
+    <desc lang="de">Das Boulevardmagazin berichtet über Prominente und besonders dramatische Ereignisse.</desc>
+    <category lang="de">Entertainment</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204174500 +0000" stop="20261204181500 +0000"><title lang="de">Die Ratgeber</title>
+    <desc lang="de">Es werden Themen rund um Verbraucher, Gesundheit, Ernährung, Reise, Haus und Garten beleuchtet. Die Sendung gibt Ausflugs- sowie Freizeittipps und geht unter anderem der Frage nach, welche Produkte und Dienstleistungen etwas taugen.</desc>
+    <category lang="de">Consumer</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204181500 +0000" stop="20261204183000 +0000"><title lang="de">alle wetter!</title>
+    <desc lang="de">Gezeigt werden aktuelle Informationen zu Wetter und Klima in Hessen und der Welt.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204183000 +0000" stop="20261204185800 +0000"><title lang="de">hessenschau</title>
+    <desc lang="de">Das Regionalmagazin des Hessischen Rundfunks ist die erfolgreichste und beliebteste Sendung im hessischen Fernsehen. Sie berichtet täglich über aktuelle Themen aus Politik, Kultur und Wirtschaft. Auch die Unterhaltung kommt nicht zu kurz.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204185800 +0000" stop="20261204190000 +0000"><title lang="de">hessenschauwetter</title>
+    <desc lang="de">Die Sendung zeigt eine Wettervorhersage mit Wetterkarte und -bericht für die kommenden drei Tage.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204190000 +0000" stop="20261204191500 +0000"><title lang="de">Tagesschau</title>
+    <sub-title lang="de">vom 04.12.2026, 20:00:00 Uhr</sub-title>
+    <desc lang="de">Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzise News. Die Tagesschau-Ausgaben zur vollen Stunde werden teilweise mit Videotext-Untertiteln ausgestrahlt.</desc>
+    <category lang="de">News</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204191500 +0000" stop="20261204204500 +0000"><title lang="de">Tatort</title>
+    <sub-title lang="de">Seilschaft</sub-title>
+    <desc lang="de">Nach einer Charity-Veranstaltung in einem noblen Hotel am Zürichsee wird der Gastgeber ermordet in seiner Suite aufgefunden. Nur ein paar Tage später wird ein Unternehmer tot aus dem Zürichsee geborgen. Er wurde auf dem Grund des Sees an ein Boot gefesselt. Beide Leichen weisen besondere Merkmale auf, die auf ein Verbrechen der Mafia-Vereinigung Ndragetha deuten, das die Zürcher Polizei in höchste Alarmbereitschaft versetzt.</desc>
+    <category lang="de">Filmreihe</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204204500 +0000" stop="20261204210000 +0000"><title lang="de">hessenschau</title>
+    <desc lang="de">Das Regionalmagazin des Hessischen Rundfunks ist die erfolgreichste und beliebteste Sendung im hessischen Fernsehen. Sie berichtet täglich über aktuelle Themen aus Politik, Kultur und Wirtschaft. Auch die Unterhaltung kommt nicht zu kurz.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204210000 +0000" stop="20261204230000 +0000"><title lang="de">3nach9</title>
+    <desc lang="de">Prominente Gäste aus Kultur, Politik, Wissenschaft und Sport begegnen sich zum Gespräch.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261204230000 +0000" stop="20261205001500 +0000"><title lang="de">Verurteilt! - Echte Kriminalfälle im Gespräch</title>
+    <sub-title lang="de">Vom Vater totgeschüttelt</sub-title>
+    <desc lang="de">Im Januar 2020 kann ein 52-Jähriger seine kleine Tochter in der Nacht nicht beruhigen. Das Kind schreit und schreit. Er schüttelt das vier Monate alte Baby so heftig, dass Halima schwer verletzt wird. Wenige Wochen später stirbt das Kind.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205001500 +0000" stop="20261205005000 +0000"><title lang="de">Operation Cobalt: Der 70-Millionen-Raub</title>
+    <sub-title lang="de">Nebelschwaden</sub-title>
+    <desc lang="de">Im Juli 1994 erschüttert der Raub dreier Kunstwerke aus der Frankfurter Schirn ganz Deutschland. Um die drei Bilder zu retten, jagen unterschiedliche Player quer um den Globus und gehen selbst den absurdesten Hinweisen nach.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205005000 +0000" stop="20261205013000 +0000"><title lang="de">Deutschrap ideal</title>
+    <sub-title lang="de">Schubi AKpella im DRI-Interview</sub-title>
+    <desc lang="de">Die Sendung bringt das Beste, was Rap-Deutschland zu bieten hat: echte Leute, Beats und Geschichten. Der Moderator holt jede Woche die Stars aus der Szene ins Studio und es werden packenden Interviews und Geschichten gezeigt.</desc>
+    <category lang="de">Music</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205013000 +0000" stop="20261205022000 +0000"><title lang="de">Watzmann ermittelt</title>
+    <sub-title lang="de">Kalkül oder Liebe</sub-title>
+    <desc lang="de">Barbara Gruber, eine schillernde Gestalt in der lokalen Berchtesgadener Politszene, wird kurz vor den Landtagswahlen in ihrem Haus erschlagen. Kurz vor ihrem Tod war sie in die Party ihres politischen Gegners, Volker Haas, geplatzt.</desc>
+    <category lang="de">Crime drama</category>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205022000 +0000" stop="20261205031000 +0000"><title lang="de">Rentnercops</title>
+    <sub-title lang="de">Echte Freunde</sub-title>
+    <desc lang="de">Ein Stammtischbruder fällt in einem Brauhaus erstochen vom Hocker. Von den anwesenden Stammtischbrüdern will zunächst niemand etwas davon mitbekommen haben, aber am nächsten Morgen tauchen sie alle nacheinander bei Edwin, Günter, Vicky und Hui in der Wache auf, jeweils mit ihrem Steakmesser in der Hand und jeder einzelne behauptet, der Täter gewesen zu sein. Dem Team schwant, dass das schwierige Ermittlungen werden.</desc>
+    <category lang="de">Crime drama</category>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205031000 +0000" stop="20261205033500 +0000"><title lang="de">Kommissar Freytag</title>
+    <sub-title lang="de">Hundert Limousinen</sub-title>
+    <desc lang="de">Eine Bande von Automardern beunruhigt seit Monaten die Stadt. Durch Spurensicherung und Analysen der Tatortschwerpunkte hat Kommissar Freytag herausgefunden, dass die Täter vermutlich unter den jugendlichen Stammgästen eines Rummelplatzes am Stadtrand zu suchen sind. Einer von ihnen wird ermittelt. Freytag lässt ihn auf freiem Fuß, um an die Komplizen herangeführt zu werden.</desc>
+    <category lang="de">Crime</category>
+    <episode-num system="onscreen">S01E26</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205033500 +0000" stop="20261205050500 +0000"><title lang="de">Alles Chefsache</title>
+    <desc lang="de">Seit dem Tod seiner Frau lebt Theo Hansen nur noch für seine Tütensuppenfabrik, doch droht der Firma nun die Insolvenz. Den überlebensnotwendigen Kredit verlängert die Bank nur zu einer Bedingung: Theo muss den Chefsessel räumen, damit sein Sohn Markus die Fabrik runderneuert. Nach diesem Hochverrat kehrt der alte Unternehmer seinem Betrieb verbittert den Rücken und trifft, von düsteren Gedanken geplagt, auf die lebenslustige Carla.</desc>
+    <category lang="de">Comedy</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205050500 +0000" stop="20261205053000 +0000"><title lang="de">maintower</title>
+    <desc lang="de">In dem täglichen Boulevard-Magazin wird über aktuelle Themen aus Hessen berichtet.</desc>
+    <category lang="de">Newsmagazine</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205053000 +0000" stop="20261205054500 +0000"><title lang="de">alle wetter!</title>
+    <desc lang="de">Gezeigt werden aktuelle Informationen zu Wetter und Klima in Hessen und der Welt.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205054500 +0000" stop="20261205063000 +0000"><title lang="de">Mittendrin - Flughafen Frankfurt</title>
+    <sub-title lang="de">100 Jahre Lufthansa - Propeller, Piloten und Pillbox</sub-title>
+    <desc lang="de">Die Dokumentationsreihe widmet sich dem Frankfurter Flughafen. Sie zeigt unter anderem Menschen, die dort arbeiten, sowie auch diejenigen, die den Flughafen als Startpunkt des Urlaubs oder den Beginn einer Dienstreise nutzen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S16E01</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205063000 +0000" stop="20261205065800 +0000"><title lang="de">hessenschau</title>
+    <desc lang="de">Das Regionalmagazin des Hessischen Rundfunks ist die erfolgreichste und beliebteste Sendung im hessischen Fernsehen. Sie berichtet täglich über aktuelle Themen aus Politik, Kultur und Wirtschaft. Auch die Unterhaltung kommt nicht zu kurz.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205065800 +0000" stop="20261205070000 +0000"><title lang="de">hessenschauwetter</title>
+    <desc lang="de">Die Sendung zeigt eine Wettervorhersage mit Wetterkarte und -bericht für die kommenden drei Tage.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205070000 +0000" stop="20261205074500 +0000"><title lang="de">Wohin die Füße tragen - Wandertouren in Europa</title>
+    <desc lang="de">In dieser Sendung werden einige schönsten Wege zwischen Alpen und Atlantik, Heide und Mittelmeer vorgestellt. Dabei sind ein Gipfelanstieg in den Kitzbüheler Alpen und ein Spaziergang durch Schluchten entlang der Bewässerungsgräben von La Palma.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205074500 +0000" stop="20261205081000 +0000"><title lang="de">Schau in meine Welt!</title>
+    <sub-title lang="de">Dancing Abdullah</sub-title>
+    <desc lang="de">Abdullah hat eine ganz eigene Theorie, warum er tanzt. Tanzen. Immer wenn er Musik hört, drängt es ihn, sich zu bewegen und er will tanzen. Täte er das nicht, würde es ihn traurig machen und er hätte das Gefühl, die Musik zu verschwenden.</desc>
+    <category lang="de">Children</category>
+    <rating>
+      <value>L</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205081000 +0000" stop="20261205084000 +0000"><title lang="de">Sehen statt Hören</title>
+    <sub-title lang="de">Flucht oder Rückkehr</sub-title>
+    <desc lang="de">Präsentiert werden Informationen aus Gesellschaft, Kultur, Familie, Arbeit, Freizeit, Sport und Technik werden mit visuellen Mitteln für diejenigen Zuschauer/Innen verständlich gemacht, die den Ton nicht oder nicht gut hören können.</desc>
+    <category lang="de">News</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205084000 +0000" stop="20261205090500 +0000"><title lang="de">maintower</title>
+    <desc lang="de">In dem täglichen Boulevard-Magazin wird über aktuelle Themen aus Hessen berichtet.</desc>
+    <category lang="de">Newsmagazine</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205090500 +0000" stop="20261205103500 +0000"><title lang="de">Nachtcafé</title>
+    <sub-title lang="de">Tatort Familie</sub-title>
+    <desc lang="de">Talkshow zu Themen wie Familienprobleme, Schicksalsschläge und Alltagsbewältigung.</desc>
+    <category lang="de">Entertainment</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205103500 +0000" stop="20261205123500 +0000"><title lang="de">3nach9</title>
+    <desc lang="de">Prominente Gäste aus Kultur, Politik, Wissenschaft und Sport begegnen sich zum Gespräch.</desc>
+    <category lang="de">Talk</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205123500 +0000" stop="20261205132000 +0000"><title lang="de">In aller Freundschaft</title>
+    <sub-title lang="de">Küsse und Kämpfe</sub-title>
+    <desc lang="de">Während Lotta Trab nach einer dramatischen Verschlechterung ihres Gesundheitszustands notoperiert werden muss, kommen sich Benno Nowak und Lisa Schroth trotz aller Konflikte näher.</desc>
+    <category lang="de">Drama</category>
+    <episode-num system="onscreen">S29E28</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205132000 +0000" stop="20261205141000 +0000"><title lang="de">In aller Freundschaft - Die jungen Ärzte</title>
+    <sub-title lang="de">Krisen</sub-title>
+    <desc lang="de">In der Notaufnahme nehmen der Assistenzarzt Ivo Maric und Dr. Ben Ahlbeck eine junge Frau nach einem Elektroroller-Sturz entgegen. Schon beim ersten Blick ist klar, Cleo Glocker und Ivo finden sich interessant. Ivo erfährt von ihrem Schicksalsschlag.</desc>
+    <category lang="de">Drama</category>
+    <episode-num system="onscreen">S12E09</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205141000 +0000" stop="20261205150000 +0000"><title lang="de">Tierärztin Dr. Mertens</title>
+    <sub-title lang="de">Vor der Hochzeit</sub-title>
+    <desc lang="de">Die Hochzeitsvorbereitungen laufen auf Hochtouren: Als Charlotte das Brautkleid abstecken will, verletzt sich Susanne am Handgelenk. Doch auch, als sie am nächsten Tag bei einer Untersuchung von einem Kamel gestoßen wird und zu Boden fällt, widmet sie der Verletzung keine weitere Aufmerksamkeit. Christoph hat derweil ganz andere Sorgen: David, ein 13-jähriger Junge, ist nach einem Autounfall und dem Verlust des Vaters traumatisiert.</desc>
+    <category lang="de">Comedy drama</category>
+    <episode-num system="onscreen">S03E13</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205150000 +0000" stop="20261205154500 +0000"><title lang="de">Weihnachtliche Backstuben</title>
+    <desc lang="de">Wer eine himmlische Backstube sucht, findet sie in Frankfurt-Rödelheim. Ab November geht es hier nur um Weihnachten. Die Konditorin Regina Graff liebt diese Zeit und lässt zusehen, wie sie Marzipannikoläuse, Lebkuchen und andere Leckereien herstellt.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205154500 +0000" stop="20261205161500 +0000"><title lang="de">Hessen à la carte</title>
+    <sub-title lang="de">Adventsrezepte vom Land</sub-title>
+    <desc lang="de">Landfrauen aus der Wetterau verraten ihre besten Plätzchenrezepte aus dem Familienschatz.</desc>
+    <category lang="de">Cooking</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205161500 +0000" stop="20261205164500 +0000"><title lang="de">Mit Herz am Herd</title>
+    <sub-title lang="de">Wild-Bolognese mit Bratapfel und Linguine</sub-title>
+    <desc lang="de">Dieses Mal wird ein leckeres Rezept für eine Wild-Bolognese mit Bratapfel und Linguine gezeigt.</desc>
+    <category lang="de">Cooking</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205164500 +0000" stop="20261205171500 +0000"><title lang="de">Vronis Lieblingsschmankerl</title>
+    <sub-title lang="de">Schmortopf</sub-title>
+    <desc lang="de">Auf dem Menü stehen diesmal eine Roulade vom Hirsch, gegrillter Sellerie und ein gegrillter Salat.</desc>
+    <category lang="de">Cooking</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205171500 +0000" stop="20261205174500 +0000"><title lang="de">Querbeet</title>
+    <sub-title lang="de">Palmen umtopfen</sub-title>
+    <desc lang="de">Folgende Themen sind geplant: "Palmen umtopfen - worauf muss man achten", "Kletzenbrot backen - eine Bäckerin zeigt, wie es geht", "Kakiernte in Bayern", "Blühende Kübelpflanzen im Winter - Fünf Favoriten" und "Nistkästen reinigen".</desc>
+    <category lang="de">House/garden</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205174500 +0000" stop="20261205183000 +0000"><title lang="de">Auftrag Luxus</title>
+    <sub-title lang="de">Luxury Sleep</sub-title>
+    <desc lang="de">Ist Schlaf ein Luxusgut geworden? Bernd Kristofic verkauft seit 20 Jahren in seinem Frankfurter Fachgeschäft Boxspringbetten im Luxussegment und feinste Bettwäsche. Er ist überzeugt davon. Es lohnt sich, für erholsamen Schlaf mehr Geld auszugeben. Mit dem neu sanierten Luxushotel The Florentin möchte er eine Kooperation eingehen. Auch der promovierte Biologe Rüdiger Plänker befasst sich seit Jahrzehnten mit dem Thema gesunder Schlaf.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205183000 +0000" stop="20261205185800 +0000"><title lang="de">hessenschau</title>
+    <desc lang="de">Das Regionalmagazin des Hessischen Rundfunks ist die erfolgreichste und beliebteste Sendung im hessischen Fernsehen. Sie berichtet täglich über aktuelle Themen aus Politik, Kultur und Wirtschaft. Auch die Unterhaltung kommt nicht zu kurz.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205185800 +0000" stop="20261205190000 +0000"><title lang="de">hessenschauwetter</title>
+    <desc lang="de">Die Sendung zeigt eine Wettervorhersage mit Wetterkarte und -bericht für die kommenden drei Tage.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205190000 +0000" stop="20261205191500 +0000"><title lang="de">Tagesschau</title>
+    <sub-title lang="de">vom 05.12.2026, 20:00:00 Uhr</sub-title>
+    <desc lang="de">Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzise News. Die Tagesschau-Ausgaben zur vollen Stunde werden teilweise mit Videotext-Untertiteln ausgestrahlt.</desc>
+    <category lang="de">News</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205191500 +0000" stop="20261205204500 +0000"><title lang="de">Nord bei Nordwest</title>
+    <sub-title lang="de">Wilde Hunde</sub-title>
+    <desc lang="de">Nicht nur als Kommissar, sondern auch als Tierarzt und Tierretter muss Hauke Jacobs alles geben, um gleich mehrere Fälle zu lösen. Eine Spur in der Mordermittlung zum Tod von Frank Schuster führt Hauke und Hannah zur örtlichen Hundepension.</desc>
+    <category lang="de">Crime drama</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205204500 +0000" stop="20261205221500 +0000"><title lang="de">Der Usedom-Krimi</title>
+    <sub-title lang="de">Schneewittchen</sub-title>
+    <desc lang="de">Die Schulsekretärin Annett Ludwig joggt am Meer. Unter einer Klippe entdeckt sie einen toten Jugendlichen: Theo Jacobsen, Schüler an ihrer Schule. Der 17-Jährige galt als Außenseiter. Karin Lossow kennt Theo aus der Handelsschule, an der sie in einer Projektwoche einen Kurs zu Rechtsfragen leitet. Zufällig hatte sie einen Mobbing-Angriff auf den Klassenbesten Theo beobachtet und dem Jungen ihre Hilfe angeboten. Es stellt sich heraus, dass er einen schwunghaften Handel mit Testfragen betrieb.</desc>
+    <category lang="de">Filmreihe</category>
+    <episode-num system="onscreen">S01E18</episode-num>
+    <rating>
+      <value>TVMA</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205221500 +0000" stop="20261205235500 +0000"><title lang="de">Verleugnung</title>
+    <desc lang="de">Die amerikanische Universitätsprofessorin und Autorin Deborah Lipstadt bezeichnet den britischen Historiker David Irving in einem ihrer Bücher als Holocaustleugner. Dieser antwortet auf die Anschuldigung mit einer Anklage wegen Verleumdung. Es kommt zu einem Gerichtsprozess. Lipstadt und ihre Verteidiger befinden sich plötzlich in der absurden Situation, beweisen zu müssen, dass die Nazi-Verbrechen gegen die Juden tatsächlich stattgefunden haben.</desc>
+    <category lang="de">Drama</category>
+    <rating>
+      <value>PG-13</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261205235500 +0000" stop="20261206004000 +0000"><title lang="de">Babylon Berlin</title>
+    <sub-title lang="de">Folge 8</sub-title>
+    <desc lang="de">Gereon Rath und sein Kollege Bruno Wolter statten dem Restaurant "Moka Efti" einen Besuch ab. In dessen Hinterzimmer sollen die Negative des kompromittierenden Pornomaterials lagern. Doch die Beschlagnahmung verläuft anders als geplant.</desc>
+    <category lang="de">Crime drama</category>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206004000 +0000" stop="20261206012500 +0000"><title lang="de">Babylon Berlin</title>
+    <sub-title lang="de">Folge 1</sub-title>
+    <desc lang="de">Gereon Rath untersucht die Leichen russischer Revolutionäre, die man in einem Wald gefunden hat. Der Leiter der Mordkommission beauftragt ihn, gemeinsam mit Jänicke mehr dazu herauszufinden. Rath wird auf unerwartete Weise in einen weiteren Mordfall verwickelt und bekommt unangekündigten Besuch aus seiner Kölner Heimat. Charlotte Ritter trauert über einen Todesfall in ihrer Familie.</desc>
+    <category lang="de">Crime drama</category>
+    <episode-num system="onscreen">S02E01</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206012500 +0000" stop="20261206025500 +0000"><title lang="de">Nord bei Nordwest</title>
+    <sub-title lang="de">Wilde Hunde</sub-title>
+    <desc lang="de">Nicht nur als Kommissar, sondern auch als Tierarzt und Tierretter muss Hauke Jacobs alles geben, um gleich mehrere Fälle zu lösen. Eine Spur in der Mordermittlung zum Tod von Frank Schuster führt Hauke und Hannah zur örtlichen Hundepension.</desc>
+    <category lang="de">Crime drama</category>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206025500 +0000" stop="20261206042500 +0000"><title lang="de">Der Usedom-Krimi</title>
+    <sub-title lang="de">Schneewittchen</sub-title>
+    <desc lang="de">Die Schulsekretärin Annett Ludwig joggt am Meer. Unter einer Klippe entdeckt sie einen toten Jugendlichen: Theo Jacobsen, Schüler an ihrer Schule. Der 17-Jährige galt als Außenseiter. Karin Lossow kennt Theo aus der Handelsschule, an der sie in einer Projektwoche einen Kurs zu Rechtsfragen leitet. Zufällig hatte sie einen Mobbing-Angriff auf den Klassenbesten Theo beobachtet und dem Jungen ihre Hilfe angeboten. Es stellt sich heraus, dass er einen schwunghaften Handel mit Testfragen betrieb.</desc>
+    <category lang="de">Filmreihe</category>
+    <episode-num system="onscreen">S01E18</episode-num>
+    <rating>
+      <value>TVMA</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206042500 +0000" stop="20261206044000 +0000"><title lang="de">Bilder aus Hessen</title>
+    <desc lang="de">Füllprogramm mit hessischen Landschaftsbildern.</desc>
+    <category lang="de">Entertainment</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206044000 +0000" stop="20261206051000 +0000"><title lang="de">Vronis Lieblingsschmankerl</title>
+    <sub-title lang="de">Schmortopf</sub-title>
+    <desc lang="de">Auf dem Menü stehen diesmal eine Roulade vom Hirsch, gegrillter Sellerie und ein gegrillter Salat.</desc>
+    <category lang="de">Cooking</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206051000 +0000" stop="20261206054000 +0000"><title lang="de">Mit Herz am Herd</title>
+    <sub-title lang="de">Wild-Bolognese mit Bratapfel und Linguine</sub-title>
+    <desc lang="de">Dieses Mal wird ein leckeres Rezept für eine Wild-Bolognese mit Bratapfel und Linguine gezeigt.</desc>
+    <category lang="de">Cooking</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206054000 +0000" stop="20261206061000 +0000"><title lang="de">Hessen à la carte</title>
+    <sub-title lang="de">Adventsrezepte vom Land</sub-title>
+    <desc lang="de">Landfrauen aus der Wetterau verraten ihre besten Plätzchenrezepte aus dem Familienschatz.</desc>
+    <category lang="de">Cooking</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206061000 +0000" stop="20261206063800 +0000"><title lang="de">hessenschau</title>
+    <desc lang="de">Das Regionalmagazin des Hessischen Rundfunks ist die erfolgreichste und beliebteste Sendung im hessischen Fernsehen. Sie berichtet täglich über aktuelle Themen aus Politik, Kultur und Wirtschaft. Auch die Unterhaltung kommt nicht zu kurz.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206063800 +0000" stop="20261206064000 +0000"><title lang="de">hessenschauwetter</title>
+    <desc lang="de">Die Sendung zeigt eine Wettervorhersage mit Wetterkarte und -bericht für die kommenden drei Tage.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206064000 +0000" stop="20261206073000 +0000"><title lang="de">In aller Freundschaft - Die jungen Ärzte</title>
+    <sub-title lang="de">Krisen</sub-title>
+    <desc lang="de">In der Notaufnahme nehmen der Assistenzarzt Ivo Maric und Dr. Ben Ahlbeck eine junge Frau nach einem Elektroroller-Sturz entgegen. Schon beim ersten Blick ist klar, Cleo Glocker und Ivo finden sich interessant. Ivo erfährt von ihrem Schicksalsschlag.</desc>
+    <category lang="de">Drama</category>
+    <episode-num system="onscreen">S12E09</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206073000 +0000" stop="20261206081500 +0000"><title lang="de">In aller Freundschaft</title>
+    <sub-title lang="de">Küsse und Kämpfe</sub-title>
+    <desc lang="de">Während Lotta Trab nach einer dramatischen Verschlechterung ihres Gesundheitszustands notoperiert werden muss, kommen sich Benno Nowak und Lisa Schroth trotz aller Konflikte näher.</desc>
+    <category lang="de">Drama</category>
+    <episode-num system="onscreen">S29E28</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206081500 +0000" stop="20261206083000 +0000"><title lang="de">Der Dom zu Aachen</title>
+    <desc lang="de">Als erstes Objekt der Bundesrepublik Deutschland wurde 1978 das Aachener Münster in die Weltkulturerbe-Liste der UNESCO aufgenommen. Kern des Doms ist die Pfalzkapelle, ein achteckiger Zentralbau, mit sechzehneckigem und zweigeschossigem Umgang.</desc>
+    <category lang="de">Special</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206083000 +0000" stop="20261206085500 +0000"><title lang="de">Europas große Filmpaläste</title>
+    <sub-title lang="de">Grand Rex Paris</sub-title>
+    <desc lang="de">Mit 2.700 Plätzen ist das Grand Rex der größte Art-déco-Filmpalast Europas. Jacques Haïk gab den Bau in Auftrag und brachte in den 1920er Jahren als Filmimporteur Charles Chaplin nach Frankreich.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206085500 +0000" stop="20261206094000 +0000"><title lang="de">Lebenslinien</title>
+    <sub-title lang="de">Heiner Lauterbach - süchtig nach Abenteuer</sub-title>
+    <desc lang="de">Heiner Lauterbach kommt am 10. April 1953 in Köln zur Welt. Sein Vater bringt es im Nachkriegsdeutschland mit einem Handwerksbetrieb zu Wohlstand und eigentlich soll sein Sohn den Betrieb übernehmen. Doch er entscheidet sich für die Schauspielerei.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206094000 +0000" stop="20261206111000 +0000"><title>Wolfgang Stumph - Der Rastlose</title>
+    <category>Special</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206111000 +0000" stop="20261206124000 +0000"><title lang="de">Winterwalzer</title>
+    <desc lang="de">Albert ist Tanzlehrer im Ruhestand und seit drei Jahren Witwer. Seine Frau fehlt ihm so sehr, dass er jeden Lebensmut verloren hat, sich in seiner Doppelhaushälfte vergräbt - und akribisch sein Ableben plant. Doch ein unvorhergesehener Tanzkurs mit einer außergewöhnlich unbegabten Schülerin durchkreuzt seine Pläne. Was er nicht ahnt: Tochter Ina hat ein Komplott zu seiner Rettung geschmiedet. Die unbegabte Schülerin ist Psychiaterin Hanne, die Albert unbemerkt therapieren soll.</desc>
+    <category lang="de">Comedy</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206124000 +0000" stop="20261206132500 +0000"><title lang="de">Kommt auf die Bucket List</title>
+    <sub-title lang="de">Rumänien</sub-title>
+    <desc lang="de">Welche Länder, Städte oder Orte müssen auf deine "Bucket List"? Nina Heins ist reisebegeistert und immer auf der Suche nach neuen Abenteuern rund um die Welt. Lasst euch inspirieren oder träumt euch einfach weg - die nächste Reise kommt bestimmt.</desc>
+    <category lang="de">Travel</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206132500 +0000" stop="20261206141000 +0000"><title lang="de">Auftrag Luxus</title>
+    <sub-title lang="de">Luxury Sleep</sub-title>
+    <desc lang="de">Ist Schlaf ein Luxusgut geworden? Bernd Kristofic verkauft seit 20 Jahren in seinem Frankfurter Fachgeschäft Boxspringbetten im Luxussegment und feinste Bettwäsche. Er ist überzeugt davon. Es lohnt sich, für erholsamen Schlaf mehr Geld auszugeben. Mit dem neu sanierten Luxushotel The Florentin möchte er eine Kooperation eingehen. Auch der promovierte Biologe Rüdiger Plänker befasst sich seit Jahrzehnten mit dem Thema gesunder Schlaf.</desc>
+    <category lang="de">Documentary</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206141000 +0000" stop="20261206144000 +0000"><title lang="de">Die Ratgeber</title>
+    <desc lang="de">Es werden Themen rund um Verbraucher, Gesundheit, Ernährung, Reise, Haus und Garten beleuchtet. Die Sendung gibt Ausflugs- sowie Freizeittipps und geht unter anderem der Frage nach, welche Produkte und Dienstleistungen etwas taugen.</desc>
+    <category lang="de">Consumer</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206144000 +0000" stop="20261206152500 +0000"><title lang="de">Quarks</title>
+    <sub-title lang="de">Gesund durch den Winter - was Ihr Immunsystem wirklich schützt</sub-title>
+    <desc lang="de">Warum werden manche ständig krank, während andere jedem Infekt trotzen? Wir zeigen auf Basis aktueller Forschung, was unsere Abwehr tatsächlich stärkt, welche Maßnahmen wenig bringen - und wie wir das Immunsystem im Alltag unterstützen können.</desc>
+    <category lang="de">Science</category>
+    <rating>
+      <value>L</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206152500 +0000" stop="20261206161000 +0000"><title lang="de">MEX. das marktmagazin</title>
+    <desc lang="de">Gezeigt wird ein wöchentliches Wirtschaftsmagazin mit diversen Themen und Beiträgen.</desc>
+    <category lang="de">Consumer</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206161000 +0000" stop="20261206173000 +0000"><title lang="de">Drei Haselnüsse für Aschenbrödel</title>
+    <desc lang="de">Aschenbrödel lebt bei ihrer Stiefmutter und ihren Stiefschwestern und wird wie eine Magd behandelt. Eines Tages erhält sie vom Kutscher einen Zweig mit drei Haselnüssen, die ihr drei Wünsche erfüllen sollen. Als der Prinz einen großen Ball gibt, soll Aschenbrödel zu Hause bleiben. Mithilfe ihrer Zaubernüsse gelangt das Mädchen aber doch auf den Ball und gewinnt das Herz des Prinzen. Ihre Liebe droht jedoch an der Gehässigkeit ihrer Stiefschwestern zu scheitern.</desc>
+    <category lang="de">Children</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206173000 +0000" stop="20261206180000 +0000"><title lang="de">maintower weekend</title>
+    <desc lang="de">Die Sendung berichtet im Wochenrückblick von den wesentlichen Themen und Geschichten aus Hessen.</desc>
+    <category lang="de">Newsmagazine</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206180000 +0000" stop="20261206183000 +0000"><title lang="de">Kochstories</title>
+    <sub-title lang="de">Mit Herz und Herd im Heimatdorf</sub-title>
+    <desc lang="de">Karim Naber lernte im Sternerestaurant kochen, bevor er in seinem Heimatdorf Laufenselden das Gasthaus Zur Linde übernahm. Mit der alten Karte lief es allerdings nicht gut, erst als er auf eigene Kreationen setzte, begannen die Gäste zu kommen.</desc>
+    <category lang="de">Cooking</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206183000 +0000" stop="20261206185800 +0000"><title lang="de">hessenschau</title>
+    <desc lang="de">Das Regionalmagazin des Hessischen Rundfunks ist die erfolgreichste und beliebteste Sendung im hessischen Fernsehen. Sie berichtet täglich über aktuelle Themen aus Politik, Kultur und Wirtschaft. Auch die Unterhaltung kommt nicht zu kurz.</desc>
+    <category lang="de">News</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206185800 +0000" stop="20261206190000 +0000"><title lang="de">hessenschauwetter</title>
+    <desc lang="de">Die Sendung zeigt eine Wettervorhersage mit Wetterkarte und -bericht für die kommenden drei Tage.</desc>
+    <category lang="de">Weather</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206190000 +0000" stop="20261206191500 +0000"><title lang="de">Tagesschau</title>
+    <sub-title lang="de">vom 06.12.2026, 20:00:00 Uhr</sub-title>
+    <desc lang="de">Es geht um das Wichtigste aus Politik, Wirtschaft, Kultur, Sport und Wissenschaft. Korrespondenten der ARD sorgen für schnelle und präzise News. Die Tagesschau-Ausgaben zur vollen Stunde werden teilweise mit Videotext-Untertiteln ausgestrahlt.</desc>
+    <category lang="de">News</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206191500 +0000" stop="20261206204500 +0000"><title lang="de">Grzimek und der Kampf um die Serengeti</title>
+    <desc lang="de">Deutschlands berühmter Naturschützer und Fernsehstar Bernhard Grzimek setzte sich jahrzehntelang für den Erhalt der Serengeti ein - Afrikas bekanntester Wildnis. Doch sein kompromissloses Eintreten für Naturschutz hatte auch Schattenseiten.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206204500 +0000" stop="20261206211000 +0000"><title lang="de">Sportschau</title>
+    <sub-title lang="de">Handball-Europameisterschaft der Frauen / Fußball 2. Liga</sub-title>
+    <desc lang="de">Aus der Fußball-Bundesliga werden Nachrichten, Hintergründe und Analysen präsentiert. Gezeigt werden Berichte von allen wichtigen Fußballspielen des Tages, in der Regel beginnend mit den Begegnungen der 3. Liga, gefolgt von der 2. und 1. Bundesliga.</desc>
+    <category lang="de">Sports talk</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206211000 +0000" stop="20261206215500 +0000"><title lang="de">Das große Hessenquiz</title>
+    <desc lang="de">Der Quizmaster Jörg Bombach begrüßt vier hessische Kandidaten, die ihr Wissen rund ums Hessenland unter Beweis stellen müssen. Die Fragekategorien sind hessische Politik, Wirtschaft, Klatsch und Leute, Geschichte und vor allem Mundart.</desc>
+    <category lang="de">Game show</category>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206215500 +0000" stop="20261206222500 +0000"><title lang="de">strassen stars</title>
+    <sub-title lang="de">Comedy-Quiz rund um Menschenkenntnis zum Mitraten</sub-title>
+    <desc lang="de">Roberto Cappelluti hat drei Menschen getroffen und allen die gleichen Fragen gestellt: Wissensfragen und auch sehr persönliche Fragen. Wie gut kannst du sie einschätzen? Das Rateteam besteht aus Eva Briegel, Hadnet Tesfai und Jörg Thadeusz.</desc>
+    <category lang="de">Game show</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206222500 +0000" stop="20261206225500 +0000"><title lang="de">strassen stars</title>
+    <sub-title lang="de">Comedy-Quiz rund um Menschenkenntnis zum Mitraten</sub-title>
+    <desc lang="de">Roberto Cappelluti trifft drei unterschiedliche Menschen und stellt ihnen identische Wissens- und Persönlichkeitsfragen. Die Zuschauer müssen dabei ihre Menschenkenntnis unter Beweis stellen und die Teilnehmer richtig einschätzen.</desc>
+    <category lang="de">Game show</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206225500 +0000" stop="20261206235000 +0000"><title lang="de">Becoming a SwanVom Traum zu tanzen</title>
+    <desc lang="de">Klassisches Ballett zählt zu den härtesten Disziplinen der Welt. Die Ausbildung ist so speziell, dass viele Opernhäuser eigene Ausbildungsstätten unterhalten. Dort erhalten junge Menschen ab zehn Jahren parallel zu ihrer regulären Schulausbildung eine intensive Tanzausbildung. Ballettschüler aus Paris, München und San Francisco erzählen von ihrem Alltag, den Schwierigkeiten und dem Reiz ihres Berufs.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme><programme channel="HRHF.de (m3u4u)" start="20261206235000 +0000" stop="20261207012000 +0000"><title lang="de">Grzimek und der Kampf um die Serengeti</title>
+    <desc lang="de">Deutschlands berühmter Naturschützer und Fernsehstar Bernhard Grzimek setzte sich jahrzehntelang für den Erhalt der Serengeti ein - Afrikas bekanntester Wildnis. Doch sein kompromissloses Eintreten für Naturschutz hatte auch Schattenseiten.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>0</value>
     </rating>
   </programme><programme channel="SAT1GAH.at (m3u4u)" start="20261203235000 +0000" stop="20261204003500 +0000"><title lang="de">Richterin Barbara Salesch</title>
     <sub-title lang="de">Linie 33</sub-title>
