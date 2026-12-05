@@ -89646,6 +89646,8 @@ Wechselhafte Gezeiten - S01E06</desc>
     <display-name>AT: SKY SPORT AUSTRIA 7 ᴿᴬᵂ</display-name>
     <display-name>SKYGO: SKY SPORT AUSTRIA 7 4K</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG003FCQ9M.png_white_360w_270h.png?v=4e38200a6eb7653fac13" />
+  </channel><channel id="GEOTHD.de (m3u4u)"><display-name>DE: GEO TELEVISION ᴿᴬᵂ</display-name>
+    <icon src="https://logos.json.schedulesdirect.org/stationLogos/s95663_gray_360w_270h.png?v=4e38200a6eb7653fac13" />
   </channel><channel id="HRHF.de (m3u4u)"><display-name>AT: HR-FERNSEHEN ᴿᴬᵂ</display-name>
     <display-name>HR-FERNSEHEN ᴴᴰ ⁵⁰ᶠᵖˢ</display-name>
     <icon src="https://logos.json.schedulesdirect.org/stationLogos/s83594_gray_360w_270h.png?v=4e38200a6eb7653fac13" />
@@ -205625,6 +205627,628 @@ Conchata Ferrell - Berta.</desc>
     <desc>Macau Bike Grand Prix</desc>
   </programme><programme channel="ZiggoSport4.nl" start="20261205041500 +0000" stop="20261205060000 +0000"><title>Tennis: ATP 500 - European Open</title>
     <desc>Verslag van een tennistoernooi.</desc>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261203233000 +0000" stop="20261204002500 +0000"><title lang="de">Kevin Spacey: Unmasked</title>
+    <sub-title lang="de">Folge 1</sub-title>
+    <desc lang="de">Die Vorwürfe gegen Kevin Spacey häufen sich. Betroffene berichten von teils verstörenden Zwischenfällen. Ob Filmneuling Jesse oder dem langjährigen Schauspieler Daniel, der dem Oscarpreisträger am Set von "House of Cards" begegnet ist.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204002500 +0000" stop="20261204011500 +0000"><title lang="de">Kevin Spacey: Unmasked</title>
+    <sub-title lang="de">Folge 2</sub-title>
+    <desc lang="de">Betroffene berichten von sexuellen Übergriffen, die sie durch Kevin Spacey erfahren haben. Auch in der Zeit, als Kevin Spacey als künstlerischer Leiter des Londoner Old Vic Theatre tätig war, soll es mehrfach zu Zwischenfällen gekommen sein.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204011500 +0000" stop="20261204021000 +0000"><title lang="de">Sind wir allein im Universum?</title>
+    <desc lang="de">Ist die Erde wirklich der einzige Planet, der Leben beherbergt? Einzig im Kosmos zu sein, wäre angesichts Milliarden von Sternen statistisch unwahrscheinlich. Doch wie können wir außerirdische Lebensformen finden und mit ihnen Kontakt aufnehmen?</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204021000 +0000" stop="20261204030000 +0000"><title lang="de">Die größten Rätsel der Wissenschaft</title>
+    <sub-title lang="de">Die Rückseite des Mondes</sub-title>
+    <desc lang="de">Der russischen Raumsonde Luna 3 gelang es erste, Bilder von der Rückseite des Mondes zu liefern.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204030000 +0000" stop="20261204035500 +0000"><title lang="de">Die größten Rätsel der Wissenschaft</title>
+    <sub-title lang="de">Solare Superstürme</sub-title>
+    <desc lang="de">Heftige, energiereiche Explosionen auf der Sonnenoberfläche sorgten am 13. März 1989 auf der Erde für Stromausfälle. Wird es uns in Zukunft gelingen, uns vor solaren Superstürmen zu schützen?</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204035500 +0000" stop="20261204044500 +0000"><title lang="de">Die geniale Technik unseres Alltags</title>
+    <sub-title lang="de">Air Fryer</sub-title>
+    <desc lang="de">Hannah Fry erkundet die Ursprünge der Heißluftfritteuse. Sie zeigt, wie eine kuriose Kombination aus Drahtmaterial, kaltem Piloten-Essen und Tüftlergeist den Grundstein für diese revolutionäre und heutzutage äußerst beliebte Kochmethode legte.</desc>
+    <category lang="de">Science</category>
+    <episode-num system="onscreen">S03E01</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204044500 +0000" stop="20261204053000 +0000"><title lang="de">Murder Maps - Geheimnisvolle Verbrechen</title>
+    <sub-title lang="de">Der gefährliche Anwalt</sub-title>
+    <desc lang="de">Herbert Rowse Armstrong hat traurige Berühmtheit erlangt: Er ist der einzige Anwalt, der jemals in Großbritannien gehängt wurde. 1922 wurde er für den Giftmord an seiner Frau hingerichtet. In dieser Folge werden beide Seiten des Falls betrachtet.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E05</episode-num>
+    <rating>
+      <value>TV14</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204053000 +0000" stop="20261204062000 +0000"><title lang="de">Amur: Asiens Amazonas</title>
+    <sub-title lang="de">Der schwarze Drache</sub-title>
+    <desc lang="de">Bei den Chinesen heißt der Amur, der auf über 2.000 Kilometern das Land von Russland trennt, "schwarzer Drache". Die beiden Großmächte verbindet keine einzige Brücke, lediglich zwischen den Städten Blagoweschtschensk und Heihe am Mittellauf des Stroms besteht eine Fährverbindung. Diese Grenzlage hat die Ufergebiete bis heute vor größeren Eingriffen oder gar dem Bau mächtiger Staudämme zur Stromgewinnung bewahrt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204062000 +0000" stop="20261204071500 +0000"><title lang="de">Sind wir allein im Universum?</title>
+    <desc lang="de">Ist die Erde wirklich der einzige Planet, der Leben beherbergt? Einzig im Kosmos zu sein, wäre angesichts Milliarden von Sternen statistisch unwahrscheinlich. Doch wie können wir außerirdische Lebensformen finden und mit ihnen Kontakt aufnehmen?</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204071500 +0000" stop="20261204080000 +0000"><title lang="de">Murder Maps - Geheimnisvolle Verbrechen</title>
+    <sub-title lang="de">Gefahr im Dunkeln</sub-title>
+    <desc lang="de">Im Zweiten Weltkrieg wird London von Bombenangriffen heimgesucht, allerdings herrscht in den Straßen eine andere Gefahr. Der Serienkiller Blackout Ripper versetzt ganz London in Angst und Schrecken und Frederick Cherrill ist auf der Suche nach ihm.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <rating>
+      <value>18+</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204080000 +0000" stop="20261204085500 +0000"><title lang="de">Die größten Rätsel der Wissenschaft</title>
+    <sub-title lang="de">Die Rückseite des Mondes</sub-title>
+    <desc lang="de">Der russischen Raumsonde Luna 3 gelang es erste, Bilder von der Rückseite des Mondes zu liefern.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204085500 +0000" stop="20261204095000 +0000"><title lang="de">Die größten Rätsel der Wissenschaft</title>
+    <sub-title lang="de">Solare Superstürme</sub-title>
+    <desc lang="de">Heftige, energiereiche Explosionen auf der Sonnenoberfläche sorgten am 13. März 1989 auf der Erde für Stromausfälle. Wird es uns in Zukunft gelingen, uns vor solaren Superstürmen zu schützen?</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204095000 +0000" stop="20261204104000 +0000"><title lang="de">Die geniale Technik unseres Alltags</title>
+    <sub-title lang="de">Air Fryer</sub-title>
+    <desc lang="de">Hannah Fry erkundet die Ursprünge der Heißluftfritteuse. Sie zeigt, wie eine kuriose Kombination aus Drahtmaterial, kaltem Piloten-Essen und Tüftlergeist den Grundstein für diese revolutionäre und heutzutage äußerst beliebte Kochmethode legte.</desc>
+    <category lang="de">Science</category>
+    <episode-num system="onscreen">S03E01</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204104000 +0000" stop="20261204112500 +0000"><title lang="de">Killer Kings - Tyrannen der Weltgeschichte</title>
+    <sub-title lang="de">Caligula</sub-title>
+    <desc lang="de">Caligula, der römische Kaiser, reflektiert über seine Herrschaft von 37 bis 41 nach Christus, die mit populären Maßnahmen begann und in Wahnsinn und Tyrannei endete. Der Fokus liegt auf dem historischen Kontext und den Umständen seiner Ermordung.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204112500 +0000" stop="20261204121500 +0000"><title lang="de">Killer Kings - Tyrannen der Weltgeschichte</title>
+    <sub-title lang="de">Johann Ohneland</sub-title>
+    <desc lang="de">Johann I. galt als schlimmer als der Robin-Hood-Bösewicht. Bereits vor seiner Krönung 1199 hatte er einen schlechten Ruf, indem er den Tod seines gefangenen Bruders Richard Löwenherz vortäuschte, um selbst zu regieren.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204121500 +0000" stop="20261204131500 +0000"><title lang="de">Kevin Spacey: Unmasked</title>
+    <sub-title lang="de">Folge 1</sub-title>
+    <desc lang="de">Die Vorwürfe gegen Kevin Spacey häufen sich. Betroffene berichten von teils verstörenden Zwischenfällen. Ob Filmneuling Jesse oder dem langjährigen Schauspieler Daniel, der dem Oscarpreisträger am Set von "House of Cards" begegnet ist.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204131500 +0000" stop="20261204141000 +0000"><title lang="de">Kevin Spacey: Unmasked</title>
+    <sub-title lang="de">Folge 2</sub-title>
+    <desc lang="de">Betroffene berichten von sexuellen Übergriffen, die sie durch Kevin Spacey erfahren haben. Auch in der Zeit, als Kevin Spacey als künstlerischer Leiter des Londoner Old Vic Theatre tätig war, soll es mehrfach zu Zwischenfällen gekommen sein.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204141000 +0000" stop="20261204145500 +0000"><title lang="de">Das Attentat auf JFK - Stunden, die die Welt veränderten</title>
+    <desc lang="de">Anhand von Archivmaterialien und eindrucksvoller Augenzeugenberichte zeichnet die Sendung die Stunden unmittelbar vor und nach Kennedys Ermordung auf und zeigt den Schock und die Trauer, die im ganzen Land und der Welt ausbrach.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>11</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204145500 +0000" stop="20261204155000 +0000"><title lang="de">Der Kalte Krieg in der Arktis</title>
+    <sub-title lang="de">Die arktische Front</sub-title>
+    <desc lang="de">Während des Zweiten Weltkriegs arbeiteten die USA und die Sowjetunion zusammen gegen Hitlerdeutschland, doch noch vor Kriegsende entbrannte ein erbitterter Wettstreit um die Kontrolle über NS-Waffentechnologie. Diese Rivalität führte zu einem intensiven Konkurrenzkampf zwischen den Alliierten, der sich auch auf die Arktis ausweitete, wo beide Supermächte bestrebt waren, ihre Machtpositionen zu festigen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S02E01</episode-num>
+    <rating>
+      <value>15 år</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204155000 +0000" stop="20261204164500 +0000"><title lang="de">Der Kalte Krieg in der Arktis</title>
+    <sub-title lang="de">Der Eiserne Vorhang des Nordens</sub-title>
+    <desc lang="de">Der Wettlauf der Supermächte verschärft sich durch Raketenentwicklung und Atomtests, unterstützt von deutschen Wissenschaftlern. Der hohe Geheimdienstbedarf führt zu Spionageaktivitäten mit Ballons und Flugzeugen über dem Nordpol und am Nordhimmel.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <rating>
+      <value>15 år</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204164500 +0000" stop="20261204173500 +0000"><title lang="de">Wigald und Eko - Die Geschichtsjäger 2.0</title>
+    <sub-title lang="de">Wustrow</sub-title>
+    <desc lang="de">Wigald Boning und Eko Fresh betreten die streng geheime Halbinsel Wustrow an der Ostsee. Sie entdecken Flakschulen, Wehrmachtvillen und eine sowjetische Garnisonsstadt und enthüllen sieben Jahrzehnte verborgener Geschichte voller Geheimnisse.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204173500 +0000" stop="20261204182000 +0000"><title lang="de">Amur: Asiens Amazonas</title>
+    <sub-title lang="de">Die heiligen Quellen</sub-title>
+    <desc lang="de">Der südliche Quellfluss des Amur, der Cherlen, schlängelt sich durch die größte Graslandschaft der Welt, die mongolische Steppe unweit der Wüste Gobi. Dort durchstreifen eine Million Mongoleigazellen und riesige Viehherden die kalte und trockene Savanne. Es erscheint unerklärlich, wie ein so riesiger Wasserlauf eine derart trockene Landschaft durchfließen kann. Doch oft trocknet der Fluss aus, sodass Tiere und Nomaden in Richtung des nördlichen Zuflusses Onon ziehen müssen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204182000 +0000" stop="20261204183000 +0000"><title lang="de">Die Reise der Zugvögel</title>
+    <desc lang="de">Die Reise der Zugvögel dokumentiert die epischen Reisen des Sandhügelkranichs, des Gelbspötters und der Stockente mit beeindruckendem Filmmaterial. Nach dem Rückzug der Gletscher am Ende der letzten Eiszeit entstanden in Nordamerika Wasserstraßen.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204183000 +0000" stop="20261204191500 +0000"><title lang="de">Die Reise der Zugvögel</title>
+    <desc lang="de">Die Reise der Zugvögel dokumentiert die epischen Reisen des Sandhügelkranichs, des Gelbspötters und der Stockente mit beeindruckendem Filmmaterial. Nach dem Rückzug der Gletscher am Ende der letzten Eiszeit entstanden in Nordamerika Wasserstraßen.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204191500 +0000" stop="20261204201500 +0000"><title lang="de">Riverwoods - Schottlands wilde Flüsse</title>
+    <desc lang="de">Der schottische Lachs muss fertig werden mit dem starken Rückgang der Wälder im Norden Großbritanniens und der Tierwelt, die dort gelebt hat. Der Film erklärt, was den Fisch mit dem Wald verbindet, der sein Lebensraum ist.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204201500 +0000" stop="20261204210500 +0000"><title lang="de">Gefährliche Wildnis</title>
+    <sub-title lang="de">Beißkraft</sub-title>
+    <desc lang="de">Die furchterregendsten Jäger der Welt verfügen über ein tödliches Arsenal. Das Salzwasserkrokodil hat die verheerendste Beißkraft - Kiefer wie ein Schraubstock ziehen große Tiere unter Wasser. Der Weiße Hai hat sogar noch furchterregendere Beißer. Doch nicht alle Tiere benutzen ihre Zähne und Klauen, um mit Gewalt zu töten. Die Gabunviper hat so große Reißzähne, dass sie sich nach innen falten lassen, doch ihr Gift ist ihre tödliche Waffe.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204210500 +0000" stop="20261204215500 +0000"><title lang="de">Gefährliche Wildnis</title>
+    <sub-title lang="de">Überraschungsangriffe</sub-title>
+    <desc lang="de">Brachiale Gewalt ist nicht die einzige Option für einen Mord. Einige Tiere können ihre Beute mit einem Überraschungsangriff zur Strecke bringen. Ein einziger Stich einer Pompilidae-Wespe bedeutet den sicheren Tod für Jagdspinnen. Hüten Sie sich vor dem Bogenschützenfisch, der das Wasser wie einen tödlichen Speer einsetzen kann, oder vor dem springenden Fuchs, der mit einer Sturzflugbombe tief im Schnee auf Lemminge zielen kann.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204215500 +0000" stop="20261204224500 +0000"><title lang="de">Killer Kings - Tyrannen der Weltgeschichte</title>
+    <sub-title lang="de">Herodes der Große</sub-title>
+    <desc lang="de">König Herodes trägt den Beinamen "der Große", obwohl ihm vorgeworfen wird, seine eigene Frau, seine Kinder und zahlreiche Unschuldige getötet zu haben. Die Frage nach dem Grund für diesen Titel bleibt nach wie vor bestehen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204224500 +0000" stop="20261204233000 +0000"><title lang="de">Killer Kings - Tyrannen der Weltgeschichte</title>
+    <sub-title lang="de">Ivan der Schreckliche</sub-title>
+    <desc lang="de">Zar Iwan IV., bekannt als Iwan der Schreckliche, war von 1533 bis 1584 der erste Großfürst Moskaus und regierte später als Zar von ganz Russland. Im 16. Jahrhundert bedeutete das Suffix schrecklich ursprünglich ehrfurchtgebietend, mächtig.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261204233000 +0000" stop="20261205001000 +0000"><title lang="de">Friedhof der Vampire</title>
+    <sub-title lang="de">Ein gruseliger Fund</sub-title>
+    <desc lang="de">In Polen entdecken Archäologen das Grab einer Frau, die mit einer Sichel um den Hals und einem riesigen Vorhängeschloss am Zeh begraben wurde. Doch das ist erst der Anfang. Ein internationales Expertenteam versucht das Rätsel zu lösen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205001000 +0000" stop="20261205005500 +0000"><title lang="de">Friedhof der Vampire</title>
+    <sub-title lang="de">Die mysteriöse Vampir-Frau</sub-title>
+    <desc lang="de">Die Wissenschaftler wollen herausfinden, wer die rätselhafte Frau war und warum sie so gefürchtet wurde. Archäologen und Anthropologen untersuchen die Überreste aus den Gräbern, während ein Bildhauer versucht, das Gesicht zu rekonstruieren.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205005500 +0000" stop="20261205014000 +0000"><title lang="de">Die Reise der Zugvögel</title>
+    <desc lang="de">Die Reise der Zugvögel dokumentiert die epischen Reisen des Sandhügelkranichs, des Gelbspötters und der Stockente mit beeindruckendem Filmmaterial. Nach dem Rückzug der Gletscher am Ende der letzten Eiszeit entstanden in Nordamerika Wasserstraßen.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205014000 +0000" stop="20261205023500 +0000"><title lang="de">Riverwoods - Schottlands wilde Flüsse</title>
+    <desc lang="de">Der schottische Lachs muss fertig werden mit dem starken Rückgang der Wälder im Norden Großbritanniens und der Tierwelt, die dort gelebt hat. Der Film erklärt, was den Fisch mit dem Wald verbindet, der sein Lebensraum ist.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205023500 +0000" stop="20261205032500 +0000"><title lang="de">Gefährliche Wildnis</title>
+    <sub-title lang="de">Beißkraft</sub-title>
+    <desc lang="de">Die furchterregendsten Jäger der Welt verfügen über ein tödliches Arsenal. Das Salzwasserkrokodil hat die verheerendste Beißkraft - Kiefer wie ein Schraubstock ziehen große Tiere unter Wasser. Der Weiße Hai hat sogar noch furchterregendere Beißer. Doch nicht alle Tiere benutzen ihre Zähne und Klauen, um mit Gewalt zu töten. Die Gabunviper hat so große Reißzähne, dass sie sich nach innen falten lassen, doch ihr Gift ist ihre tödliche Waffe.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205032500 +0000" stop="20261205041300 +0000"><title lang="de">Gefährliche Wildnis</title>
+    <sub-title lang="de">Überraschungsangriffe</sub-title>
+    <desc lang="de">Brachiale Gewalt ist nicht die einzige Option für einen Mord. Einige Tiere können ihre Beute mit einem Überraschungsangriff zur Strecke bringen. Ein einziger Stich einer Pompilidae-Wespe bedeutet den sicheren Tod für Jagdspinnen. Hüten Sie sich vor dem Bogenschützenfisch, der das Wasser wie einen tödlichen Speer einsetzen kann, oder vor dem springenden Fuchs, der mit einer Sturzflugbombe tief im Schnee auf Lemminge zielen kann.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205041300 +0000" stop="20261205043700 +0000"><title lang="de">Haus der Erdmännchen - Eine Familiensaga</title>
+    <sub-title lang="de">Chance oder Risiko</sub-title>
+    <desc lang="de">Senchas Rückkehr zum Hakuna Matata Clan sorgt bei Flint mit ihren neugeborenen Welpen für Aufregung.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205043700 +0000" stop="20261205050000 +0000"><title lang="de">Haus der Erdmännchen - Eine Familiensaga</title>
+    <sub-title lang="de">Verlorene Töchter</sub-title>
+    <desc lang="de">Swift verbannt ihre ältesten Töchter Pandi und Mercy aus Vertrauensgründen aus der Familie.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E09</episode-num>
+    <rating>
+      <value>TVPG</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205050000 +0000" stop="20261205054500 +0000"><title lang="de">Murder Maps - Geheimnisvolle Verbrechen</title>
+    <sub-title lang="de">Die gierige Pflegemutter</sub-title>
+    <desc lang="de">Es wird vermutet, dass Amelia Dyer mehr als 200 Kindesmorde begangen hat. Das "Baby Farming" hat in der Zeit der Industrialisierung Hochkonjunktur. Doch je mehr Kinder bei Amelia Dyer in Obhut kommen, desto mehr davon sterben oder verschwinden.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E06</episode-num>
+    <rating>
+      <value>TV14</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205054500 +0000" stop="20261205064000 +0000"><title lang="de">Amur: Asiens Amazonas</title>
+    <sub-title lang="de">Die heiligen Quellen</sub-title>
+    <desc lang="de">Der südliche Quellfluss des Amur, der Cherlen, schlängelt sich durch die größte Graslandschaft der Welt, die mongolische Steppe unweit der Wüste Gobi. Dort durchstreifen eine Million Mongoleigazellen und riesige Viehherden die kalte und trockene Savanne. Es erscheint unerklärlich, wie ein so riesiger Wasserlauf eine derart trockene Landschaft durchfließen kann. Doch oft trocknet der Fluss aus, sodass Tiere und Nomaden in Richtung des nördlichen Zuflusses Onon ziehen müssen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205064000 +0000" stop="20261205072500 +0000"><title lang="de">Die Reise der Zugvögel</title>
+    <desc lang="de">Die Reise der Zugvögel dokumentiert die epischen Reisen des Sandhügelkranichs, des Gelbspötters und der Stockente mit beeindruckendem Filmmaterial. Nach dem Rückzug der Gletscher am Ende der letzten Eiszeit entstanden in Nordamerika Wasserstraßen.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205072500 +0000" stop="20261205082500 +0000"><title lang="de">Riverwoods - Schottlands wilde Flüsse</title>
+    <desc lang="de">Der schottische Lachs muss fertig werden mit dem starken Rückgang der Wälder im Norden Großbritanniens und der Tierwelt, die dort gelebt hat. Der Film erklärt, was den Fisch mit dem Wald verbindet, der sein Lebensraum ist.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205082500 +0000" stop="20261205091500 +0000"><title lang="de">Gefährliche Wildnis</title>
+    <sub-title lang="de">Beißkraft</sub-title>
+    <desc lang="de">Die furchterregendsten Jäger der Welt verfügen über ein tödliches Arsenal. Das Salzwasserkrokodil hat die verheerendste Beißkraft - Kiefer wie ein Schraubstock ziehen große Tiere unter Wasser. Der Weiße Hai hat sogar noch furchterregendere Beißer. Doch nicht alle Tiere benutzen ihre Zähne und Klauen, um mit Gewalt zu töten. Die Gabunviper hat so große Reißzähne, dass sie sich nach innen falten lassen, doch ihr Gift ist ihre tödliche Waffe.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205091500 +0000" stop="20261205100500 +0000"><title lang="de">Gefährliche Wildnis</title>
+    <sub-title lang="de">Überraschungsangriffe</sub-title>
+    <desc lang="de">Brachiale Gewalt ist nicht die einzige Option für einen Mord. Einige Tiere können ihre Beute mit einem Überraschungsangriff zur Strecke bringen. Ein einziger Stich einer Pompilidae-Wespe bedeutet den sicheren Tod für Jagdspinnen. Hüten Sie sich vor dem Bogenschützenfisch, der das Wasser wie einen tödlichen Speer einsetzen kann, oder vor dem springenden Fuchs, der mit einer Sturzflugbombe tief im Schnee auf Lemminge zielen kann.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205100500 +0000" stop="20261205105000 +0000"><title lang="de">Murder Maps - Geheimnisvolle Verbrechen</title>
+    <sub-title lang="de">Der Hochstapler</sub-title>
+    <desc lang="de">Europa erholt sich im Jahr 1946 von den Zerstörungen des Zweiten Weltkriegs. Des Weiteren sind die Soldaten auf dem Weg nach Hause, allerdings bringt der ehemalige Pilot Neville Heath die Grauen des Krieges mit zurück nach London.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S02E03</episode-num>
+    <rating>
+      <value>18+</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205105000 +0000" stop="20261205113500 +0000"><title lang="de">Killer Kings - Tyrannen der Weltgeschichte</title>
+    <sub-title lang="de">Herodes der Große</sub-title>
+    <desc lang="de">König Herodes trägt den Beinamen "der Große", obwohl ihm vorgeworfen wird, seine eigene Frau, seine Kinder und zahlreiche Unschuldige getötet zu haben. Die Frage nach dem Grund für diesen Titel bleibt nach wie vor bestehen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205113500 +0000" stop="20261205122500 +0000"><title lang="de">Killer Kings - Tyrannen der Weltgeschichte</title>
+    <sub-title lang="de">Ivan der Schreckliche</sub-title>
+    <desc lang="de">Zar Iwan IV., bekannt als Iwan der Schreckliche, war von 1533 bis 1584 der erste Großfürst Moskaus und regierte später als Zar von ganz Russland. Im 16. Jahrhundert bedeutete das Suffix schrecklich ursprünglich ehrfurchtgebietend, mächtig.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205122500 +0000" stop="20261205131000 +0000"><title lang="de">Friedhof der Vampire</title>
+    <sub-title lang="de">Ein gruseliger Fund</sub-title>
+    <desc lang="de">In Polen entdecken Archäologen das Grab einer Frau, die mit einer Sichel um den Hals und einem riesigen Vorhängeschloss am Zeh begraben wurde. Doch das ist erst der Anfang. Ein internationales Expertenteam versucht das Rätsel zu lösen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205131000 +0000" stop="20261205135500 +0000"><title lang="de">Friedhof der Vampire</title>
+    <sub-title lang="de">Die mysteriöse Vampir-Frau</sub-title>
+    <desc lang="de">Die Wissenschaftler wollen herausfinden, wer die rätselhafte Frau war und warum sie so gefürchtet wurde. Archäologen und Anthropologen untersuchen die Überreste aus den Gräbern, während ein Bildhauer versucht, das Gesicht zu rekonstruieren.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205135500 +0000" stop="20261205145000 +0000"><title lang="de">Sind wir allein im Universum?</title>
+    <desc lang="de">Ist die Erde wirklich der einzige Planet, der Leben beherbergt? Einzig im Kosmos zu sein, wäre angesichts Milliarden von Sternen statistisch unwahrscheinlich. Doch wie können wir außerirdische Lebensformen finden und mit ihnen Kontakt aufnehmen?</desc>
+    <category lang="de">Documentary</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205145000 +0000" stop="20261205155000 +0000"><title lang="de">Die größten Rätsel der Wissenschaft</title>
+    <sub-title lang="de">Die Rückseite des Mondes</sub-title>
+    <desc lang="de">Der russischen Raumsonde Luna 3 gelang es erste, Bilder von der Rückseite des Mondes zu liefern.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205155000 +0000" stop="20261205164000 +0000"><title lang="de">Die größten Rätsel der Wissenschaft</title>
+    <sub-title lang="de">Solare Superstürme</sub-title>
+    <desc lang="de">Heftige, energiereiche Explosionen auf der Sonnenoberfläche sorgten am 13. März 1989 auf der Erde für Stromausfälle. Wird es uns in Zukunft gelingen, uns vor solaren Superstürmen zu schützen?</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>16</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205164000 +0000" stop="20261205173500 +0000"><title lang="de">Die geniale Technik unseres Alltags</title>
+    <sub-title lang="de">Air Fryer</sub-title>
+    <desc lang="de">Hannah Fry erkundet die Ursprünge der Heißluftfritteuse. Sie zeigt, wie eine kuriose Kombination aus Drahtmaterial, kaltem Piloten-Essen und Tüftlergeist den Grundstein für diese revolutionäre und heutzutage äußerst beliebte Kochmethode legte.</desc>
+    <category lang="de">Science</category>
+    <episode-num system="onscreen">S03E01</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205173500 +0000" stop="20261205182500 +0000"><title lang="de">Elvis, der Colonel und die Mafia</title>
+    <sub-title lang="de">Viva Las Vegas!</sub-title>
+    <desc lang="de">Im Amerika der 1950er Jahre wird Elvis Presley zur Rock-'n'-Roll-Sensation, unterstützt von seinem Manager Colonel Tom Parker. Während Elvis immer bekannter wird, lässt sich Parker von Las Vegas in den Bann ziehen, spielt in von der Mafia geführten Casinos und knüpft zwielichtige Verbindungen. Gegen Ende der 60er Jahre plant Parker ein langfristiges Engagement für Elvis in Vegas. Sin City ruft erneut - und die Mafia hat immer noch das Sagen.</desc>
+    <category lang="de">History</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205182500 +0000" stop="20261205191500 +0000"><title lang="de">Der Wahrheit auf der Spur</title>
+    <sub-title lang="de">Suche nach Troja</sub-title>
+    <desc lang="de">Ausgrabungen in Hisarlik im 19. Jahrhundert bewiesen, dass Troja nicht nur ein Mythos war, und brachten eine Stadt aus der Bronzezeit ans Licht, die weitgehend mit Homers Beschreibungen in der Ilias übereinstimmt. Ihre herausragende Lage und die Zerstörungsschichten passen zu dieser Epoche, doch Archäologen haben keine konkreten Beweise für eine jahrzehntelange Belagerung, einen großen Krieg oder das legendäre hölzerne Pferd gefunden.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S03E08</episode-num>
+    <rating>
+      <value>A10</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205191500 +0000" stop="20261205201000 +0000"><title lang="de">Kulturschätze der Welt</title>
+    <sub-title lang="de">Türkei</sub-title>
+    <desc lang="de">Bettany Hughes reist mit dem Jeep nach Kappadokien und besucht in Felsen gehauene Siedlungen. Dann macht sie sich auf den Weg zu dem 10.000 Jahre alten Tempel und der Siedlung von Göbekli Tepe. In der Osttürkei erkundet Bettany Hughes Şanlıurfa, eine der bedeutendsten Pilgerstädte des Nahen Ostens. An Bord eines Bootes auf dem Euphrat erreicht Bettany Zeugma, eine alte römische Grenzstadt, die im Fluss versunken ist.</desc>
+    <category lang="de">Travel</category>
+    <episode-num system="onscreen">S02E04</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205201000 +0000" stop="20261205210500 +0000"><title lang="de">Kulturschätze der Welt</title>
+    <sub-title lang="de">Jordanien</sub-title>
+    <desc lang="de">Der englische Historiker Bettany Hughes besucht besondere Schätze der europäischen Zivilisation.</desc>
+    <category lang="de">Travel</category>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205210500 +0000" stop="20261205215500 +0000"><title lang="de">Aufstieg der Wikinger</title>
+    <sub-title lang="de">Gudfred gegen Karl der Große</sub-title>
+    <desc lang="de">Der Wikinger-Herrscher Gudfred hatte große Pläne. Die kamen nicht überall gut an. Durch seine Raubzüge wuchs sein Einfluss. Das blieb auch Karl dem Großen nicht verborgen. Er wollte den Wikingerkönig stoppen und setzte seine ganze Macht dafür ein.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>-10</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205215500 +0000" stop="20261205224500 +0000"><title lang="de">Killer Kings - Tyrannen der Weltgeschichte</title>
+    <sub-title lang="de">Heinrich VIII.</sub-title>
+    <desc lang="de">Heinrich VIII. wurde durch seine sechs Ehen sowie die brutale Behandlung seiner Ehefrauen bekannt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205224500 +0000" stop="20261205233500 +0000"><title lang="de">Killer Kings - Tyrannen der Weltgeschichte</title>
+    <sub-title lang="de">Kaiser Nero</sub-title>
+    <desc lang="de">In der Nacht des 18. Juli 64 n. Chr. brach ein Feuer aus, das Rom über sechs Tage hinweg verwüstete und als der Große Brand von Rom in die Geschichte einging. Der dekadente und unbeliebte Kaiser Nero soll der Legende nach untätig geblieben sein.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261205233500 +0000" stop="20261206002500 +0000"><title lang="de">Expedition Chinesische Mauer mit Ash Dykes</title>
+    <sub-title lang="de">The First Wall</sub-title>
+    <desc lang="de">Der Ursprung der Chinesischen Mauer liegt in der Provinz Henan. Ein Mauerschützer setzt sich da ein für den Schutz der Vergangenheit. Ash Dykes besucht dort auch den buddhistischen Shaolin-Tempel am Berg Song Chan. Es ist der Geburtsort des Kung-Fu.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206002500 +0000" stop="20261206012000 +0000"><title lang="de">Expedition Chinesische Mauer mit Ash Dykes</title>
+    <sub-title lang="de">Underwater</sub-title>
+    <desc lang="de">Nahe der Hauptstadt Peking muss die Tierwelt besonders geschützt werden. Ash Dykes betrachtet die Bemühungen. Im Dorf Shixia setzt sich die Kommune aktiv ein für den Erhalt von zwei Bauabschnitten der Chinesischen Mauer, die zu zerfallen drohen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206012000 +0000" stop="20261206021500 +0000"><title lang="de">Der Wahrheit auf der Spur</title>
+    <sub-title lang="de">Suche nach Troja</sub-title>
+    <desc lang="de">Ausgrabungen in Hisarlik im 19. Jahrhundert bewiesen, dass Troja nicht nur ein Mythos war, und brachten eine Stadt aus der Bronzezeit ans Licht, die weitgehend mit Homers Beschreibungen in der Ilias übereinstimmt. Ihre herausragende Lage und die Zerstörungsschichten passen zu dieser Epoche, doch Archäologen haben keine konkreten Beweise für eine jahrzehntelange Belagerung, einen großen Krieg oder das legendäre hölzerne Pferd gefunden.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S03E08</episode-num>
+    <rating>
+      <value>A10</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206021500 +0000" stop="20261206031000 +0000"><title lang="de">Kulturschätze der Welt</title>
+    <sub-title lang="de">Türkei</sub-title>
+    <desc lang="de">Bettany Hughes reist mit dem Jeep nach Kappadokien und besucht in Felsen gehauene Siedlungen. Dann macht sie sich auf den Weg zu dem 10.000 Jahre alten Tempel und der Siedlung von Göbekli Tepe. In der Osttürkei erkundet Bettany Hughes Şanlıurfa, eine der bedeutendsten Pilgerstädte des Nahen Ostens. An Bord eines Bootes auf dem Euphrat erreicht Bettany Zeugma, eine alte römische Grenzstadt, die im Fluss versunken ist.</desc>
+    <category lang="de">Travel</category>
+    <episode-num system="onscreen">S02E04</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206031000 +0000" stop="20261206040500 +0000"><title lang="de">Kulturschätze der Welt</title>
+    <sub-title lang="de">Jordanien</sub-title>
+    <desc lang="de">Der englische Historiker Bettany Hughes besucht besondere Schätze der europäischen Zivilisation.</desc>
+    <category lang="de">Travel</category>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206040500 +0000" stop="20261206054000 +0000"><title lang="de">Aufstieg der Wikinger</title>
+    <sub-title lang="de">Gudfred gegen Karl der Große</sub-title>
+    <desc lang="de">Der Wikinger-Herrscher Gudfred hatte große Pläne. Die kamen nicht überall gut an. Durch seine Raubzüge wuchs sein Einfluss. Das blieb auch Karl dem Großen nicht verborgen. Er wollte den Wikingerkönig stoppen und setzte seine ganze Macht dafür ein.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>-10</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206054000 +0000" stop="20261206062500 +0000"><title lang="de">Murder Maps - Geheimnisvolle Verbrechen</title>
+    <sub-title lang="de">Das Rätsel von Cleveland</sub-title>
+    <desc lang="de">Die einst blühende Industriestadt Cleveland hat in den 1930er-Jahren nicht nur mit der Weltwirtschaftskrise zu kämpfen, sondern wird auch von einem brutalen Serienmörder heimgesucht. Die Presse nennt ihn den Schlächter von Kingsbury Run.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S05E07</episode-num>
+    <rating>
+      <value>TV14</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206062500 +0000" stop="20261206071500 +0000"><title lang="de">Elvis, der Colonel und die Mafia</title>
+    <sub-title lang="de">Viva Las Vegas!</sub-title>
+    <desc lang="de">Im Amerika der 1950er Jahre wird Elvis Presley zur Rock-'n'-Roll-Sensation, unterstützt von seinem Manager Colonel Tom Parker. Während Elvis immer bekannter wird, lässt sich Parker von Las Vegas in den Bann ziehen, spielt in von der Mafia geführten Casinos und knüpft zwielichtige Verbindungen. Gegen Ende der 60er Jahre plant Parker ein langfristiges Engagement für Elvis in Vegas. Sin City ruft erneut - und die Mafia hat immer noch das Sagen.</desc>
+    <category lang="de">History</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206071500 +0000" stop="20261206080500 +0000"><title lang="de">Der Wahrheit auf der Spur</title>
+    <sub-title lang="de">Suche nach Troja</sub-title>
+    <desc lang="de">Ausgrabungen in Hisarlik im 19. Jahrhundert bewiesen, dass Troja nicht nur ein Mythos war, und brachten eine Stadt aus der Bronzezeit ans Licht, die weitgehend mit Homers Beschreibungen in der Ilias übereinstimmt. Ihre herausragende Lage und die Zerstörungsschichten passen zu dieser Epoche, doch Archäologen haben keine konkreten Beweise für eine jahrzehntelange Belagerung, einen großen Krieg oder das legendäre hölzerne Pferd gefunden.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S03E08</episode-num>
+    <rating>
+      <value>A10</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206080500 +0000" stop="20261206085500 +0000"><title lang="de">Kulturschätze der Welt</title>
+    <sub-title lang="de">Türkei</sub-title>
+    <desc lang="de">Bettany Hughes reist mit dem Jeep nach Kappadokien und besucht in Felsen gehauene Siedlungen. Dann macht sie sich auf den Weg zu dem 10.000 Jahre alten Tempel und der Siedlung von Göbekli Tepe. In der Osttürkei erkundet Bettany Hughes Şanlıurfa, eine der bedeutendsten Pilgerstädte des Nahen Ostens. An Bord eines Bootes auf dem Euphrat erreicht Bettany Zeugma, eine alte römische Grenzstadt, die im Fluss versunken ist.</desc>
+    <category lang="de">Travel</category>
+    <episode-num system="onscreen">S02E04</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206085500 +0000" stop="20261206094500 +0000"><title lang="de">Kulturschätze der Welt</title>
+    <sub-title lang="de">Jordanien</sub-title>
+    <desc lang="de">Der englische Historiker Bettany Hughes besucht besondere Schätze der europäischen Zivilisation.</desc>
+    <category lang="de">Travel</category>
+    <episode-num system="onscreen">S02E02</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206094500 +0000" stop="20261206104000 +0000"><title lang="de">Aufstieg der Wikinger</title>
+    <sub-title lang="de">Gudfred gegen Karl der Große</sub-title>
+    <desc lang="de">Der Wikinger-Herrscher Gudfred hatte große Pläne. Die kamen nicht überall gut an. Durch seine Raubzüge wuchs sein Einfluss. Das blieb auch Karl dem Großen nicht verborgen. Er wollte den Wikingerkönig stoppen und setzte seine ganze Macht dafür ein.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>-10</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206104000 +0000" stop="20261206112500 +0000"><title lang="de">Killer Kings - Tyrannen der Weltgeschichte</title>
+    <sub-title lang="de">Heinrich VIII.</sub-title>
+    <desc lang="de">Heinrich VIII. wurde durch seine sechs Ehen sowie die brutale Behandlung seiner Ehefrauen bekannt.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206112500 +0000" stop="20261206121500 +0000"><title lang="de">Killer Kings - Tyrannen der Weltgeschichte</title>
+    <sub-title lang="de">Kaiser Nero</sub-title>
+    <desc lang="de">In der Nacht des 18. Juli 64 n. Chr. brach ein Feuer aus, das Rom über sechs Tage hinweg verwüstete und als der Große Brand von Rom in die Geschichte einging. Der dekadente und unbeliebte Kaiser Nero soll der Legende nach untätig geblieben sein.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206121500 +0000" stop="20261206130500 +0000"><title lang="de">Expedition Chinesische Mauer mit Ash Dykes</title>
+    <sub-title lang="de">The First Wall</sub-title>
+    <desc lang="de">Der Ursprung der Chinesischen Mauer liegt in der Provinz Henan. Ein Mauerschützer setzt sich da ein für den Schutz der Vergangenheit. Ash Dykes besucht dort auch den buddhistischen Shaolin-Tempel am Berg Song Chan. Es ist der Geburtsort des Kung-Fu.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206130500 +0000" stop="20261206141000 +0000"><title lang="de">Expedition Chinesische Mauer mit Ash Dykes</title>
+    <sub-title lang="de">Underwater</sub-title>
+    <desc lang="de">Nahe der Hauptstadt Peking muss die Tierwelt besonders geschützt werden. Ash Dykes betrachtet die Bemühungen. Im Dorf Shixia setzt sich die Kommune aktiv ein für den Erhalt von zwei Bauabschnitten der Chinesischen Mauer, die zu zerfallen drohen.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206141000 +0000" stop="20261206145500 +0000"><title lang="de">Die Reise der Zugvögel</title>
+    <desc lang="de">Die Reise der Zugvögel dokumentiert die epischen Reisen des Sandhügelkranichs, des Gelbspötters und der Stockente mit beeindruckendem Filmmaterial. Nach dem Rückzug der Gletscher am Ende der letzten Eiszeit entstanden in Nordamerika Wasserstraßen.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206145500 +0000" stop="20261206155500 +0000"><title lang="de">Riverwoods - Schottlands wilde Flüsse</title>
+    <desc lang="de">Der schottische Lachs muss fertig werden mit dem starken Rückgang der Wälder im Norden Großbritanniens und der Tierwelt, die dort gelebt hat. Der Film erklärt, was den Fisch mit dem Wald verbindet, der sein Lebensraum ist.</desc>
+    <category lang="de">Special</category>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206155500 +0000" stop="20261206164500 +0000"><title lang="de">Gefährliche Wildnis</title>
+    <sub-title lang="de">Beißkraft</sub-title>
+    <desc lang="de">Die furchterregendsten Jäger der Welt verfügen über ein tödliches Arsenal. Das Salzwasserkrokodil hat die verheerendste Beißkraft - Kiefer wie ein Schraubstock ziehen große Tiere unter Wasser. Der Weiße Hai hat sogar noch furchterregendere Beißer. Doch nicht alle Tiere benutzen ihre Zähne und Klauen, um mit Gewalt zu töten. Die Gabunviper hat so große Reißzähne, dass sie sich nach innen falten lassen, doch ihr Gift ist ihre tödliche Waffe.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206164500 +0000" stop="20261206174000 +0000"><title lang="de">Gefährliche Wildnis</title>
+    <sub-title lang="de">Überraschungsangriffe</sub-title>
+    <desc lang="de">Brachiale Gewalt ist nicht die einzige Option für einen Mord. Einige Tiere können ihre Beute mit einem Überraschungsangriff zur Strecke bringen. Ein einziger Stich einer Pompilidae-Wespe bedeutet den sicheren Tod für Jagdspinnen. Hüten Sie sich vor dem Bogenschützenfisch, der das Wasser wie einen tödlichen Speer einsetzen kann, oder vor dem springenden Fuchs, der mit einer Sturzflugbombe tief im Schnee auf Lemminge zielen kann.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>6</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206174000 +0000" stop="20261206183000 +0000"><title lang="de">Elvis, der Colonel und die Mafia</title>
+    <sub-title lang="de">Suspicious Minds</sub-title>
+    <desc lang="de">Ende der 1960er Jahre ist Elvis auf dem absteigenden Ast - kreativ eingeengt und in schlechten Filmen gefangen. Sein Manager, Colonel Tom Parker, plant ein Comeback in Las Vegas. Elvis wird zum Star der Stadt - doch hinter den Kulissen gerät er in eine Abwärtsspirale aus Sucht, Paranoia und Verfall. Er stirbt 1977, doch seine Auftritte verändern Las Vegas für immer und verwandeln die Stadt von einer Mafia-Hochburg in eine Unterhaltungsmetropole.</desc>
+    <category lang="de">History</category>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme><programme channel="GEOTHD.de (m3u4u)" start="20261206183000 +0000" stop="20261207002500 +0000"><title lang="de">Surviving R. Kelly</title>
+    <sub-title lang="de">Aufstieg</sub-title>
+    <desc lang="de">Während R. Kelly als R&amp;B-Ikone zu Ruhm und Macht kommt, baut er Beziehungen zu jungen Sängerinnen und Tänzerinnen auf. Gerüchte über seine Heirat mit der 15-jährigen Aaliyah tun wenig, um seinen kometenhaften Aufstieg aufzuhalten.</desc>
+    <category lang="de">Documentary</category>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>TV14</value>
+    </rating>
   </programme><programme channel="SKONF.de (m3u4u)" start="20261203234400 +0000" stop="20261204003500 +0000"><title lang="de">Welt im Terror</title>
     <sub-title lang="de">Der Bahnhof</sub-title>
     <desc lang="de">Am 2. August 1980 wurde in der Halle des Hauptbahnhofs in Bologna ein Koffer abgestellt. Kurz darauf folgte eine Explosion, die das Gebäude in Trümmer legte und einen Zug in Stücke riss. 85 Menschen werden getötet und mehr als 200 verletzt. Der Anschlag geht auf das Konto einer neofaschistischen Organisation. Nun blicken die Täter nach der Verbüßung ihrer Gefängnisstrafen auf die von ihnen verursachte Tragödie zurück.</desc>
