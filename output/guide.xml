@@ -74110,9 +74110,9 @@
   </programme><programme channel="blue.Sport.1.Live.D.ch" start="20261213020000 +0000" stop="20261213060000 +0000"><title lang="de">blue Sport 1 Live D(lang=)</title>
   </programme><channel id="Football.Dummy.us"><display-name>Football</display-name>
     <icon src="https://github.com/BuddyChewChew/dummy-epg-project/blob/main/logos/default.png?raw=true" />
-  </channel><channel id="NFL.Dummy.us"><display-name>NFL</display-name>
+  </channel><channel id="NFL.Dummy.us"><display-name>NFL Football</display-name>
     <icon src="https://github.com/BuddyChewChew/dummy-epg-project/blob/main/logos/default.png?raw=true" />
-  </channel><channel id="NFL.Replay.as"><display-name>NFL Gameday Replay</display-name>
+  </channel><channel id="NFL.Replay.as"><display-name>NFL Game Re-Airs</display-name>
     <icon src="https://github.com/BuddyChewChew/dummy-epg-project/blob/main/logos/default.png?raw=true" />
   </channel><channel id="NoInformation.as"><display-name>No Information available</display-name>
     <icon src="https://github.com/BuddyChewChew/dummy-epg-project/blob/main/logos/default.png?raw=true" />
@@ -74120,11 +74120,7 @@
     <icon src="https://github.com/BuddyChewChew/dummy-epg-project/blob/main/logos/default.png?raw=true" />
   </channel><channel id="ReplayInfo.as"><display-name>Info Replay 01 - 14</display-name>
     <icon src="https://github.com/BuddyChewChew/dummy-epg-project/blob/main/logos/default.png?raw=true" />
-  </channel><programme channel="Football.Dummy.us" start="20261210100000 +0000" stop="20261210110000 +0000"><title lang="en">Football</title>
-    <desc lang="en">Football</desc>
-  </programme><programme channel="Football.Dummy.us" start="20261210110000 +0000" stop="20261210120000 +0000"><title lang="en">Football</title>
-    <desc lang="en">Football</desc>
-  </programme><programme channel="Football.Dummy.us" start="20261210120000 +0000" stop="20261210130000 +0000"><title lang="en">Football</title>
+  </channel><programme channel="Football.Dummy.us" start="20261210120000 +0000" stop="20261210130000 +0000"><title lang="en">Football</title>
     <desc lang="en">Football</desc>
   </programme><programme channel="Football.Dummy.us" start="20261210130000 +0000" stop="20261210140000 +0000"><title lang="en">Football</title>
     <desc lang="en">Football</desc>
@@ -74168,106 +74164,106 @@
     <desc lang="en">Football</desc>
   </programme><programme channel="Football.Dummy.us" start="20261211090000 +0000" stop="20261211100000 +0000"><title lang="en">Football</title>
     <desc lang="en">Football</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210100000 +0000" stop="20261210110000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210110000 +0000" stop="20261210120000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210120000 +0000" stop="20261210130000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210130000 +0000" stop="20261210140000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210140000 +0000" stop="20261210150000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210150000 +0000" stop="20261210160000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210160000 +0000" stop="20261210170000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210170000 +0000" stop="20261210180000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210180000 +0000" stop="20261210190000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210190000 +0000" stop="20261210200000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210200000 +0000" stop="20261210210000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210210000 +0000" stop="20261210220000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210220000 +0000" stop="20261210230000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261210230000 +0000" stop="20261211000000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261211000000 +0000" stop="20261211010000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261211010000 +0000" stop="20261211020000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261211020000 +0000" stop="20261211030000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261211030000 +0000" stop="20261211040000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261211040000 +0000" stop="20261211050000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261211050000 +0000" stop="20261211060000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261211060000 +0000" stop="20261211070000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261211070000 +0000" stop="20261211080000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261211080000 +0000" stop="20261211090000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Dummy.us" start="20261211090000 +0000" stop="20261211100000 +0000"><title lang="en">NFL</title>
-    <desc lang="en">NFL</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210100000 +0000" stop="20261210110000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210110000 +0000" stop="20261210120000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210120000 +0000" stop="20261210130000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210130000 +0000" stop="20261210140000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210140000 +0000" stop="20261210150000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210150000 +0000" stop="20261210160000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210160000 +0000" stop="20261210170000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210170000 +0000" stop="20261210180000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210180000 +0000" stop="20261210190000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210190000 +0000" stop="20261210200000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210200000 +0000" stop="20261210210000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210210000 +0000" stop="20261210220000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210220000 +0000" stop="20261210230000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261210230000 +0000" stop="20261211000000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261211000000 +0000" stop="20261211010000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261211010000 +0000" stop="20261211020000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261211020000 +0000" stop="20261211030000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261211030000 +0000" stop="20261211040000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261211040000 +0000" stop="20261211050000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261211050000 +0000" stop="20261211060000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261211060000 +0000" stop="20261211070000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261211070000 +0000" stop="20261211080000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261211080000 +0000" stop="20261211090000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NFL.Replay.as" start="20261211090000 +0000" stop="20261211100000 +0000"><title lang="en">NFL Gameday Replay</title>
-    <desc lang="en">NFL Gameday Replay</desc>
-  </programme><programme channel="NoInformation.as" start="20261210100000 +0000" stop="20261210110000 +0000"><title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
-  </programme><programme channel="NoInformation.as" start="20261210110000 +0000" stop="20261210120000 +0000"><title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
+  </programme><programme channel="Football.Dummy.us" start="20261211100000 +0000" stop="20261211110000 +0000"><title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme><programme channel="Football.Dummy.us" start="20261211110000 +0000" stop="20261211120000 +0000"><title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210120000 +0000" stop="20261210130000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210130000 +0000" stop="20261210140000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210140000 +0000" stop="20261210150000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210150000 +0000" stop="20261210160000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210160000 +0000" stop="20261210170000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210170000 +0000" stop="20261210180000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210180000 +0000" stop="20261210190000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210190000 +0000" stop="20261210200000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210200000 +0000" stop="20261210210000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210210000 +0000" stop="20261210220000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210220000 +0000" stop="20261210230000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261210230000 +0000" stop="20261211000000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211000000 +0000" stop="20261211010000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211010000 +0000" stop="20261211020000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211020000 +0000" stop="20261211030000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211030000 +0000" stop="20261211040000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211040000 +0000" stop="20261211050000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211050000 +0000" stop="20261211060000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211060000 +0000" stop="20261211070000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211070000 +0000" stop="20261211080000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211080000 +0000" stop="20261211090000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211090000 +0000" stop="20261211100000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211100000 +0000" stop="20261211110000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Dummy.us" start="20261211110000 +0000" stop="20261211120000 +0000"><title lang="en">NFL Football</title>
+    <desc lang="en">NFL Football</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210120000 +0000" stop="20261210130000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210130000 +0000" stop="20261210140000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210140000 +0000" stop="20261210150000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210150000 +0000" stop="20261210160000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210160000 +0000" stop="20261210170000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210170000 +0000" stop="20261210180000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210180000 +0000" stop="20261210190000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210190000 +0000" stop="20261210200000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210200000 +0000" stop="20261210210000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210210000 +0000" stop="20261210220000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210220000 +0000" stop="20261210230000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261210230000 +0000" stop="20261211000000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211000000 +0000" stop="20261211010000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211010000 +0000" stop="20261211020000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211020000 +0000" stop="20261211030000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211030000 +0000" stop="20261211040000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211040000 +0000" stop="20261211050000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211050000 +0000" stop="20261211060000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211060000 +0000" stop="20261211070000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211070000 +0000" stop="20261211080000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211080000 +0000" stop="20261211090000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211090000 +0000" stop="20261211100000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211100000 +0000" stop="20261211110000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
+  </programme><programme channel="NFL.Replay.as" start="20261211110000 +0000" stop="20261211120000 +0000"><title lang="en">NFL Game Re-Airs</title>
+    <desc lang="en">NFL Game Re-Airs</desc>
   </programme><programme channel="NoInformation.as" start="20261210120000 +0000" stop="20261210130000 +0000"><title lang="en">No Information available</title>
     <desc lang="en">No Information available</desc>
   </programme><programme channel="NoInformation.as" start="20261210130000 +0000" stop="20261210140000 +0000"><title lang="en">No Information available</title>
@@ -74312,10 +74308,10 @@
     <desc lang="en">No Information available</desc>
   </programme><programme channel="NoInformation.as" start="20261211090000 +0000" stop="20261211100000 +0000"><title lang="en">No Information available</title>
     <desc lang="en">No Information available</desc>
-  </programme><programme channel="KeineInfo.as" start="20261210100000 +0000" stop="20261210110000 +0000"><title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
-  </programme><programme channel="KeineInfo.as" start="20261210110000 +0000" stop="20261210120000 +0000"><title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme><programme channel="NoInformation.as" start="20261211100000 +0000" stop="20261211110000 +0000"><title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme><programme channel="NoInformation.as" start="20261211110000 +0000" stop="20261211120000 +0000"><title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
   </programme><programme channel="KeineInfo.as" start="20261210120000 +0000" stop="20261210130000 +0000"><title lang="en">keine Programminformation verfügbar</title>
     <desc lang="en">keine Programminformation verfügbar</desc>
   </programme><programme channel="KeineInfo.as" start="20261210130000 +0000" stop="20261210140000 +0000"><title lang="en">keine Programminformation verfügbar</title>
@@ -74360,10 +74356,10 @@
     <desc lang="en">keine Programminformation verfügbar</desc>
   </programme><programme channel="KeineInfo.as" start="20261211090000 +0000" stop="20261211100000 +0000"><title lang="en">keine Programminformation verfügbar</title>
     <desc lang="en">keine Programminformation verfügbar</desc>
-  </programme><programme channel="ReplayInfo.as" start="20261210100000 +0000" stop="20261210110000 +0000"><title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
-  </programme><programme channel="ReplayInfo.as" start="20261210110000 +0000" stop="20261210120000 +0000"><title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme><programme channel="KeineInfo.as" start="20261211100000 +0000" stop="20261211110000 +0000"><title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme><programme channel="KeineInfo.as" start="20261211110000 +0000" stop="20261211120000 +0000"><title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
   </programme><programme channel="ReplayInfo.as" start="20261210120000 +0000" stop="20261210130000 +0000"><title lang="en">Info Replay 01 - 14</title>
     <desc lang="en">Info Replay 01 - 14</desc>
   </programme><programme channel="ReplayInfo.as" start="20261210130000 +0000" stop="20261210140000 +0000"><title lang="en">Info Replay 01 - 14</title>
@@ -74407,6 +74403,10 @@
   </programme><programme channel="ReplayInfo.as" start="20261211080000 +0000" stop="20261211090000 +0000"><title lang="en">Info Replay 01 - 14</title>
     <desc lang="en">Info Replay 01 - 14</desc>
   </programme><programme channel="ReplayInfo.as" start="20261211090000 +0000" stop="20261211100000 +0000"><title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme><programme channel="ReplayInfo.as" start="20261211100000 +0000" stop="20261211110000 +0000"><title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme><programme channel="ReplayInfo.as" start="20261211110000 +0000" stop="20261211120000 +0000"><title lang="en">Info Replay 01 - 14</title>
     <desc lang="en">Info Replay 01 - 14</desc>
   </programme><channel id="6a8eaea2fad3326545c281f1"><display-name>Ultimate Hype</display-name>
     <icon src="https://images.pluto.tv/channels/6a8eaea2fad3326545c281f1/colorLogoPNG_1789638704317.png" />
